@@ -1,5 +1,60 @@
 # Best Laid Plains: changelog
 
+## 0.53.0 (2026-11-29)
+
+- added Cobblecare-1.5.3.jar
+- added cobblemon-comes-alive-3.5.0.jar
+- added cobblemon-conveniences-0.42.4.jar
+- added cobblemonraidrevolution-neoforge-0.15.1.jar
+- added create_flight_control_ponders-0.4.0-mc1.21.1-neoforge.jar
+- added create_i_choose_you-0.4.2.jar
+- added dynamicroots-0.62.0.jar
+- added mca-karma-4.9.2.jar
+- added plainolpatches-2.54.1+1.21.1.jar
+- added structuresrestructured-0.2.3+1.21.1.jar
+- added whenitrains-0.2.0+1.21.1.jar
+- removed Cobblecare-1.5.2.jar
+- removed cobblemon-comes-alive-3.4.0.jar
+- removed cobblemon-conveniences-0.42.3.jar
+- removed cobblemonraidrevolution-neoforge-0.15.0.jar
+- removed create_flight_control_ponders-0.2.6-mc1.21.1-neoforge.jar
+- removed create_i_choose_you-0.4.0.jar
+- removed dynamicroots-0.61.0.jar
+- removed mca-karma-4.6.0.jar
+- removed plainolpatches-2.53.0+1.21.1.jar
+- removed structuresrestructured-0.2.1+1.21.1.jar
+- removed whenitrains-0.1.6+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-73: Audible alerts for Cobblecare
+- CCA-22: I wanna spectate this battle a villager is fighting! We can reuse the logic f...
+- CCV-108: Magnemite got stuck on this fence. Is there a "stuck" detector in our follow...
+- CCV-112: The "stop" interaction shouldn't be available on Lodge hunters since it no-ops.
+- CICY-10: Egg tooltip in recipe unnecessarily big.
+- CICY-11: Right clicking with a wrench on a mechanical healing machine adjusts the grap...
+- CRR-29: Keep shared raid battle logs (state at disconnects)
+- CRR-30: I can't join a raid that someone else is already in that hasn't started, effe...
+- DR-53: Tree is forking strangely. What caused this?
+- DR-69: Weathering: stale root list size after the surface revert
+- ENG-64: Move non-job steps out of ticket_watch into their own scripts
+- FCP-03: Googles overlap tooltip's first line.
+- GEN-103: Cobblemon trapped on a structure spin in place.
+- GEN-269: Allow the randomizer tool to place blocks into copycats.
+- GEN-380: Pressing Y in solo raid den puts you in spectator and cannot be undone. Promp...
+- GEN-382: Reduce the speed at which the fire spreads to 33% it's current speed, whcih c...
+- GEN-399: Odd lag spike a moment ago that also delayed the playing of sound effects.
+- GEN-401: Player sigournny's airship (Sable sublevel) disappeared on Stickbun; restore from backup
+- IC2-20: Add thirst data to the IC2 drinks.
+- KAR-53: Villagers trying to access the church get to the pressure plate and then imme...
+- KAR-54: A bunch of villagers are grouped up here like their pathfinding failed.
+- KAR-55: These characters are reading on the roof of the reading room.
+- KAR-56: Allow un-reserving quests from the journal menu.
+- KAR-57: Answering prayers should grant standing in a village.
+- KAR-58: A way to ask one villager to lead me to another villager via the Interact men...
+- KAR-59: Allow using either raw or refined copper/gold for this recipe for rose gold d...
+- KAR-60: These three villagers somehow ended up ~50 blocks underground.
+- PNP-105: Water-wall scan over a whole landmass
+
 ## 0.52.0 (2026-11-28)
 
 - added Cobblecare-1.5.2.jar
