@@ -1,5 +1,26 @@
 # Best Laid Plains: changelog
 
+## 0.58.0 (2026-11-29)
+
+- added dynamicroots-0.64.1.jar
+- added scry-0.1.5.jar
+- removed dynamicroots-0.64.0.jar
+- removed scry-0.1.4.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- DR-67: Fire recovery: measure, then tune to half of real-life time
+- GEN-165: Holding shift in the jewelcrafting menu rapidly flickers the UI for (I believ...
+- GEN-192: Clicking on the inventory slots in the "tool swap" menu of the Advanced Tool...
+- GEN-214: Burnt compatibility for Macaw's wooden blocks
+- GEN-332: There's a LOT of bees here. Are we throttling behive generation properly?
+- GEN-371: Water pressure pipes make separatin'g fluids from a full basin impossible
+- GEN-390: ptted lost their whole party after a mid-raid disconnect
+- GEN-400: Flight Controller ponders aren't helpful
+- GEN-407: Opening a gilded chest (or possibly gimmighoul) with snow atop it causes a di...
+- PACK-05: Add Create: Gears and Tavern
+- SCRY-02: Shaders: Sable air envelope renders a misplaced ghost copy (view-dependent)
+
 ## 0.57.0 (2026-11-29)
 
 - added cobblemon-conveniences-0.43.2.jar
