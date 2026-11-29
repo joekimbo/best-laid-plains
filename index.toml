@@ -468,7 +468,7 @@ hash = "a3a77072902cec139d8becf68441517a07324027e8e134432f0019fd9032e4fb"
 
 [[files]]
 file = "config/burnt_basic.json"
-hash = "4ea32273796568d8461e207b0cbd2c89d1f21bee5063fa103c6bf4ca116ed9c5"
+hash = "556497df077ce526a57b3f84ba9c865889372cc2b31536b7fbad084feee5f4a4"
 
 [[files]]
 file = "config/bwncr-common.toml"
@@ -6479,8 +6479,8 @@ hash = "b21616a2834c109886bef61132ea1d0ebf901d4740b7cb128793ed696986ff6c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-1.pw.toml"
-hash = "8763e605075da6c857e302c8e4a2d6d6bb5cf47c8033bf9e20043a3afa58498d"
+file = "mods/cobblemon-conveniences-0-43-2.pw.toml"
+hash = "2741ec58da7b3f3d1da6c1c9565fee6f2f19f731af10070d2bdf3d1bebcfa6fa"
 metafile = true
 
 [[files]]
@@ -6994,8 +6994,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-63-2.pw.toml"
-hash = "e4575158db3d23f8eea96458d6fcb23efde0c055c48575afc73226d4e85bed5c"
+file = "mods/dynamicroots-0-64-0.pw.toml"
+hash = "2837096d65ebac4bc9da40446c0ea9b7393cd2d3fd17133c57342f4ec0c5e052"
 metafile = true
 
 [[files]]

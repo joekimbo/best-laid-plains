@@ -1,5 +1,20 @@
 # Best Laid Plains: changelog
 
+## 0.57.0 (2026-11-29)
+
+- added cobblemon-conveniences-0.43.2.jar
+- added dynamicroots-0.64.0.jar
+- removed cobblemon-conveniences-0.43.1.jar
+- removed dynamicroots-0.63.2.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCV-109: Wild battles against Pokémon herds should be double or triple battles. It doe...
+- CCV-111: This looks like a broken recipe. Why is it here? Please justify it to me.
+- CCV-113: Throwing a Pokéball at a Pokémon shouldn't mark it.
+- DR-67: Fire recovery: measure, then tune to half of real-life time
+- KQ-13: This Quest popup is coming up even though I already completed it.
+
 ## 0.56.0 (2026-11-29)
 
 - added cobblemon-conveniences-0.43.1.jar
