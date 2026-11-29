@@ -1,5 +1,255 @@
 # Best Laid Plains: changelog
 
+## 0.59.0 (2026-11-29)
+
+- added Cobblecare-1.6.1.jar
+- added plainolpatches-2.55.1+1.21.1.jar
+- added structuresrestructured-0.3.0+1.21.1.jar
+- removed Cobblecare-1.6.0.jar
+- removed plainolpatches-2.55.0+1.21.1.jar
+- removed structuresrestructured-0.2.3+1.21.1.jar
+
+Tickets closed since the last release:
+- BUG-22: A "select last" option for attachments and suspected mods: A small square but...
+- BUG-23: Instead of having the text "Saved in logs/issues on this PC", add a folder bu...
+- BUG-38: I sent the character "?" to chat and got disconnected
+- CC-37: I can't figure out how to see the Cobblecare diets in EMI (usability/access i...
+- CC-38: Allow us to feed other trainers' Pokémon.
+- CC-39: Scavenging pokémon pick berries and also eat them, so the berries that were s...
+- CC-40: Bugs scaring off creepers isn't reliable. If they get out of range of the eff...
+- CC-41: Scavenging shouldn't send text to the action bar. Also, the SFX should be sou...
+- CC-43: Healing out of battle should also grant friendship, if it doesn't already. Do...
+- CC-44: Feed menu does not reopen after a feed in creative mode (reopens() needs the stack to shrink)
+- CC-45: Heel feature for cobblemon
+- CC-51: Fighting types should like dishes that involve prepared proteins like Cooked...
+- CC-52: Fire Pokémon should melt nearby snow as a friendship benefit (50% of their li...
+- CC-55: Telemetry: how often battle-affection effects fire (crit, status shrug, endure)
+- CC-59: Dog Food should apply the benefits given to Pokémon. Not sure where this shou...
+- CC-69: Pokémon should not use the villager refusal sound effect when they refuse foo...
+- CC-71: Rare Candies don't seem to work
+- CC-76: Held berry eaten in battle by a non-eater aborts the battle (NPE in Berries.consumed)
+- CCA-08: Pokémon conversation topics get their own top-level button
+- CCA-14: I can't interact with this villager by right-clicking.
+- CCA-15: Villagers should request held items that would be good for their Pokémon.
+- CCOR-02: First battle waits ~10 s: Showdown cold start (from GEN-307)
+- CCV-110: These combees are all hovering in place like their AI is frozen.
+- CCV-112: The "stop" interaction shouldn't be available on Lodge hunters since it no-ops.
+- CCV-114: Herd battles crash the server: unregistered herd_leader memory (gilded chest Gimmighoul)
+- CCV-20: Swapping back from the "battle" tab (tab 3) to the "lodge" tab (tab 1) re-ini...
+- CCV-48: Growl doesn't do any damage; why is it showing up as 10.3% here?
+- CCV-57: Bugs with marking Pokémon:
+- CCV-59: Lodge recipe: healing machine via I Choose You tag
+- CCV-60: All these beehives are full, but they're not generating honey. I know it's wi...
+- CCV-73: This hive has 3 bees but no honey.
+- CCV-78: Lodge Pokémon need to roam and take leisurely breaks while resting so they do...
+- CCV-92: server load of Lodge Pokémon
+- CCV-97: The crafting recipes for the new balls aren't coming up in EMI, save for the...
+- CHA-01: Graves that I've already collected still show up in the toll.
+- CHA-02: Create: Charon does not return items that were in my accessories (curio) menu.
+- CHA-03: I did interact with a Charon's Toll, but I believe it's too far away for me t...
+- CHA-04: On the toolbelt bug: It was returned by Charon, but it went to my Accessories...
+- CR-01: Opposed water wheels through a gearbox
+- CR-05: Windmill bearing shows no goggle tooltip on Alpha
+- CR-07: This tooltip should be organized similar to the Steam boiler (height / free a...
+- CRR-03: Per-raider damage attribution for required_damage in the shared battle
+- CRR-04: Self-KO AI-path GameTest stalls with no Showdown output
+- CRR-05: CRR works without Battle Extras
+- CRR-07: Star 5 with Myths and Legends hands out ultra-rare species, not legendaries
+- CRR-08: Boss variety by star: star 4 is 80% Sliggoo, star 1 is 29% Combee
+- CRR-09: The boss tile shows 85% HP at turn 1 of a fresh shared raid
+- CRR-13 legwork: progression materials by stage, and a draft per-star loot table
+- CRR-13: revised tables and implementation design (design before code)
+- CRR-14: boss movesets by sequential drafting — design and seeded dry run
+- CRR-17: Smeargle, Ditto and Zoroark raid bosses
+- CRR-27: Census of raid tiers on Stickbun Central vs the configured weights
+- CRR-28: Exploration: shift a crystal's initial star toward what the approaching player's team can handle
+- CRS-01: wind-up Minecart assembler sound issue
+- DEF-01: Seasons: Ecliptic vs Serene; bell-curve crop growth
+- DR-07: Distant Horizon LODs don't include trees anymore. There should be SOME trees,...
+- DR-09: root bootstrap places blocks into unloaded chunks and stalls the server thread (40 s tick)
+- DR-30: Apricorn and Saccharine trees get crowded out in dense forests (sometimes a single leaf block)
+- DR-43: Planted Apricorn trees do not produce fruit
+- DR-45: Floating Apricorn.
+- DR-51: This blue apricorn tree seems to have propagated 3 times, but the others have...
+- DR-59: Giant Dynamic Trees spruce lose a flat slice of trunk at worldgen (setBlock in a far chunk refused), everywhere new terrain generates
+- DR-62: Seasonal foliage: leaves die off in autumn/winter and regrow in spring, so dormancy is visible
+- DR-65: Increase the droprate of rubber wood from rubber trees. The droprate of wood...
+- ENG-01: durable reminders and recurring check-ins
+- ENG-02: routine status goes to a log, messages only for decisions
+- ENG-10: Venus runs on its own when Mercury is down
+- ENG-12: Mercury client startup slowed from ~130 s to ~210 s
+- ENG-16: End a server job that crashed and hangs at exit
+- ENG-17: Live view of Venus client runs in a browser tab
+- ENG-18: Live view of Venus client runs on the phone (LAN), ENG-17 extension
+- ENG-22: Make the tools tests pass again (stale speed-table and log-path tests)
+- ENG-23: Show why a scenario ticket waits (stale runner) and fix it automatically
+- ENG-24: Enforce the working-set limit on Mercury jobs
+- ENG-27: Every job names its issuer; jobs.py shows it
+- ENG-31: Announced server restarts: 10/5/1-minute warnings before downtime
+- ENG-33: Pack CI/CD: gated, batched release of the pack and the Venus survival server
+- ENG-35: Spike: Minecraft clients on Mercury in WSL2 with GPU paravirtualization (no active desktop needed)
+- ENG-52: server_probe: supplied world folder, unrestricted RCON script, timed sampling
+- ENG-54: deploy_mods --ref: build and promote a tagged release without touching the repo
+- ENG-64: Move non-job steps out of ticket_watch into their own scripts
+- GEN-115: The game loaded, and I was attacked twice before I could react. Not very nice...
+- GEN-116: Toolbelt not recovered by Charon.
+- GEN-121: Via Romana map disappeared when I loaded my world in, it would seem.
+- GEN-123: Giant Dynamic Trees (logarithmic growth past the initial stage) - research
+- GEN-123: What would it take to make Dynamic Trees grow at a logarithmic rate past thei...
+- GEN-126: Cobblemon structure generates in the middle of a body of water.
+- GEN-128: Village placed in water. This may be from a mod or datapack I added; please f...
+- GEN-129: Structure placed in water.
+- GEN-12: Stutters on first open: chest, cooking pot, party summary
+- GEN-139: Shore does not blend into coastline.
+- GEN-13: Screen darkens abruptly near rivers
+- GEN-140: Party battles should stay in step with the world
+- GEN-143: Illager Invasion illusioner tower placed in a river
+- GEN-144: "Detected setBlock in a far chunk ... dynamictrees:dynamic_tree" log flood (client only)
+- GEN-147: Structure in water.
+- GEN-14: Sophisticated chest tiers and Farmer's Delight knives for modded metals
+- GEN-15 report: low-spec friend's logs
+- GEN-150: Limit this structure to 1 per 1000 chunks; seriously, they're freaking everyw...
+- GEN-15: Analyse the low-spec friend's logs
+- GEN-162: The Roads More Travelled breaks flowers when it transitions blocks, even for...
+- GEN-165: Holding shift in the jewelcrafting menu rapidly flickers the UI for (I believ...
+- GEN-16: Config tweaks bundle
+- GEN-170: We need to replace Peaceful Surface with a stricter anti-surface-monster mod,...
+- GEN-174: Disable MCA's Choose Your Destiny entirely (player stranded across the ocean)
+- GEN-179: Big lag spike happening now.
+- GEN-182: The previews for placing cogs aren't showing up like they're supposed to. Pro...
+- GEN-183: Lagspike here.
+- GEN-189: Disconnect screen shows a raw HTML error page with no Back button or ESC
+- GEN-18: Merge seed oils and bottle them into cooking oil
+- GEN-192: Clicking on the inventory slots in the "tool swap" menu of the Advanced Tool...
+- GEN-194: You get "bleeding out, may need your help" messages for yourself.
+- GEN-197: Cobblemon Trials Edition leaves trial-spawner block-entity data on plain spawner blocks
+- GEN-201: Thirst: bigger containers by tier, fatigue instead of damage
+- GEN-20: Option: keep ambient sound playing while paused
+- GEN-213: Cobblemon I captured suddenly leveled up to 55
+- GEN-215: Gentler Burnt fire spread
+- GEN-224: My frames are really bad right now, probably snow-related.
+- GEN-226: Client crash: Hoarfrost snow hush iterates the sound map while RSLS changes it
+- GEN-227: Hoarfrost SnowClient.onPlaySound uses a ThreadLocalRandom from the RSLS sound thread (C2ME check throws, event bus catches)
+- GEN-228: World join: first minute stutters from CPU contention; defer and deprioritise background work
+- GEN-232: There's a vanilla bee here. I thought vanilla mobs were disabled.
+- GEN-236: HUGE seconds-long lagspike here.
+- GEN-237: Log spam in the user's play session
+- GEN-241: Pokemon are refusing to eat items in their diets.
+- GEN-244: Getting mid-20s FPS here for no apparent reason.
+- GEN-245: Friendship loss due to low fullness should be reduced by 30%
+- GEN-248: When my defense harshly falls twice in this battle, I should see -4 pips on t...
+- GEN-252: There's a gap between this pane and the copycat block.
+- GEN-254: Give Cobblemon berries the "fruit" tag for Farmer's Delight and make them int...
+- GEN-255: Merge flour from IC2 and Farmer's Delight/Create as a single tag
+- GEN-256: Unify Ic2 coffee beans and Rustic Delight coffee beans and hunt for other uni...
+- GEN-257: Add sweet berries and Cobblemon berries to syrup ingredients
+- GEN-258: A recipe for compatibility between Applied Energistics and Create: New Age to...
+- GEN-259: Despite having narrowed down the column the mysterious cube is in and digging...
+- GEN-260: DH LODs drawn over loaded caves under Complementary (curtains)
+- GEN-265: Polymorph doesn't work in AE2's crafting terminal.
+- GEN-272: Got kicked after trying to use Effortless Building.
+- GEN-275: A Ruined Portal in the Nether transported me to the ocean floor very near bas...
+- GEN-280: Crashed while opening a chest?
+- GEN-286: Weekly session health reports from JFR (frame, render, tick, GC breakdown; JFR not retained)
+- GEN-288: Can't copy banners.
+- GEN-289: Smoke particles are influenced by wind even when surrounded by walls. More di...
+- GEN-291: Drying dirt and rehydrating it to make clay isn't showing up in EMI (A friend...
+- GEN-294: These campfire particles are drawn in front of the DH LoDs. Blocks in LoD ran...
+- GEN-299: Item dupe glitch when placing placeables in Cobblemon using Effortless Building.
+- GEN-307: The Showdown battle never started! AAAA! Okay it actually did it just took li...
+- GEN-30: Small questions
+- GEN-317: New Age connectors with C&A accumulators: GameTest
+- GEN-334: Traders still offer dye. Didn't we fix this?
+- GEN-337: Sooty / burnt blocks never decay back to their old state. They should, and yo...
+- GEN-339: Still getting the issue where placing many blocks with Effortless Building pl...
+- GEN-33: EMI fails to bake search entries for our tin/copper/silver weapons
+- GEN-340: FE is not moving from outer docking connector to inner docking connector
+- GEN-349: Remove XeKr's Decoration (census, replacement map, sweep)
+- GEN-34: Data errors: loot tables, Ironworks smithing recipes, Sable copycat tags, Cobblemon presets
+- GEN-35 investigation: intermittent "Trying to access unbound value: create:..." boot crash
+- GEN-350: Recipe conflict.
+- GEN-353: Remove Magic Vibe Decorations (census, replacement map, sweep)
+- GEN-35: Intermittent server boot crash in XeKr's Decoration mimic walls
+- GEN-368: Gap in the fence—rendering issue, since it appears when I zoom in or approach.
+- GEN-36: Audit remaining KubeJS data now that Plain Ol' Patches exists
+- GEN-379: Server stalls for seconds after player logins (blocking chunk loads at join)
+- GEN-386: IC2 Rubber trees grow taller than 4 blocks now but still only drop 4 when cho...
+- GEN-388: Docking connector not acceptiung liquids
+- GEN-38: Sophisticated Storage tier upgrades accept modded metals (GEN-14 scaled back)
+- GEN-393: Remove this Pancakes recipe from Supplementaries; it's superceded by the one...
+- GEN-396: Allow flour in this recipe (Cobblemon's ice cream cone)
+- GEN-397: Flour in this recipe as well—needs audit for additional recipes.
+- GEN-398: Vivichoke dip should stack to 16.
+- GEN-399: Odd lag spike a moment ago that also delayed the playing of sound effects.
+- GEN-400: Flight Controller ponders aren't helpful
+- GEN-407: Opening a gilded chest (or possibly gimmighoul) with snow atop it causes a di...
+- GEN-412: Raid UI persists after leaving the raid
+- GEN-45: I can't place sugarcane on blocks eroded by The Roads More Traveled.
+- GEN-47 design note: shouldered Pokémon in Fight or Flight (2026-10-10)
+- GEN-47: Cobblemon: Fight or Flight should let shouldered Pokémon participate, and tak...
+- GEN-52: Jade shows how much water a Thirst container holds
+- GEN-53: Seasonal crop fertility curve (Ecliptic Seasons, 24 solar terms)
+- GEN-63: Need to adjust the FTF preset for Altitudinous to have a smoother falloff at...
+- GEN-72: Some Wheat reports a growth rate of 1.13x and others report a growth rate of...
+- GEN-75: Lagspike when opening the Farmer's Delight pot.
+- GEN-82: Realistic Stress Minecart Assembler desync issue with linked carts
+- GEN-86: This chest is invisible. Why?
+- IC2-14: Solar Panels do not produce energy.
+- IC2-15: Solar panels DO produce energy, but cannot transfer it to IC2 machines (both...
+- IC2-20: Add thirst data to the IC2 drinks.
+- INV-01 Investigation Report
+- INV-01: Whole-PC hard freezes during play
+- JOBS-01: notify the Orchestrator when a job fails unexpectedly
+- KAR-01: Church / altar freezes the server thread until the watchdog kills it
+- KAR-11: Small Village Board fixes
+- KAR-14: Reputation attached to karma
+- KAR-16 value table: tier × materials × minutes × repetition
+- KAR-16: Karma rebalance spec (user's model, 2026-10-08)
+- KAR-16: Rebalance Karma rewards: tier x effort x repetition model
+- KAR-18: GameTest server for mca-karma (spike first)
+- KAR-19: KAR-09 client regression check: Cobblemon integration and pastimes
+- KAR-25: The journal should show the quests that you've currently reserved.
+- KAR-27: The details screen of a prayer for a specific building should include details...
+- KAR-35: Villagers drop their inventory on death although drops are off (INV-011)
+- KAR-42: Allow us to lay stacks of food on the altar at a time.
+- KQ-05: Village Board remembers the page
+- KQ-11: Villagers should request jewelry from Iron's Gems n' Jewelry, because current...
+- MM-04: Broken cursed armor can't be removed
+- PACK-01: player pack must not redistribute third-party files
+- PACK-03: Remove Create: Big Cannons and its add-ons
+- PACK-05: Add Create: Gears and Tavern
+- PH-04: Attach mode: test in the user's own running game
+- PH-05: Attach mode: window size on scaled displays; 'Harness active' label
+- PH-06: Server-side bot players for multiplayer tests
+- PH-07: Harness answers before the first resource reload (atlas race on Venus create)
+- PH-10: Selftest check 37 fails on Alpha: Petrichor cinematic and subtitle layers vary between frames
+- PNP-05: Rivers on the eroded terrain: render, then wire
+- PNP-105: Water-wall scan over a whole landmass
+- PNP-112: A stone or ruin block at a tree origin differs between runs of one seed
+- PNP-115: River flows illogically here.
+- PNP-116: Illogical barrier where there should be a waterfall.
+- PNP-117: Dry blocks in the river.
+- PNP-118: Missing water blocks.
+- PNP-12 findings: review of Plains and Peaks
+- PNP-131: Biome borders follow the 32-block plate-world cell grid (straight snow edges)
+- PNP-14: Sediment routing (row 1)
+- PNP-15: Physical base level (row 2)
+- PNP-16: Water-balance lakes and sediment infill (row 3)
+- PNP-17: Rounding-aware carve (row 5)
+- PNP-18: Water table and springs (row 7)
+- PNP-19: Simulated coast (row 10)
+- PNP-56: Isostatic rebound in the erosion loop (ranges step 1, MVP)
+- PNP-57: Mountain ranges from uplift belts, biomes untouched (MVP)
+- PNP-66: Dynamic land/sea mask (coastline shape from the simulation)
+- PNP-67: No depression filling in the stage loop
+- PNP-68: Late basin event
+- PNP-69: Lakes: a blend between the current render and the restored basins
+- PT-10: `hunt` once refused a player just out of a boat near the end of night
+- TD-01: Crafted Pokemon foods: bouquet, trail mix, egg carton, eggnog; sugar-cube teas
+- VENUS-05: client parity check, Mercury vs Venus (VENUS-04 done-when)
+- VENUS-06: sync whole branch servers to Venus, so host auto can use it
+- VENUS-07: Venus as the multiplayer server (replace Winternode)
+
 ## 0.58.0 (2026-11-29)
 
 - added dynamicroots-0.64.1.jar

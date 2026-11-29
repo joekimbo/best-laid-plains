@@ -6449,8 +6449,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-6-0.pw.toml"
-hash = "c521c540d2e422f2351ee0682b100cd4dc9a434f8a5573ee05008ebc05fe8dbd"
+file = "mods/cobblecare-1-6-1.pw.toml"
+hash = "dc901b5de67e23f2bdc4c0a812a99d42790b0e8f4618a22454a468cdb609c516"
 metafile = true
 
 [[files]]
@@ -7679,8 +7679,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-2-55-0-1-21-1.pw.toml"
-hash = "d2ae5ea74f2f0781cefa69ec97f87b66d87c7d2ddb16507619026bdf379e625c"
+file = "mods/plainolpatches-2-55-1-1-21-1.pw.toml"
+hash = "8e6e2646aca73ebe2178aae686009a68d0eac7809321b55ed62cc5b1c2032bd8"
 metafile = true
 
 [[files]]
@@ -7979,8 +7979,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-2-3-1-21-1.pw.toml"
-hash = "fb08719b9c5d3cdf1bf8ffe51885207c8b1643eacc8e58c2f3a0afb23116f027"
+file = "mods/structuresrestructured-0-3-0-1-21-1.pw.toml"
+hash = "6f699390b2778b8dacffc13aeccfed8d3b5a4e181eb679167dd347260eb39727"
 metafile = true
 
 [[files]]
