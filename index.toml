@@ -6449,8 +6449,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-5-3.pw.toml"
-hash = "50d983798dc5c72e16a6a5e5715283f02eaf37227a092f9ec7206cef0b80a256"
+file = "mods/cobblecare-1-6-0.pw.toml"
+hash = "c521c540d2e422f2351ee0682b100cd4dc9a434f8a5573ee05008ebc05fe8dbd"
 metafile = true
 
 [[files]]
@@ -6779,8 +6779,8 @@ hash = "4c6f2232e99ddc3361bbd19fe7ec73a67c3650f732cb7c300ffc354dc672f893"
 metafile = true
 
 [[files]]
-file = "mods/create-flight-control-ponders-0-4-0-mc1-21-1-neoforge.pw.toml"
-hash = "e40d66dbcd9a3dd7274a476abca88c01cf2983e1dc64c03e0823d84f8f4bad0e"
+file = "mods/create-flight-control-ponders-0-5-0-mc1-21-1-neoforge.pw.toml"
+hash = "c8312669d6fba2d80177ac77b52d58205e6f613a77dba66520fc83b5f83dde81"
 metafile = true
 
 [[files]]
@@ -6994,8 +6994,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-63-1.pw.toml"
-hash = "0fc8ef14e214f30b272e09f733610239be872c0dd4ff2d95a610f084bdf7b444"
+file = "mods/dynamicroots-0-63-2.pw.toml"
+hash = "e4575158db3d23f8eea96458d6fcb23efde0c055c48575afc73226d4e85bed5c"
 metafile = true
 
 [[files]]
@@ -7679,8 +7679,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-2-54-1-1-21-1.pw.toml"
-hash = "2de0f6756b9f1fea273fdbbcb61e3752eacae263b07696d398e6eea91f05f29c"
+file = "mods/plainolpatches-2-55-0-1-21-1.pw.toml"
+hash = "d2ae5ea74f2f0781cefa69ec97f87b66d87c7d2ddb16507619026bdf379e625c"
 metafile = true
 
 [[files]]

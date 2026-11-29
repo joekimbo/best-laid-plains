@@ -1,5 +1,30 @@
 # Best Laid Plains: changelog
 
+## 0.55.0 (2026-11-29)
+
+- added Cobblecare-1.6.0.jar
+- added create_flight_control_ponders-0.5.0-mc1.21.1-neoforge.jar
+- added dynamicroots-0.63.2.jar
+- added plainolpatches-2.55.0+1.21.1.jar
+- removed Cobblecare-1.5.3.jar
+- removed create_flight_control_ponders-0.4.0-mc1.21.1-neoforge.jar
+- removed dynamicroots-0.63.1.jar
+- removed plainolpatches-2.54.1+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-74: Sophisticated Backpacks integration: A backpack upgrade that automatically fe...
+- DR-70: Open-grown cherries should fork more readily
+- GEN-340: FE is not moving from outer docking connector to inner docking connector
+- GEN-350: Recipe conflict.
+- GEN-373: Alpha: burnt_dt 1.2.7 calls a class burnt_basic 1.10.5.4 removed (NoClassDefFoundError when fire burns a tree base)
+- GEN-383: Allow rain to quench forest fires and extinguish them. Currently seems unable...
+- GEN-394: This tooltip doesn't display any additional information when I press shift to...
+- GEN-402: Sable force-load ticket crashes the server at boot (DH chunk hook before Chunky)
+- GEN-403: Client freezes on a resource reload (last line: Sophisticated Backpacks shape fallback, backpack models fail under ModernFix)
+- GEN-404: Party audit: Occupied Pokéballs eject raises a false 'unexplained' alert
+- GEN-405: Sophisiticated Backpacks/Storage music disc player upgrades should scale volu...
+- GEN-406: Create: Connected CME during parallel mod construction crashes server boot
+
 ## 0.54.0 (2026-11-29)
 
 - added cobblemoncorrections-0.7.1+1.21.1.jar
