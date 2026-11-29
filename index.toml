@@ -6559,13 +6559,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-6-0-1-21-1.pw.toml"
-hash = "07516d0faea79dd03f0113a23f3478bf9550bf0f75c1852fe726e1b07082eab1"
+file = "mods/cobblemoncorrections-0-7-1-1-21-1.pw.toml"
+hash = "9f44697f7887d381ca2adfc2be720353fa34d33b0d60fa6ad397ce0b1df86413"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-15-1.pw.toml"
-hash = "bfbe0cfe56a87e0fa9e435b808543eec7d22cd0e6aa21cfba7a470beda5fd399"
+file = "mods/cobblemonraidrevolution-neoforge-0-15-3.pw.toml"
+hash = "fe64011fad32ebabcce90fcc621d9115ca6b9e63c056176f8c5492d28175876e"
 metafile = true
 
 [[files]]
@@ -6789,6 +6789,11 @@ hash = "0d2d58e20e30b902f330256259839ec32d97f9854ea9c7982508cf926137a6e2"
 metafile = true
 
 [[files]]
+file = "mods/create-gears-and-tavern.pw.toml"
+hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
+metafile = true
+
+[[files]]
 file = "mods/create-i-choose-you-0-4-2.pw.toml"
 hash = "4d405a0a9f0c11208d0e4f24114496e20c12ec835440871b1a72f5605a13615b"
 metafile = true
@@ -6989,8 +6994,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-62-0.pw.toml"
-hash = "7f8b0be18fdd524a72b4ae5f0134fedf5cf005915624b66098afc4a47da164c5"
+file = "mods/dynamicroots-0-63-1.pw.toml"
+hash = "0fc8ef14e214f30b272e09f733610239be872c0dd4ff2d95a610f084bdf7b444"
 metafile = true
 
 [[files]]
@@ -8099,8 +8104,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-2-0-1-21-1.pw.toml"
-hash = "50b917aeb1a91b0c9f284016f119b1405d9f0fb78bdf65009b58ec230b54060e"
+file = "mods/whenitrains-0-3-0-1-21-1.pw.toml"
+hash = "a89e6d6f55275fdbbd17bf839106e929837c55c7e1869f754c1bbc71d0689dd7"
 metafile = true
 
 [[files]]

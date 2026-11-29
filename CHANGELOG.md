@@ -1,5 +1,38 @@
 # Best Laid Plains: changelog
 
+## 0.54.0 (2026-11-29)
+
+- added cobblemoncorrections-0.7.1+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.15.3.jar
+- added creategearsandtavern-1.2.0-1.21.1.jar
+- added dynamicroots-0.63.1.jar
+- added whenitrains-0.3.0+1.21.1.jar
+- removed cobblemoncorrections-0.6.0+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.15.1.jar
+- removed dynamicroots-0.62.0.jar
+- removed whenitrains-0.2.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CCA-22: I wanna spectate this battle a villager is fighting! We can reuse the logic f...
+- CCV-108: Magnemite got stuck on this fence. Is there a "stuck" detector in our follow...
+- CICY-11: Right clicking with a wrench on a mechanical healing machine adjusts the grap...
+- CRR-30: I can't join a raid that someone else is already in that hasn't started, effe...
+- DR-53: Tree is forking strangely. What caused this?
+- DR-69: Weathering: stale root list size after the surface revert
+- FCP-03: Googles overlap tooltip's first line.
+- GEN-269: Allow the randomizer tool to place blocks into copycats.
+- GEN-382: Reduce the speed at which the fire spreads to 33% it's current speed, whcih c...
+- GEN-383: Allow rain to quench forest fires and extinguish them. Currently seems unable...
+- GEN-394: This tooltip doesn't display any additional information when I press shift to...
+- KAR-53: Villagers trying to access the church get to the pressure plate and then imme...
+- KAR-54: A bunch of villagers are grouped up here like their pathfinding failed.
+- KAR-55: These characters are reading on the roof of the reading room.
+- KAR-56: Allow un-reserving quests from the journal menu.
+- KAR-57: Answering prayers should grant standing in a village.
+- KAR-58: A way to ask one villager to lead me to another villager via the Interact men...
+- KAR-59: Allow using either raw or refined copper/gold for this recipe for rose gold d...
+- KAR-60: These three villagers somehow ended up ~50 blocks underground.
+
 ## 0.53.0 (2026-11-29)
 
 - added Cobblecare-1.5.3.jar
