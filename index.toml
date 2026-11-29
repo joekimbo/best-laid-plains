@@ -6479,8 +6479,8 @@ hash = "b21616a2834c109886bef61132ea1d0ebf901d4740b7cb128793ed696986ff6c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-42-4.pw.toml"
-hash = "8e0d8048c2526e34bac50d37fb493c2e9461fe12b0edc1d3591fb5e0a4e52fb5"
+file = "mods/cobblemon-conveniences-0-43-1.pw.toml"
+hash = "8763e605075da6c857e302c8e4a2d6d6bb5cf47c8033bf9e20043a3afa58498d"
 metafile = true
 
 [[files]]
@@ -7504,8 +7504,8 @@ hash = "c8af6852245159b863a5dd8a1742bf00237d1c01f1f7a4726d5ddc6caec379f2"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-6-4.pw.toml"
-hash = "2467c844510ef49a3d55092a27e6b3754a0216b352ef1266704eb737e0d52de7"
+file = "mods/mca-karmic-quests-0-7-0.pw.toml"
+hash = "f2961441437b89b7768ca6119d1e2fe8f6a39a5d088936119511188d3797d460"
 metafile = true
 
 [[files]]

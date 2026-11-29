@@ -1,5 +1,26 @@
 # Best Laid Plains: changelog
 
+## 0.56.0 (2026-11-29)
+
+- added cobblemon-conveniences-0.43.1.jar
+- added mca-karmic-quests-0.7.0.jar
+- removed cobblemon-conveniences-0.42.4.jar
+- removed mca-karmic-quests-0.6.4.jar
+
+Tickets closed since the last release:
+- CC-74: Sophisticated Backpacks integration: A backpack upgrade that automatically fe...
+- CCV-109: Wild battles against Pokémon herds should be double or triple battles. It doe...
+- CCV-111: This looks like a broken recipe. Why is it here? Please justify it to me.
+- CCV-113: Throwing a Pokéball at a Pokémon shouldn't mark it.
+- DR-70: Open-grown cherries should fork more readily
+- GEN-373: Alpha: burnt_dt 1.2.7 calls a class burnt_basic 1.10.5.4 removed (NoClassDefFoundError when fire burns a tree base)
+- GEN-402: Sable force-load ticket crashes the server at boot (DH chunk hook before Chunky)
+- GEN-403: Client freezes on a resource reload (last line: Sophisticated Backpacks shape fallback, backpack models fail under ModernFix)
+- GEN-404: Party audit: Occupied Pokéballs eject raises a false 'unexplained' alert
+- GEN-405: Sophisiticated Backpacks/Storage music disc player upgrades should scale volu...
+- GEN-406: Create: Connected CME during parallel mod construction crashes server boot
+- KQ-13: This Quest popup is coming up even though I already completed it.
+
 ## 0.55.0 (2026-11-29)
 
 - added Cobblecare-1.6.0.jar
