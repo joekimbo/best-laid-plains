@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.65.0 (2026-11-30)
+
+- added cobblemoncorrections-0.8.1+1.21.1.jar
+- added plainolpatches-3.0.0+1.21.1.jar
+- added sable_pathfinding_compat-1.1.4.jar
+- removed cobblemoncorrections-0.8.0+1.21.1.jar
+- removed plainolpatches-2.55.3+1.21.1.jar
+- removed sable_pathfinding_compat-1.1.2.jar
+
+Tickets closed since the last release:
+- CCOR-04: Pasture block Pokémon should try to spread out, though without staying in the...
+- CCV-117: Can't select the only opposing Pokémon here.
+- ELB-02: Drinking from murky water should require a sipping animation. I accidentally...
+- GEN-416: Another instance of the invisible spider bug. It only became visible around 4...
+- GEN-417: Idek, weird unloaded patch of the world
+
 ## 0.64.0 (2026-11-30)
 
 - added cobblemoncorrections-0.8.0+1.21.1.jar
