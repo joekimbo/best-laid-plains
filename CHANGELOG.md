@@ -1,5 +1,18 @@
 # Best Laid Plains: changelog
 
+## 0.63.0 (2026-11-30)
+
+- added cobblemonraidrevolution-neoforge-0.16.1.jar
+- added scry-0.1.8.jar
+- removed cobblemonraidrevolution-neoforge-0.15.6.jar
+- removed scry-0.1.6.jar
+
+Tickets closed since the last release:
+- CCV-115: Capturing a Pokémon from a pack battle results in "the battle was fled"
+- CRR-35: Remove the Leave pathway (the forfeit option replaces it)
+- CRR-38: Revive used during a turn may not apply to an entity-backed raider's Pokemon (knockout11)
+- GEN-409: Not seeing EMI menu in AE console?
+
 ## 0.62.0 (2026-11-29)
 
 - added cobblemon-conveniences-0.43.3.jar
