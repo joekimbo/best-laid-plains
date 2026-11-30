@@ -1,5 +1,20 @@
 # Best Laid Plains: changelog
 
+## 0.61.0 (2026-11-29)
+
+- added cobblemonraidrevolution-neoforge-0.15.5.jar
+- added plainolpatches-2.55.3+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.15.3.jar
+- removed plainolpatches-2.55.1+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-03: I'm trapped on the airship! Corviknight can't fly off, and I can't mount it u...
+- CRR-33: Raids should send out the selected Pokémon, not the first in party. In this c...
+- CRR-34: No battle menu when raid begins, so raid cannot progress.
+- CRR-36: Battle UI is stuck on screen after forfeiting a raid and being ejected from t...
+- GEN-414: Bug with connecting wires directly to chargers.
+- GEN-415: Crashed idk lol
+
 ## 0.60.0 (2026-11-29)
 
 - added framedoctor-0.2.3+1.21.1.jar
