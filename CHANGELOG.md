@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.62.0 (2026-11-29)
+
+- added cobblemon-conveniences-0.43.3.jar
+- added cobblemonraidrevolution-neoforge-0.15.6.jar
+- removed cobblemon-conveniences-0.43.2.jar
+- removed cobblemonraidrevolution-neoforge-0.15.5.jar
+
+Tickets closed since the last release:
+- CCV-115: Capturing a Pokémon from a pack battle results in "the battle was fled"
+- CRR-33: Raids should send out the selected Pokémon, not the first in party. In this c...
+- CRR-34: No battle menu when raid begins, so raid cannot progress.
+- CRR-36: Battle UI is stuck on screen after forfeiting a raid and being ejected from t...
+- GEN-414: Bug with connecting wires directly to chargers.
+
 ## 0.61.0 (2026-11-29)
 
 - added cobblemonraidrevolution-neoforge-0.15.5.jar
