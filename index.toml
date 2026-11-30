@@ -6193,6 +6193,10 @@ file = "kubejs/data/spawnanimations/function/internal/entity/ehs/pehkui/unhide.m
 hash = "b0fdf3b3de4c1c7adbb251f6065074958c1ad1865ef5c5614f4347086a9ed1d3"
 
 [[files]]
+file = "kubejs/data/spawnanimations/tags/entity_type/always_poof_animation.json"
+hash = "2a0aa6487ee48bf4ac4af02b56f1e38ab23b9f1d8cfd490aa7a266794e4785fb"
+
+[[files]]
 file = "kubejs/data/surfacesamples/loot_table/blocks/quartz_ore_sample.json"
 hash = "f572a83f8622f8ae5604386673be584d83cfebad4f63dec60847477d7d7f7b6a"
 
@@ -6559,8 +6563,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-7-1-1-21-1.pw.toml"
-hash = "9f44697f7887d381ca2adfc2be720353fa34d33b0d60fa6ad397ce0b1df86413"
+file = "mods/cobblemoncorrections-0-8-0-1-21-1.pw.toml"
+hash = "9757e6244ce5d8a3ea50c2284e07a5a746f6555375f6d7f7d62d0064d1fbec5e"
 metafile = true
 
 [[files]]
@@ -7029,8 +7033,8 @@ hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
 metafile = true
 
 [[files]]
-file = "mods/electrolyteboogaloo-0-1-0-1-21-1.pw.toml"
-hash = "c78c32d8a8c4f358a1085ddf070dffba292225e0ca754cdc70595003b95741d1"
+file = "mods/electrolyteboogaloo-0-2-1-1-21-1.pw.toml"
+hash = "84c7b6b78b7118e2e3f7d5308449aae541df7dd88d5e6c6c7e11e034edbb25b7"
 metafile = true
 
 [[files]]
@@ -7499,8 +7503,8 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-9-2.pw.toml"
-hash = "c8af6852245159b863a5dd8a1742bf00237d1c01f1f7a4726d5ddc6caec379f2"
+file = "mods/mca-karma-4-10-2.pw.toml"
+hash = "68f3426ade38052b77c4ae2f95ec0538011835e41c47dd0efaf6d1e38418899e"
 metafile = true
 
 [[files]]

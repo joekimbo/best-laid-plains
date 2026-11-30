@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.64.0 (2026-11-30)
+
+- added cobblemoncorrections-0.8.0+1.21.1.jar
+- added electrolyteboogaloo-0.2.1+1.21.1.jar
+- added mca-karma-4.10.2.jar
+- removed cobblemoncorrections-0.7.1+1.21.1.jar
+- removed electrolyteboogaloo-0.1.0+1.21.1.jar
+- removed mca-karma-4.9.2.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCV-117: Can't select the only opposing Pokémon here.
+- CRR-35: Remove the Leave pathway (the forfeit option replaces it)
+- CRR-38: Revive used during a turn may not apply to an entity-backed raider's Pokemon (knockout11)
+- ELB-02: Drinking from murky water should require a sipping animation. I accidentally...
+
 ## 0.63.0 (2026-11-30)
 
 - added cobblemonraidrevolution-neoforge-0.16.1.jar

@@ -1,0 +1,8 @@
+{
+  "//comment": "GEN-416: spiders and cave spiders play the poof animation (like vex, slimes and magma cubes) instead of digging up, so they never stay hidden on a wall or ceiling; they stay in Spawn Animations' own dig_up_animation tag, which this list needs.",
+  "replace": false,
+  "values": [
+    "minecraft:spider",
+    "minecraft:cave_spider"
+  ]
+}
