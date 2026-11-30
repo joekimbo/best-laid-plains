@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.60.0 (2026-11-29)
+
+- added framedoctor-0.2.3+1.21.1.jar
+- added scry-0.1.6.jar
+- removed framedoctor-0.2.2+1.21.1.jar
+- removed scry-0.1.5.jar
+
+Tickets closed since the last release:
+- CC-76: Held berry eaten in battle by a non-eater aborts the battle (NPE in Berries.consumed)
+- GEN-252: There's a gap between this pane and the copycat block.
+- GEN-379: Server stalls for seconds after player logins (blocking chunk loads at join)
+- GEN-384: opening the ic2 wiki gave me xray vision
+- GEN-408: EMI menu disappears in AE2 wireless crafting terminal after crafting an item.
+
 ## 0.59.0 (2026-11-29)
 
 - added Cobblecare-1.6.1.jar
