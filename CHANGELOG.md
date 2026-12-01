@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.68.0 (2026-12-01)
+
+- added sable_pathfinding_compat-1.2.0.jar
+- removed sable_pathfinding_compat-1.1.4.jar
+
+Tickets closed since the last release:
+- GEN-423: Pokemon fainting in Raid dens drop their items, allowing them to be duplicated
+
 ## 0.67.0 (2026-12-01)
 
 - added cobblemonraidrevolution-neoforge-0.16.4.jar
