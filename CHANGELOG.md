@@ -1,5 +1,33 @@
 # Best Laid Plains: changelog
 
+## 0.69.0 (2026-12-01)
+
+- added plainolpatches-3.0.1+1.21.1.jar
+- removed plainolpatches-3.0.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CCV-70: An add to Cobblemon Conveniences that makes Pokémon follow you more aggressiv...
+- CCV-77: Two Lodge Pokémon pathing into each other get stuck for a bit.
+- CRR-06: Party strip 40% fade needs an offscreen composite (ImmediatelyFast ignores shader colour)
+- CRR-47: Using the "swap places" command during a raid means we no longer have access...
+- ENG-05: an all-threads memory stress test for Mercury (Windows) before the 2×32 GB kit
+- ENG-07: Mercury CPU upgrade (Ryzen 5000), 4×16 GB test, and Jupiter from the leftovers
+- ENG-20: Automatic backup of the user's personal files to Venus
+- ENG-34: Client scenarios on Mercury: host auto runs them where a client can start first
+- ENG-36: Spike: offscreen Minecraft clients on Mercury without a desktop (GLFW null platform + Mesa OSMesa; GPU variant)
+- ENG-37: Estimate accuracy: expected vs actual time, job and task level
+- ENG-40: Detect peer sessions stalled by an API error
+- FD-01: Snow cover draw cost (Hoarfrost cover meshes, from GEN-224)
+- GEN-230: Big freeze a sec ago.
+- GEN-279: 0.5s lag spike here.
+- GEN-322: Allow putting the brush on the toolbelt
+- GEN-324: Add blueprint to toolbelt
+- GEN-427: Burnt planks should only have a 1/6th chance of crushing into ash since you c...
+- PNP-03: World generation time budget (deferred)
+- PNP-04: Caves everywhere, especially in mountains
+- PNP-125: Plain Ol' Pregen: distance-ordered pregeneration around recent player positions, running slowly with players online
+- PSI-01: Weekly session health reports from JFR (frame, render, tick, GC)
+
 ## 0.68.0 (2026-12-01)
 
 - added sable_pathfinding_compat-1.2.0.jar
