@@ -1,5 +1,16 @@
 # Best Laid Plains: changelog
 
+## 0.67.0 (2026-12-01)
+
+- added cobblemonraidrevolution-neoforge-0.16.4.jar
+- removed cobblemonraidrevolution-neoforge-0.16.3.jar
+
+Tickets closed since the last release:
+- CCV-118: Switching in a herd battle softlocks the battle
+- CRR-47: Using the "swap places" command during a raid means we no longer have access...
+- CRR-49: Forfeiting after somehow having 2 slots occupied during a raid battle (bug wh...
+- GEN-423: Pokemon fainting in Raid dens drop their items, allowing them to be duplicated
+
 ## 0.66.0 (2026-12-01)
 
 - added cobblemon-conveniences-0.43.4.jar
