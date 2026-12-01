@@ -1,5 +1,24 @@
 # Best Laid Plains: changelog
 
+## 0.66.0 (2026-12-01)
+
+- added cobblemon-conveniences-0.43.4.jar
+- added cobblemonraidrevolution-neoforge-0.16.3.jar
+- removed cobblemon-conveniences-0.43.3.jar
+- removed cobblemonraidrevolution-neoforge-0.16.1.jar
+
+Tickets closed since the last release:
+- CCOR-04: Pasture block Pokémon should try to spread out, though without staying in the...
+- CCV-118: Switching in a herd battle softlocks the battle
+- CRR-39: Raid fixes: checks for the next multiplayer session
+- CRR-47: Using the "swap places" command during a raid means we no longer have access...
+- CRR-49: Forfeiting after somehow having 2 slots occupied during a raid battle (bug wh...
+- GEN-238: Cobblemon who faint snap back to their idle animation after their faint anima...
+- GEN-408: EMI menu disappears in AE2 wireless crafting terminal after crafting an item.
+- GEN-413: Cap the star rating to 3 for single-member raids.
+- GEN-416: Another instance of the invisible spider bug. It only became visible around 4...
+- GEN-417: Idek, weird unloaded patch of the world
+
 ## 0.65.0 (2026-11-30)
 
 - added cobblemoncorrections-0.8.1+1.21.1.jar
