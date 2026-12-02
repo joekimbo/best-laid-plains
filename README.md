@@ -17,6 +17,10 @@ You need [Prism Launcher](https://prismlauncher.org/) and a Minecraft Java accou
    Keep the computer online until the game window opens.
 3. Join the server from *Multiplayer* with the address you were given. Give the game at least 8 GB of RAM (the instance asks for 8 GB).
 
+**Before joining pack 0.71.0 or later: update NeoForge once.** The updater does not change Prism's NeoForge version. In Prism:
+*Edit instance* → *Version* → *NeoForge* → *Change version* → **21.1.267**, then press *Play*. Players still on 21.1.259 will fail to start
+or join with the new mods.
+
 **Updates arrive by themselves.** Every time you press *Play*, the updater checks this repository and installs what changed (new or
 updated mods, config changes) before the game starts. You don't import anything again unless you are told a new zip is needed
 (that happens only when one of the private files changes).
