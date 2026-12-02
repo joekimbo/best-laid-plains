@@ -6568,8 +6568,8 @@ hash = "1c7658ee9be96b29361ada2414e9f01c442ba75c1234975fec0fd7884bfb1e7b"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-17-1.pw.toml"
-hash = "f6a4060a218df6c2d768e76f027a37e177e3c8399d0ec65c02395854e6c4d8a1"
+file = "mods/cobblemonraidrevolution-neoforge-0-18-1.pw.toml"
+hash = "eb1036951afedea4dc1a7c3528420c0e810584d51c54e412a4bcd483cd269775"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-5-0.pw.toml"
-hash = "182252e94d005f1a5f64a2c66ebf7037674073e780b0a221a24f374e60d2164e"
+file = "mods/create-i-choose-you-0-5-1.pw.toml"
+hash = "ff35085e945827822c285b24a94cb33e7d8448e18009e40965eb24f90d4f4987"
 metafile = true
 
 [[files]]
@@ -7683,8 +7683,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-3-1-2-1-21-1.pw.toml"
-hash = "36d578f0a4fe9f77dfc671fd16ae2ada07a62bb7727669ee9020cbead0fd5145"
+file = "mods/plainolpatches-3-1-3-1-21-1.pw.toml"
+hash = "f138473e6d611ca0cef21c411bfe9d9eb9046131ebfd84eb248f3e711c0b68a2"
 metafile = true
 
 [[files]]
@@ -7833,8 +7833,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-3-0.pw.toml"
-hash = "67e78101f2e53a487e3950c518e448c06f1b6eebfb026b089b867752b0d9412c"
+file = "mods/sable-pathfinding-compat-1-4-0.pw.toml"
+hash = "713b4ffacf667f039340bdc25276be7be2e9cece4ea0ebbb76d795dfbbde7a97"
 metafile = true
 
 [[files]]

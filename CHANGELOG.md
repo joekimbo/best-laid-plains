@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.72.0 (2026-12-02)
+
+- added cobblemonraidrevolution-neoforge-0.18.1.jar
+- added create_i_choose_you-0.5.1.jar
+- added plainolpatches-3.1.3+1.21.1.jar
+- added sable_pathfinding_compat-1.4.0.jar
+- removed cobblemonraidrevolution-neoforge-0.17.1.jar
+- removed create_i_choose_you-0.5.0.jar
+- removed plainolpatches-3.1.2+1.21.1.jar
+- removed sable_pathfinding_compat-1.3.0.jar
+
+Tickets closed since the last release:
+- GEN-428: Snow texture on pulverized cobblestone flickers and glitches. The flashing is...
+
 ## 0.71.0 (2026-12-02)
 
 **Before joining: in Prism, Edit instance > Version > NeoForge > Change version > 21.1.267.**
