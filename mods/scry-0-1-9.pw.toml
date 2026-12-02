@@ -1,0 +1,8 @@
+name = "scry-0.1.9"
+filename = "scry-0.1.9.jar"
+side = "client"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/scry-0.1.9.jar"
+hash-format = "sha512"
+hash = "f34613217a6b0947529f5e2d76dd01881c827f7b9a4310e55cd7b3f0237a1cec1b0baac1f6458a5d8a66324826286299395175e56eaaf97fa6692c145eb9044e"

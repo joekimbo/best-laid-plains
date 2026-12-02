@@ -1,13 +1,13 @@
 name = "Cobblemon Battle Tower"
-filename = "cobblemon_battle_tower-neoforge-1.11.23.jar"
+filename = "cobblemon_battle_tower-neoforge-1.11.24.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/v19DG9nW/versions/hzDUcNDj/cobblemon_battle_tower-neoforge-1.11.23.jar"
+url = "https://cdn.modrinth.com/data/v19DG9nW/versions/ZOUIqmra/cobblemon_battle_tower-neoforge-1.11.24.jar"
 hash-format = "sha512"
-hash = "69b935410e4449326318d05f1a19c2e64c94b30d84014ca04d266ff2bf0d1cb323f220308fd1bfcf629474b9fdf57bc2c694f6d186592922cf88d77b36ef7914"
+hash = "51a7b265e1fc9a1e3d25b4774b15b5896893127ab9721d473eeca12c67d1581c3a1fa9ae6b2a90686633a44305ee90b026b303a395d1e4190e88930577ba67d4"
 
 [update]
 [update.modrinth]
 mod-id = "v19DG9nW"
-version = "hzDUcNDj"
+version = "ZOUIqmra"

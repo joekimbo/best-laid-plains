@@ -1,5 +1,134 @@
 # Best Laid Plains: changelog
 
+## 0.71.0 (2026-12-02)
+
+**Before joining: in Prism, Edit instance > Version > NeoForge > Change version > 21.1.267.**
+
+- accessories-neoforge-1.1.0-beta.53+1.21.1.jar -> accessories-neoforge-1.1.0-beta.54+1.21.1.jar
+- appliedenergistics2-19.2.18.jar -> appliedenergistics2-19.2.20.jar
+- amendments-1.21-2.1.11-neoforge.jar -> amendments-1.21-2.3.0-neoforge.jar
+- architectury-13.0.11-neoforge.jar -> architectury-13.0.12-neoforge.jar
+- BadOptimizations-2.4.1-1.21.1.jar -> BadOptimizations-3.0.1-1.20.6-1.21.8.jar
+- balm-neoforge-1.21.1-21.0.66.jar -> balm-neoforge-1.21.1-21.0.67.jar
+- beautify+1.21.1-1.9.0.jar -> beautify-3.7.0-neoforge+1.21.1.jar
+- c2me-neoforge-mc1.21.1-0.4.0-alpha.0.123.jar -> c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar
+- CarbonConfig-Neoforge-1.21.1-2.0.2.1.jar -> CarbonConfig-Neoforge-1.21.1-2.0.3.jar
+- catchrate-display-neoforge-2.12.3.jar -> catchrate-display-neoforge-2.12.10.jar
+- cobblemon-battle-extras-neoforge-1.13.45.jar -> cobblemon-battle-extras-neoforge-1.13.47.jar
+- cobblemon_battle_tower-neoforge-1.11.23.jar -> cobblemon_battle_tower-neoforge-1.11.24.jar
+- capturexp-neoforge-1.8.2-1.3.0.jar -> capturexp-neoforge-1.8.4-1.3.0.jar
+- fightorflight-neoforge-0.11.1.jar -> fightorflight-neoforge-0.11.3.jar
+- mega_showdown-neoforge-1.3.0+1.8.2+1.21.1-hotfix.jar -> mega_showdown-neoforge-1.4+1.8.4+1.21.1-release.jar
+- cobblenav-neoforge-2.4.2.jar -> cobblenav-neoforge-2.4.3.jar
+- rbrctai-neoforge-1.21.1-0.16.0-beta.jar -> rbrctai-neoforge-1.21.1-0.16.2-beta.jar
+- timcore-neoforge-1.8.2-1.34.0.jar -> timcore-neoforge-1.8.4-1.38.0.jar
+- Cobblemon-neoforge-1.8.2+1.21.1.jar -> Cobblemon-neoforge-1.8.4+1.21.1.jar
+- collective-1.21.1-8.49.jar -> collective-1.21.1-8.88.jar
+- colorwheel-neoforge-1.3.0+mc1.21.1.jar -> colorwheel-neoforge-1.3.2+mc1.21.1.jar
+- Controlling-neoforge-1.21.1-19.0.5.jar -> Controlling-neoforge-1.21.1-19.0.7.jar
+- copycats-3.0.9+mc.1.21.1-neoforge.jar -> copycats-3.0.11+mc.1.21.1-neoforge.jar
+- climbable_ropes-2.1.4.jar -> climbable_ropes-2.2.3.jar
+- create_aeronautics_throwable_rope_connector-0.4.3.jar -> create_aeronautics_throwable_rope_connector-0.5.1.jar
+- create-aeronautics-bundled-1.21.1-1.3.2.jar -> create-aeronautics-bundled-1.21.1-1.3.3.jar
+- create_connected-1.3.3-mc1.21.1.jar -> create_connected-1.3.4-mc1.21.1.jar
+- copycats-plus-additions-1.4.0-neo.jar -> copycats-plus-additions-1.5.1-neo.jar
+- createdieselgenerators-1.21.1-1.3.15.jar -> createdieselgenerators-1.21.1-1.3.16.jar
+- electroenergetics-1.21.1-1.1.3.jar -> electroenergetics-1.21.1-1.1.4.jar
+- create_flight_control-neoforge-0.7.7.jar -> create_flight_control-neoforge-0.8.5.jar
+- createpropulsion-1.1.5.jar -> createpropulsion-2.1.jar
+- CreateRadiologistics-1.1.3.jar -> CreateRadiologistics-1.1.4.jar
+- fluidlogistics-1.3.1-mc1.21.1.jar -> fluidlogistics-1.3.3-mc1.21.1.jar
+- CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar -> CreativeCore_NEOFORGE_v2.13.55_mc1.21.1.jar
+- curios-neoforge-9.5.1+1.21.1.jar -> curios-neoforge-9.6.1+1.21.1.jar
+- Data_Anchor-neoforge-1.21.1-2.0.0.17.jar -> Data_Anchor-neoforge-1.21.1-2.0.0.18.jar
+- deployer-0.1.3.jar -> deployer-1.1.0.jar
+- dye_depot-1.21.1-neoforge-2.1.2.jar -> dye-depot-1.21.1-neoforge-2.1.3.jar
+- EclipticSeasons-1.21.1-neoforge-0.15.4.jar -> EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar
+- emf_compat_better_combat_neoforge_1.21.1_2.1.1.jar -> emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar
+- emf_compat_core_neoforge_1.21.1_2.3.2.jar -> emf_compat_core_neoforge_1.21.1_2.4.0.jar
+- emi_loot-0.7.9+1.21+neoforge.jar -> emi_loot-0.7.10+1.21+neoforge.jar
+- entity_model_features-3.3.12-1.21-neoforge.jar -> entity_model_features-3.3.15-1.21-neoforge.jar
+- entityculling-neoforge-1.11.3-mc1.21.1.jar -> entityculling-neoforge-1.12.2-mc1.21.1.jar
+- entity_texture_features-7.2.6-1.21-neoforge.jar -> entity_texture_features-7.2.7-1.21-neoforge.jar
+- Explorify v1.6.5.mod.jar -> Explorify v1.6.6.mod.jar
+- extra_gauges-2.1.3.jar -> extra_gauges-2.2.0.jar
+- field-emitters-1.3.0.jar -> field-emitters-neoforge-1.21.1-1.4.0.jar
+- forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar -> forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar
+- fwa+1.21.1-neoforge-1.3.4.jar -> fwa+1.21.1-neoforge-1.3.10.jar
+- fzzy_config-0.7.7+1.21+neoforge.jar -> fzzy_config-0.7.7+fix1+1.21+neoforge.jar
+- geckolib-neoforge-1.21.1-4.9.3.jar -> geckolib-neoforge-1.21.1-4.9.4.jar
+- guideme-21.1.19.jar -> guideme-21.1.22.jar
+- ImmediatelyFast-NeoForge-1.6.14+1.21.1.jar -> ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
+- immersive_paintings-neoforge-1.21.1-0.7.9.jar -> immersive_paintings-neoforge-1.21.1-0.8.1.jar
+- invtweaks-1.21.1-1.2.0.jar -> invtweaks-1.21.1-1.4.0.jar
+- irons_lib-1.21.1-2.2.0.jar -> irons_lib-1.21.1-2.4.0.jar
+- Ixeris-4.6.8+1.21.1-neoforge.jar -> Ixeris-4.6.11+1.21.1-neoforge.jar
+- journeymap-neoforge-1.21.1-6.0.9.jar -> journeymap-neoforge-1.21.1-6.0.10.jar
+- kotlinforforge-5.12.0-all.jar -> kotlinforforge-5.13.0-all.jar
+- kubejs-neoforge-2101.7.2-build.377.jar -> kubejs-neoforge-2101.7.2-build.381.jar
+- lithostitched-1.8.0-neoforge-21.1.jar -> lithostitched-1.8.1-neoforge-21.1.jar
+- midnightlib-neoforge-1.9.3+1.21.1.jar -> midnightlib-neoforge-1.10.0+1.21.1.jar
+- modernfix-neoforge-5.27.26+mc1.21.1.jar -> modernfix-neoforge-5.27.27+mc1.21.1.jar
+- moonlight-1.21.1-3.7.2-neoforge.jar -> moonlight-1.21.1-3.8.5-neoforge.jar
+- owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar -> owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar
+- Platform-neoforge-1.21.1-1.3.3.jar -> Platform-neoforge-1.21.1-1.4.2.jar
+- PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar -> PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar
+- puzzleslib-v21.1.64-mc1.21.1+neoforge.jar -> puzzleslib-v21.1.66-mc1.21.1+neoforge.jar
+- remi-neoforge-1.21.1-4.7.12.jar -> remi-neoforge-1.21.1-4.9.0.jar
+- rsls-neoforge-1.1.17.jar -> rsls-neoforge-1.1.18.jar
+- rustling_leaves-neoforge-1.21.1-2.8.3.jar -> rustling_leaves-neoforge-1.21.1-2.9.0.jar
+- seasonhud-neoforge-1.21.1-2.0.10.jar -> seasonhud-neoforge-1.21.1-2.0.12.jar
+- sophisticatedbackpacks-1.21.1-3.26.12.2208.jar -> sophisticatedbackpacks-1.21.1-3.26.23.2263.jar
+- sophisticatedcore-1.21.1-1.5.11.2394.jar -> sophisticatedcore-1.21.1-1.5.44.2506.jar
+- sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar -> sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar
+- sophisticatedstorage-1.21.1-1.6.5.2176.jar -> sophisticatedstorage-1.21.1-1.6.24.2256.jar
+- supermartijn642corelib-1.1.25-neoforge-mc1.21.jar -> supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar
+- supplementaries-1.21.1-4.0.1-neoforge.jar -> supplementaries-1.21.1-4.1.4-neoforge.jar
+- surfacesamples-1.21.1-0.1.2.jar -> surfacesamples-0.2.0.jar
+- ThirstWasTaken2-1.8.0+1.21.1-neoforge.jar -> ThirstWasTaken2-1.12.0+1.21.1-neoforge.jar
+- travelertoolbelt-neoforge-1.21.1-1.0.4.jar -> travelertoolbelt-neoforge-1.21.1-1.0.6.jar
+- wavify-1.2.0-1.21.1-neo.jar -> wavify-1.5.0-1.21.1-neo.jar
+- added Cobblecare-1.6.4.jar
+- added cobblemon-comes-alive-3.6.0.jar
+- added cobblemon-conveniences-0.43.8.jar
+- added cobblemon-ride-or-die-0.6.2.jar
+- added cobblemoncorrections-0.8.2+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.17.1.jar
+- added create_charon-0.8.0.jar
+- added create_i_choose_you-0.5.0.jar
+- added create_prospecting-0.13.1-mc1.21.1-neoforge.jar
+- added mca-karma-4.11.3.jar
+- added plainolpatches-3.1.2+1.21.1.jar
+- added sable_pathfinding_compat-1.3.0.jar
+- added scry-0.1.9.jar
+- added structuresrestructured-0.3.3+1.21.1.jar
+- removed Cobblecare-1.6.1.jar
+- removed cobblemon-comes-alive-3.5.1.jar
+- removed cobblemon-conveniences-0.43.4.jar
+- removed cobblemon-ride-or-die-0.6.1.jar
+- removed cobblemoncorrections-0.8.1+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.17.0.jar
+- removed create_charon-0.7.1.jar
+- removed create_i_choose_you-0.4.2.jar
+- removed create_prospecting-0.12.0-mc1.21.1-neoforge.jar
+- removed mca-karma-4.10.2.jar
+- removed plainolpatches-3.0.1+1.21.1.jar
+- removed sable_pathfinding_compat-1.2.0.jar
+- removed scry-0.1.8.jar
+- removed soothebellfix-1.0.0.jar
+- removed structuresrestructured-0.3.0+1.21.1.jar
+
+Tickets closed since the last release:
+- DR-71: Bonemealing a tree seems to benefit nearby trees unexpectedly; in this case,...
+- ENG-45: context-mode plugin: in-place update fails, fetch tool broken
+- ENG-75: Weekly mixin_drift run: go live (needs the user's OK for the first 279 MB download and a startup entry)
+- GEN-395: "Current shader pack contains broken shaders, expect issues" in chat.
+- GEN-410: My character is bouncing over and over, likely from an animation mod that is...
+- ORC-08: Cobblecare: a companion escaping its battle stops a shared raid battle for every raider
+- ORC-11: CRR: the 42 forfeit-matrix GameTests report success in the default gate without running
+- ORC-12: CRR: two latent defects (one-shot raid tasks re-run after a swallowed queue error; region 'started' always loads true)
+- ORC-22: CRR: crystal fall loose ends (ghost display after unload, crystal dropped at stop, landing spot not rechecked)
+
 ## 0.70.0 (2026-12-01)
 
 - added cobblemon-comes-alive-3.5.1.jar

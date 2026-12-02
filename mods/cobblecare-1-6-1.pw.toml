@@ -1,8 +1,0 @@
-name = "Cobblecare-1.6.1"
-filename = "Cobblecare-1.6.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/Cobblecare-1.6.1.jar"
-hash-format = "sha512"
-hash = "10f1a60b3aedd5b20df1b448f24eaf1cfac31550331b424af09b6869ce786aa2f7bba3a814ab2bfc4a91e25d126032c35d88384e09d1ed5f3381f549b12b9892"

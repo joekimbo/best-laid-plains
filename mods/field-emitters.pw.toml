@@ -1,13 +1,13 @@
 name = "Field Emitters"
-filename = "field-emitters-1.3.0.jar"
+filename = "field-emitters-neoforge-1.21.1-1.4.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/C7knFbss/versions/Yg01aX23/field-emitters-1.3.0.jar"
+url = "https://cdn.modrinth.com/data/C7knFbss/versions/M9K0mnDF/field-emitters-neoforge-1.21.1-1.4.0.jar"
 hash-format = "sha512"
-hash = "c1697b8d3c94cadc05063a5e5f8cf367b750f67f787e0ed15d24dc402c73e0c66a4a5f5efe9e320c262cdb2d470cfd928db675fc509f950c7c366bb0b48b918c"
+hash = "63bd766b4ddf76283163eac003b53f8a8486f1c5ec1b854e6f915ec7b87fa7182596e91406b7468c59722360e5b2ad06c6167eb6db00127980c4825de9857c73"
 
 [update]
 [update.modrinth]
 mod-id = "C7knFbss"
-version = "Yg01aX23"
+version = "M9K0mnDF"

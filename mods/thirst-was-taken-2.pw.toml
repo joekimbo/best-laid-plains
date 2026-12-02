@@ -1,13 +1,13 @@
 name = "Thirst Was Taken 2"
-filename = "ThirstWasTaken2-1.8.0+1.21.1-neoforge.jar"
+filename = "ThirstWasTaken2-1.12.0+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/juge6qKH/versions/JPbliOcf/ThirstWasTaken2-1.8.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/juge6qKH/versions/6Dql8vAb/ThirstWasTaken2-1.12.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "607a1e631363c540cd71eb98079fdea2368e632817349fe2c5bbb0a07ac492cc9858aa2f1fe39a5328ff164c564ef621bcbc7a7975948e78c87645c0cdca3fd0"
+hash = "6a4a2f6ced8ab45abc816f21dce7572198e4b34459c95494e489930b202b60570dec02611ca926be467208cbc92f844203f4f0e0e74e2a26ffa48a5ade630792"
 
 [update]
 [update.modrinth]
 mod-id = "juge6qKH"
-version = "JPbliOcf"
+version = "6Dql8vAb"
