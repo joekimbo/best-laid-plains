@@ -6478,8 +6478,8 @@ hash = "ddb5d3aa8646191294ab31745bc77f5d2ad7d9143c6920a90ee479365b6c525c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-5-0.pw.toml"
-hash = "b21616a2834c109886bef61132ea1d0ebf901d4740b7cb128793ed696986ff6c"
+file = "mods/cobblemon-comes-alive-3-5-1.pw.toml"
+hash = "b0e9779917add907d9bf5be0f2caba9d6d843f3b139a0de645e02e5d0135facb"
 metafile = true
 
 [[files]]
@@ -6568,8 +6568,8 @@ hash = "ca05eaa2aff165fe00c1e3ae63316592ca035bbc14f0347a86e77b34ef2e0a4b"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-16-4.pw.toml"
-hash = "92603d9c757914f3946102d41da45a81e4a5cfc1b8b5a055ade8bc34f8d3f087"
+file = "mods/cobblemonraidrevolution-neoforge-0-17-0.pw.toml"
+hash = "ecde86896e75c3edf0426c678344d08819b5c3e2c4ea748733f84568edb94c17"
 metafile = true
 
 [[files]]
@@ -6728,8 +6728,8 @@ hash = "6ac362d60bc8b13e03a5b6b9cdf9c7676f65d3e89e87c66f18514e7ee164cdb0"
 metafile = true
 
 [[files]]
-file = "mods/create-copycats-plus-additions.pw.toml"
-hash = "512b01463e4c2ad70f0b84ea21af493206858a87aeaae32a8d7d1cd5d0d7a87b"
+file = "mods/create-copycats-additions.pw.toml"
+hash = "9102d697dee81d2e49abd030849f63b01757d1cbde271404c297b766dbdc9ad4"
 metafile = true
 
 [[files]]

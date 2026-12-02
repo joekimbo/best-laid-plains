@@ -1,5 +1,60 @@
 # Best Laid Plains: changelog
 
+## 0.70.0 (2026-12-01)
+
+- added cobblemon-comes-alive-3.5.1.jar
+- added cobblemonraidrevolution-neoforge-0.17.0.jar
+- added copycats-plus-additions-1.4.0-neo.jar
+- removed cobblemon-comes-alive-3.5.0.jar
+- removed cobblemonraidrevolution-neoforge-0.16.4.jar
+- removed copycats-plus-additions-1.4.0-neo.jar
+
+Tickets closed since the last release:
+- BUG-43: Same crash issue as earlier but now I paid attention to what causes it.
+- CCV-94: Follow: dodge only a near-tangent walk-by after 2 s at full speed
+- CCV-98: Need to remove Cobblemore Lib and have Cobblemon Conveniences' pattern for se...
+- ENG-30: Failure notices for direct Venus jobs
+- ENG-39: EMI reload on world join: 20 s on Mercury, ~50 s on a 4-core CPU, 5-8 s on the render thread
+- ENG-47: Venus: mdmonitor (RAID alerts) fails to start after the 26.04 upgrade
+- ENG-56: Plain Ol' Pregen hold/release, and the Venus daemon holds pregen for client jobs
+- ENG-57: Board app: desktop client, REST server and database on Venus
+- ENG-60: Automatic Buggered intake
+- ENG-61: CPU-aware admission for timing-sensitive client jobs
+- ENG-63: Maintenance notice for players connecting to Stickbun Central
+- ENG-65: Board app: Health tab (Spark-style) rendering Plainsight's data contract
+- ENG-66: Scenario --world / load_world on Venus (upload the saved world)
+- ENG-67: Venus server_probe jobs stall on a sync chunk load (watchdog) and miss the P&P landmass cache
+- ENG-68: Player data telemetry: log retention, hourly party/inventory snapshots, read tool
+- ENG-69: pack_release can release onto a server held down for maintenance
+- ENG-70: Idle sessions with available work are woken (tracker + Stop-hook nudge)
+- FCP-04: Navigation profile builder will overwrite newly inserted profile discs
+- GEN-195: If you have a shield in your other hand, you shouldn't be able to throw a spear.
+- GEN-208: Petrichor: skip ground scans when it isn't raining
+- GEN-211: Sometimes in single-place mode with Effortless Building, it doesn't suppress...
+- GEN-223: Snow layers don't quite work on stairs.
+- GEN-233: Snow doesn't settle evenly on roofs. Snow should follow collision, not boundi...
+- GEN-247: AI is locked into using a non-damaging status move despite having damaging op...
+- GEN-271: Wind is super powerful against contraptions
+- GEN-303: Thirst replenished by coffee should be shown inline with hunger like it is fo...
+- GEN-304: Hawlucha maxes out Swords Dance and then uses Roost over and over.
+- GEN-320: AI used Leech Seed twice in a row.
+- GEN-351: Charon has ceased tracking drowning deaths as eligible for recovery.
+- GEN-364: Swap Tracks+ for Create: Bits 'n' Tracks CE
+- GEN-365: Disconnected (probably lag)
+- GEN-376: There are two recipes for crushing raw zinc ore.
+- GEN-422: Raid menu gone
+- GEN-426: Raid battle ended prematurely (after only one revive) when the mon fainted du...
+- GEN-427: Burnt planks should only have a 1/6th chance of crushing into ash since you c...
+- JRC-01: JourneyMap addon: coordinates relative to world spawn (XZ) and sea level (Y)
+- ORC-04: CRR: a raider who used a bag item and then leaves makes every later raid-side choice fail
+- ORC-05: CRR: raid catch offer is closed on a background thread; a second claim packet can be accepted
+- ORC-06: CRR: saved reward handler loses its Pokemon on load (key mismatch)
+- ORC-20: CCA: villager's thrown ball not always accounted for (takes a player's stack; lost on interruption)
+- PNP-128: Detect and reduce chunk seams in Stickbun Central
+- PNP-130: Generated snow edge steps along chunk lines (FTF DecorateSnowFeature)
+- PNP-27: Water flows out of the seagrass near this coast. Seagrass should not try to p...
+- PNP-78: Extremely straight coastline.
+
 ## 0.69.0 (2026-12-01)
 
 - added plainolpatches-3.0.1+1.21.1.jar
