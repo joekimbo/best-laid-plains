@@ -1,6 +1,6 @@
 # Best Laid Plains
 
-A NeoForge 1.21.1 modpack (Minecraft 1.21.1, NeoForge 21.1.259, about 370 mods), kept up to date with
+A NeoForge 1.21.1 modpack (Minecraft 1.21.1, NeoForge 21.1.267, about 370 mods), kept up to date with
 [packwiz](https://packwiz.infra.link/). This repository holds the pack definition: the mod list, the configs, KubeJS data and datapacks.
 Everything downloads automatically from the mods' own pages (Modrinth, CurseForge, the authors' GitHub releases) or from this
 repository's `jars` release.
