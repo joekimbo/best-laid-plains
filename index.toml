@@ -6478,8 +6478,8 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-8-2.pw.toml"
-hash = "8d95e0aeb345de21521f58f71871fe0119549e6b6789763573d8c013b16b4fd5"
+file = "mods/cobblemon-comes-alive-3-10-0.pw.toml"
+hash = "9c153227413c048bf2eabe3d9a81f6562843d11de43d6e4edaa9470fc2d7c23d"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-9-0.pw.toml"
-hash = "5535b91c0d8ac4a058e794f37d81604ce711db1c17a4fdb7bff02e0346a1172d"
+file = "mods/create-i-choose-you-0-10-0.pw.toml"
+hash = "8df79320d56ef0b1597fc3262d7c6406069d7bd28e0a42bf4021140e667d16d5"
 metafile = true
 
 [[files]]
@@ -7703,8 +7703,8 @@ hash = "f3d6ab6c30f6c50eda915c49a67c49e0fd0d633d17ff634f164edd47367dd628"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-5-0.pw.toml"
-hash = "e2f350dc98aeb7da9e9ce1c8965adc0e45d7f0362f13b9df4fbd05f0b466cfb5"
+file = "mods/plainsight-0-6-0.pw.toml"
+hash = "cb8ffa0a923c5bcce7bcf5cc193ff2be9a10e749f818999e14fcd75172e7a5c6"
 metafile = true
 
 [[files]]

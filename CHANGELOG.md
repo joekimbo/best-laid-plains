@@ -1,5 +1,37 @@
 # Best Laid Plains: changelog
 
+## 0.78.0 (2026-12-03)
+
+- added cobblemon-comes-alive-3.10.0.jar
+- added create_i_choose_you-0.10.0.jar
+- added plainsight-0.6.0.jar
+- removed cobblemon-comes-alive-3.8.2.jar
+- removed create_i_choose_you-0.9.0.jar
+- removed plainsight-0.5.0.jar
+
+Tickets closed since the last release:
+- CC-75: Slowfall effect activated even though I'm safe on an airship. The effect need...
+- CCA-21: Allow MCA villagers to ride available mounts in your party, both when followi...
+- CCA-26: Villager personality lines as MCA Chatter bubbles
+- CCV-116: Hide Journeymap minimap when the Cobblemon battle UI is active.
+- CCV-124: Village patrol test: trajectories differ between identical runs (sub-mm from tick 20)
+- CCV-53: A flying hunter standing high up is treated as shut in and moved to the doorstep
+- CICY-29: Oracle follow-ups on 0.8.0/0.9.0: optional healer mixins, burner split redraw
+- CP-13: Have Magenetite from Create: New Age co-occur with Iron deposits.
+- CP-15: This node should use the stone or viridium texture, since it's copper.
+- ENG-43: Client jobs: --latency MS[,JITTER] between client and companion, on any host
+- ENG-78: Scenario expect_output is matched against command output cut at 300 chars
+- ENG-80: Digest Stickbun's rolling JFR into hourly per-mod profiles
+- ENG-82: Release gate: synced registry keys that lock stale clients out
+- GEN-418: Signs are invisible (though the text isn't).
+- GEN-431: Flying into unrendered chunks significantly before the pre-rendered chunks ra...
+- IC2-19: Server hangs 60 s in IC2 CropSeedItem.createStack (getOrCreateTag loop)
+- IC2-21: IC2: review IC2's ~179 chat messages against the no-chat rule
+- KAR-52: I'm not getting any prayers in this altar after hanging out in this village f...
+- ORCH-08: Switch the gate's skipped-test hard stop on once ORC-11, ORC-14 and ORC-16 are closed
+- PSI-04: Log block-state definition hashes at server start
+- UX-01: Audit and pare back action-bar use across all our mods
+
 ## 0.77.0 (2026-12-03)
 
 **Before joining, close Minecraft and launch it again from Prism so the pack updates.**
