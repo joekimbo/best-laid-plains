@@ -1,8 +1,0 @@
-name = "cobblemon-comes-alive-3.6.0"
-filename = "cobblemon-comes-alive-3.6.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemon-comes-alive-3.6.0.jar"
-hash-format = "sha512"
-hash = "888b84555cc367a0b070c65639ece9fcd9fb6dbb039e4d9340dbc1b91b89d8a9c24ce31410ceeaa03c4c30ef8f2e389538d63e290eba4f0d6c48ec93b92adcec"

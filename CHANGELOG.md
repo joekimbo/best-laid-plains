@@ -1,5 +1,63 @@
 # Best Laid Plains: changelog
 
+## 0.74.0 (2026-12-03)
+
+- added cobblemon-comes-alive-3.7.2.jar
+- added cobblemon-conveniences-0.43.11.jar
+- added cobblemoncorrections-0.9.1+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.18.3.jar
+- added create_i_choose_you-0.6.3.jar
+- added dynamicroots-0.65.2.jar
+- added electrolyteboogaloo-0.3.0+1.21.1.jar
+- added framedoctor-0.2.4+1.21.1.jar
+- added mca-chatter-0.1.1.jar
+- added mca-karma-4.12.0.jar
+- added plainolpatches-3.1.8+1.21.1.jar
+- added plainsandpeaks-1.23.9.jar
+- added plainsight-0.5.0.jar
+- added sable_pathfinding_compat-1.5.0.jar
+- removed cobblemon-comes-alive-3.6.0.jar
+- removed cobblemon-conveniences-0.43.8.jar
+- removed cobblemoncorrections-0.8.2+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.18.1.jar
+- removed create_i_choose_you-0.5.1.jar
+- removed dynamicroots-0.64.1.jar
+- removed electrolyteboogaloo-0.2.1+1.21.1.jar
+- removed framedoctor-0.2.3+1.21.1.jar
+- removed mca-karma-4.11.3.jar
+- removed plainolpatches-3.1.3+1.21.1.jar
+- removed plainsandpeaks-1.23.8.jar
+- removed plainsight-0.3.0.jar
+- removed sable_pathfinding_compat-1.4.0.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CCOR-05: I cannot lift off from a Sable ship.
+- CCOR-06: Experience not given when defeating a herd in one turn by defeating 2 and cap...
+- CCOR-10: The backing panels in the cobblemon extras stats display aren't present (belo...
+- CCOR-11: Watchog used Hyper Fang on an ally for no apparent reason. Possibly me misrea...
+- CCV-119: Follow-ahead with a villager aboard: no dodge or idle poses, step off before a wedge teleport; expose the tethered state (CCA-24)
+- CCV-120: huntersAroundTheWitchHutNeverGetStuck fails intermittently on Mercury
+- CCV-122: aFollowerOnAnotherFloorWalksTheStairsToItsOwnersLevel fails on some runs
+- CCV-123: Patrol load slice: the tick time must measure hunters actually patrolling
+- CCV-125: Water follower coming over land stops far from a still owner and calls it arrived
+- CICY-08: Poké Burner (SPEC 9b, release 3)
+- CICY-12: Step a riding villager off before a factory stores, dismisses or recalls a Pokemon (CCA-24)
+- CICY-15: Stray factory aboard sable
+- GEN-385: IC2 nano armor drains power from batteries as though it is charging, but the...
+- GEN-395: "Current shader pack contains broken shaders, expect issues" in chat.
+- GEN-411: C&A accumulator multiblock capacity stuck at 2M FE
+- GEN-435: BIG lag spike here.
+- GEN-442: This storage should store way more than 2M FE. It's 3x3x3 so it should have 5...
+- GEN-446: Visual bug related to rendering contraptions. It's subtle here, but the shell...
+- GEN-447: Sable contraption vanished!
+- GEN-454: Kaleidoscope furniture uses a weird funcytion?
+- GEN-457: Jade tooltip is incorrect; the actual capacity is 3.2 kAE.
+- GEN-458: Previews for copycat slabs are not appearing.
+- ORC-14: CCV: nine GameTests report success without running when their switch or optional mod is absent
+- PSI-03: Log synced registry hashes at server start
+- SCRY-02: Shaders: Sable air envelope renders a misplaced ghost copy (view-dependent)
+
 ## 0.72.0 (2026-12-02)
 
 - added cobblemonraidrevolution-neoforge-0.18.1.jar

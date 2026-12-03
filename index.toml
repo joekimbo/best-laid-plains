@@ -6478,13 +6478,13 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-6-0.pw.toml"
-hash = "2201b70e6ce818653bceabd67d80fd00639139f01cec5a8a8b7125240151dabb"
+file = "mods/cobblemon-comes-alive-3-7-2.pw.toml"
+hash = "a900c174c9f5b3880d5f3e479818cc03cda150dbaf88ec900be889697a7fade5"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-8.pw.toml"
-hash = "0cb1561cb94f719efee26938b9981d174146c997f4d365adc85c025fe9921e07"
+file = "mods/cobblemon-conveniences-0-43-11.pw.toml"
+hash = "0c8157fa51f70117a33047461ef147f2558d900d7bd73d92f5fce32ff7abbbf5"
 metafile = true
 
 [[files]]
@@ -6563,13 +6563,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-8-2-1-21-1.pw.toml"
-hash = "1c7658ee9be96b29361ada2414e9f01c442ba75c1234975fec0fd7884bfb1e7b"
+file = "mods/cobblemoncorrections-0-9-1-1-21-1.pw.toml"
+hash = "ee4ad3cf196e9296ff16866f1143a59b9378f0171f93c891ad5f3db1ec5bb0d9"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-18-1.pw.toml"
-hash = "eb1036951afedea4dc1a7c3528420c0e810584d51c54e412a4bcd483cd269775"
+file = "mods/cobblemonraidrevolution-neoforge-0-18-3.pw.toml"
+hash = "5c7b9495000925bad836a9f59e339218dc609e87368fe6c15ded7e284ead7998"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-5-1.pw.toml"
-hash = "ff35085e945827822c285b24a94cb33e7d8448e18009e40965eb24f90d4f4987"
+file = "mods/create-i-choose-you-0-6-3.pw.toml"
+hash = "53e2af1126f06631d64720b3573167ccfc6813966463f08f7583838cee6629a5"
 metafile = true
 
 [[files]]
@@ -6998,8 +6998,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-64-1.pw.toml"
-hash = "2a1ce4be095c137c06c5a2e3978d5e11c2f3a407f68202cfb6104324df2128e3"
+file = "mods/dynamicroots-0-65-2.pw.toml"
+hash = "8429e1d3098158376f20aa0fc946b5f62b05af0ecda4202a41cdbd42f8dddeca"
 metafile = true
 
 [[files]]
@@ -7033,8 +7033,8 @@ hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
 metafile = true
 
 [[files]]
-file = "mods/electrolyteboogaloo-0-2-1-1-21-1.pw.toml"
-hash = "84c7b6b78b7118e2e3f7d5308449aae541df7dd88d5e6c6c7e11e034edbb25b7"
+file = "mods/electrolyteboogaloo-0-3-0-1-21-1.pw.toml"
+hash = "0f59e9e8567a7c10d2c3f7204db405dda00191b0690f5b21196c1ea7fad0e59b"
 metafile = true
 
 [[files]]
@@ -7178,8 +7178,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-2-3-1-21-1.pw.toml"
-hash = "599f081d38c4b0c7b836a4641820b974d4feea3970ddb19295d713df8f4939c6"
+file = "mods/framedoctor-0-2-4-1-21-1.pw.toml"
+hash = "bceb72480cf4e11aa9193435553ad52debebd4dfed82f2c291be103e02c7500a"
 metafile = true
 
 [[files]]
@@ -7498,13 +7498,18 @@ hash = "4239c4788ebb951cc15a49c700401828b712a1382f3c8c1419ca875cbb61b5df"
 metafile = true
 
 [[files]]
+file = "mods/mca-chatter-0-1-1.pw.toml"
+hash = "c1cab134cb9ec71bda8c1f79127d07699ce5301e0e51735302426fd173bf9e13"
+metafile = true
+
+[[files]]
 file = "mods/mca-conversations.pw.toml"
 hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-11-3.pw.toml"
-hash = "77904716c004d23f1fe544e3eee08f003ac8cae7815624d15264c1dcb1dcfee9"
+file = "mods/mca-karma-4-12-0.pw.toml"
+hash = "f7e2ee874d32c8fe127499f7a93d4c3ab88006aaea69ac8b17b5bf1d59abfe1b"
 metafile = true
 
 [[files]]
@@ -7683,8 +7688,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-3-1-3-1-21-1.pw.toml"
-hash = "f138473e6d611ca0cef21c411bfe9d9eb9046131ebfd84eb248f3e711c0b68a2"
+file = "mods/plainolpatches-3-1-8-1-21-1.pw.toml"
+hash = "d9289605867fef6eba85a43cfd23455cb8d9e8b832c97292256e25f1898436c9"
 metafile = true
 
 [[files]]
@@ -7693,13 +7698,13 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-23-8.pw.toml"
-hash = "ff0043301428da166b7cc04aec43f6f7a1b2afaa5e259d718db8cc05d8dd3bc7"
+file = "mods/plainsandpeaks-1-23-9.pw.toml"
+hash = "f3d6ab6c30f6c50eda915c49a67c49e0fd0d633d17ff634f164edd47367dd628"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-3-0.pw.toml"
-hash = "d03ebc196945c1bcc8dd6f6bf1f90d3b102060f2d00e9dfc54e7b1641c8169fd"
+file = "mods/plainsight-0-5-0.pw.toml"
+hash = "e2f350dc98aeb7da9e9ce1c8965adc0e45d7f0362f13b9df4fbd05f0b466cfb5"
 metafile = true
 
 [[files]]
@@ -7833,8 +7838,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-4-0.pw.toml"
-hash = "713b4ffacf667f039340bdc25276be7be2e9cece4ea0ebbb76d795dfbbde7a97"
+file = "mods/sable-pathfinding-compat-1-5-0.pw.toml"
+hash = "f7acc8501f9b150075d67549ed765cbaea57c18bd13e8f4e1c9c26b358e09b9b"
 metafile = true
 
 [[files]]
