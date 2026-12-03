@@ -1,0 +1,8 @@
+name = "mca-chatter-0.1.3"
+filename = "mca-chatter-0.1.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/mca-chatter-0.1.3.jar"
+hash-format = "sha512"
+hash = "ee2bb597f45e73829948b7d572033fff8cde4f10900e30d17d1089cf8cc9bcf9fb82c65c888e2cebb1c23652e2dc7d00b9dc6b4142a597ff070916fbaf4e034b"

@@ -6363,8 +6363,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-28-2.pw.toml"
-hash = "01976ca345c12bc4cf9be805ede47ec3063305206d8f0a2f5c2719b0e181d189"
+file = "mods/buggered-0-30-0.pw.toml"
+hash = "36643ae76a20cdbe8ce725740bf071ce00980aa7ff14561eab9d7b7346bd5b20"
 metafile = true
 
 [[files]]
@@ -6453,8 +6453,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-6-5.pw.toml"
-hash = "7bc5d3623f75b6972a488ff41f4a13f81b7b17e6104be70e844ce6bfd4b54f43"
+file = "mods/cobblecare-1-6-6.pw.toml"
+hash = "56ca778c0044f432fc708229fd641241a3307650d0ecc8db37099f7bc712d979"
 metafile = true
 
 [[files]]
@@ -6478,13 +6478,13 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-7-2.pw.toml"
-hash = "a900c174c9f5b3880d5f3e479818cc03cda150dbaf88ec900be889697a7fade5"
+file = "mods/cobblemon-comes-alive-3-8-1.pw.toml"
+hash = "afa0628dadb8b7cf03b8ea9a1a6485ecf5044d540099a7b185e1c8ab920d94d7"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-11.pw.toml"
-hash = "0c8157fa51f70117a33047461ef147f2558d900d7bd73d92f5fce32ff7abbbf5"
+file = "mods/cobblemon-conveniences-0-43-12.pw.toml"
+hash = "1bbfcfd86d5b59e68fc96c252a42bed4774eeb876b3de559aefc5a08eb7b3644"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-6-4.pw.toml"
-hash = "db7ecab020756a9e259f0afd934828ceea213fce4300dfbdee7625e780e6847b"
+file = "mods/create-i-choose-you-0-7-0.pw.toml"
+hash = "fc6227da3a7e41b6cce11a52c4ab30d0ebcbe08f6e85ef4878776b2b9ece1667"
 metafile = true
 
 [[files]]
@@ -7498,8 +7498,8 @@ hash = "4239c4788ebb951cc15a49c700401828b712a1382f3c8c1419ca875cbb61b5df"
 metafile = true
 
 [[files]]
-file = "mods/mca-chatter-0-1-1.pw.toml"
-hash = "c1cab134cb9ec71bda8c1f79127d07699ce5301e0e51735302426fd173bf9e13"
+file = "mods/mca-chatter-0-1-3.pw.toml"
+hash = "601e839fa2bb9ea42fcc3d33ed0dd23ef4bde1162fb9289a30a16fabb7bf5ed1"
 metafile = true
 
 [[files]]
@@ -7508,13 +7508,13 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-12-0.pw.toml"
-hash = "f7e2ee874d32c8fe127499f7a93d4c3ab88006aaea69ac8b17b5bf1d59abfe1b"
+file = "mods/mca-karma-4-13-1.pw.toml"
+hash = "d9928b98c629735da2f94a7e1a64747becbfe0414c141cb6ed3a874a12e3f6f5"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-7-0.pw.toml"
-hash = "f2961441437b89b7768ca6119d1e2fe8f6a39a5d088936119511188d3797d460"
+file = "mods/mca-karmic-quests-0-8-0.pw.toml"
+hash = "dc328a09ae8dd1e5b3120fb353cbf05dd32b2b1446abab0588af42942b8af9c4"
 metafile = true
 
 [[files]]
@@ -7688,8 +7688,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-3-1-8-1-21-1.pw.toml"
-hash = "d9289605867fef6eba85a43cfd23455cb8d9e8b832c97292256e25f1898436c9"
+file = "mods/plainolpatches-3-2-0-1-21-1.pw.toml"
+hash = "2184fc903a9be72b06873bc8ddb07dcd09c47c1a72abba090c168fda79f1242f"
 metafile = true
 
 [[files]]
@@ -7853,8 +7853,8 @@ hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
 metafile = true
 
 [[files]]
-file = "mods/scry-0-1-9.pw.toml"
-hash = "6913f633a7d8668062232bc0c355a2b2cd09596ddd8c9078fd1d0d767cd1cf3c"
+file = "mods/scry-0-2-0.pw.toml"
+hash = "640251b9de6962d3a663b0dae46eb75e2e1a1964628937a17de666964bd97663"
 metafile = true
 
 [[files]]
