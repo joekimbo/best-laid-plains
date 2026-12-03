@@ -1,5 +1,48 @@
 # Best Laid Plains: changelog
 
+## 0.77.0 (2026-12-03)
+
+**Before joining, close Minecraft and launch it again from Prism so the pack updates.**
+
+- added cobblemon-comes-alive-3.8.2.jar
+- added create_i_choose_you-0.9.0.jar
+- added mca-karma-4.13.2.jar
+- added plainolpatches-3.2.1+1.21.1.jar
+- removed cobblemon-comes-alive-3.8.1.jar
+- removed create_i_choose_you-0.7.0.jar
+- removed mca-karma-4.13.1.jar
+- removed plainolpatches-3.2.0+1.21.1.jar
+
+Tickets closed since the last release:
+- BUG-44: "Hardware specs" shouldn't provide a look at what you're attaching unless you...
+- CCA-25: Come with me: offer to move in after a deliberate drop-off in another village
+- CCV-126: Pokémon will not obey stop command on a sable airship. It seems to stop, then...
+- CCV-128: Wide Lodge hunters may not climb steps toward +x/+z or pass under leaves
+- CHAT-02: Bubble overlaps the name tag; lines past six or out of range are lost
+- CHAT-03: Client crash: bubble range check reads a null camera before the first world frame
+- CICY-13: Ponder scenes for Poke-logistics, treadmills and Poke Burners
+- CICY-17: Poke Burner keeps heating after its worker leaves the PC (exploit)
+- CICY-18: Burner lost when a contraption disassembles leaves its worker working and drinking potions
+- CICY-19: Burner fit search can spend its whole node budget per spare per poll
+- CICY-20: Factory packets reach getBlockEntity at a client-chosen position without a loaded check
+- CICY-21: Treadmill belt looks still under a stored walker
+- CICY-22: Hovering worker aboard may be teleported for ever; old burner pins load chunks
+- CICY-23: Goggles show no stress units on a working treadmill
+- CICY-24: Assembling a Factory onto a Sable structure duplicates its potions
+- CICY-25: A Poké Burner shows no apricorn colour, and shows Create's blaze when heated
+- CICY-26: Take over POP's village healing machine cap (GEN-359 row 28)
+- CICY-28: A joined Poke Burner looks like one object
+- ENG-83: Stickbun maintenance gate: MOTD + login refusal until verify passes
+- GEN-436: This enchantment description doesn't actually say what the enchantment does,...
+- GEN-437: This is one exception where only fresh and dried kelp should be accepted.
+- GEN-440: EMI recipes missing for CB Multipart blocks.
+- GEN-448: AE2 wireless terminals should not adjust their drain rate based on how far aw...
+- GEN-452: Unify Create's copper nugget with the one from Minecraft.
+- KAR-61: Villagers' farm trips time out at solid plot blocks
+- KAR-63: "Lead Me" should be in the Interact menu alongside Follow Me, not the Karma m...
+- KAR-64: I can't seem to reserve this project.
+- KQ-14: This quests UI in the top left is annoying and I didn't ask for it.
+
 ## 0.76.0 (2026-12-03)
 
 **Update the pack before joining: mca_karma changed what clients need (older packs are refused at join).**

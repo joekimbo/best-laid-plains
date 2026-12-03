@@ -6478,8 +6478,8 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-8-1.pw.toml"
-hash = "afa0628dadb8b7cf03b8ea9a1a6485ecf5044d540099a7b185e1c8ab920d94d7"
+file = "mods/cobblemon-comes-alive-3-8-2.pw.toml"
+hash = "8d95e0aeb345de21521f58f71871fe0119549e6b6789763573d8c013b16b4fd5"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-7-0.pw.toml"
-hash = "fc6227da3a7e41b6cce11a52c4ab30d0ebcbe08f6e85ef4878776b2b9ece1667"
+file = "mods/create-i-choose-you-0-9-0.pw.toml"
+hash = "5535b91c0d8ac4a058e794f37d81604ce711db1c17a4fdb7bff02e0346a1172d"
 metafile = true
 
 [[files]]
@@ -7508,8 +7508,8 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-13-1.pw.toml"
-hash = "d9928b98c629735da2f94a7e1a64747becbfe0414c141cb6ed3a874a12e3f6f5"
+file = "mods/mca-karma-4-13-2.pw.toml"
+hash = "fdffd04ec596ffe77a07055a0b3307ef601aa29df18cf8bd7abce31ccdd0bd0b"
 metafile = true
 
 [[files]]
@@ -7688,8 +7688,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-3-2-0-1-21-1.pw.toml"
-hash = "2184fc903a9be72b06873bc8ddb07dcd09c47c1a72abba090c168fda79f1242f"
+file = "mods/plainolpatches-3-2-1-1-21-1.pw.toml"
+hash = "65e4076c7a154bc44a00be1d12202e2826e12de3a33b53513e42467ed295c71a"
 metafile = true
 
 [[files]]
