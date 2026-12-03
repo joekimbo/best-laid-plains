@@ -6453,8 +6453,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-6-4.pw.toml"
-hash = "628e013a1d90b4745faf833d5428768393e7504c1be04fe4a0be10f7f8190eef"
+file = "mods/cobblecare-1-6-5.pw.toml"
+hash = "7bc5d3623f75b6972a488ff41f4a13f81b7b17e6104be70e844ce6bfd4b54f43"
 metafile = true
 
 [[files]]
@@ -6563,8 +6563,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-9-1-1-21-1.pw.toml"
-hash = "ee4ad3cf196e9296ff16866f1143a59b9378f0171f93c891ad5f3db1ec5bb0d9"
+file = "mods/cobblemoncorrections-0-9-2-1-21-1.pw.toml"
+hash = "fda269dc9fdcc4dcf9c051ee2fa2dce988d8234ef1fd00d7cc8e98c8fb96657e"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-6-3.pw.toml"
-hash = "53e2af1126f06631d64720b3573167ccfc6813966463f08f7583838cee6629a5"
+file = "mods/create-i-choose-you-0-6-4.pw.toml"
+hash = "db7ecab020756a9e259f0afd934828ceea213fce4300dfbdee7625e780e6847b"
 metafile = true
 
 [[files]]
@@ -7838,8 +7838,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-5-0.pw.toml"
-hash = "f7acc8501f9b150075d67549ed765cbaea57c18bd13e8f4e1c9c26b358e09b9b"
+file = "mods/sable-pathfinding-compat-1-5-1.pw.toml"
+hash = "ab11a330f6808b4ab2b383ee8aafd04d4c3115350316acb71993372ad4b55ac7"
 metafile = true
 
 [[files]]

@@ -1,5 +1,47 @@
 # Best Laid Plains: changelog
 
+## 0.75.0 (2026-12-03)
+
+- added Cobblecare-1.6.5.jar
+- added cobblemoncorrections-0.9.2+1.21.1.jar
+- added create_i_choose_you-0.6.4.jar
+- added sable_pathfinding_compat-1.5.1.jar
+- removed Cobblecare-1.6.4.jar
+- removed cobblemoncorrections-0.9.1+1.21.1.jar
+- removed create_i_choose_you-0.6.3.jar
+- removed sable_pathfinding_compat-1.5.0.jar
+
+Tickets closed since the last release:
+- CCA-23: Villagers: 'come with me' on your mount (prototype): board a free seat, wait for your mount, decline with a reason, settle at the destination
+- CCA-24: Villagers ride a Pokémon of their own (any mount, one seat included) and follow you on it; flying later
+- CCOR-06: Experience not given when defeating a herd in one turn by defeating 2 and cap...
+- CCOR-07: One of the opposing wild Pokémon fainted but is still indicated as selectable...
+- CCOR-09: Server-wide soft cap on wild Pokémon (200), Poké Snacks exempt
+- CCOR-10: The backing panels in the cobblemon extras stats display aren't present (belo...
+- CCOR-11: Watchog used Hyper Fang on an ally for no apparent reason. Possibly me misrea...
+- CCV-119: Follow-ahead with a villager aboard: no dodge or idle poses, step off before a wedge teleport; expose the tethered state (CCA-24)
+- CCV-120: huntersAroundTheWitchHutNeverGetStuck fails intermittently on Mercury
+- CCV-122: aFollowerOnAnotherFloorWalksTheStairsToItsOwnersLevel fails on some runs
+- CCV-123: Patrol load slice: the tick time must measure hunters actually patrolling
+- CCV-125: Water follower coming over land stops far from a still owner and calls it arrived
+- CICY-08: Poké Burner (SPEC 9b, release 3)
+- CICY-12: Step a riding villager off before a factory stores, dismisses or recalls a Pokemon (CCA-24)
+- CICY-16: A Factory Block in a Sable sub-level can't put its workers to work
+- CRR-43: The raid placeholders also proc tooltips.
+- DR-68: Trees catch up on growth when their chunk loads
+- ELB-03: - Canteens don't have any information that helps me make an attribute filter...
+- GEN-385: IC2 nano armor drains power from batteries as though it is charging, but the...
+- GEN-425: Raid pokemon report perfect IVs during raid, but not when captured
+- GEN-432: POP's Burnt fading check costs 2% of Stickbun's server thread
+- GEN-433: Sable sub-level scans cost server-thread time on every entity lookup and move (Stickbun)
+- GEN-434: Spawn Animations' tick function scans every entity five times a tick
+- GEN-435: BIG lag spike here.
+- GEN-455: My Cobblemon stays stationary relative to the sublevel when I'm looking at it...
+- KAR-62: KarmaApi.relocationWish for Comes Alive's drop-off offer
+- ORC-14: CCV: nine GameTests report success without running when their switch or optional mod is absent
+- PSI-02: Log registered network channels at server start
+- PSI-03: Log synced registry hashes at server start
+
 ## 0.74.0 (2026-12-03)
 
 - added cobblemon-comes-alive-3.7.2.jar
