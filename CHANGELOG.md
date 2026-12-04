@@ -1,5 +1,33 @@
 # Best Laid Plains: changelog
 
+## 0.81.0 (2026-12-04)
+
+**Update the pack before joining: cobblecare, plainolpatches changed what clients need (older packs are refused at join).**
+**Update required: Cobblecare 1.6.7.** Close Minecraft and launch it again from Prism before joining so the pack updates.
+
+- added Cobblecare-1.6.7.jar
+- added cobblemon-conveniences-0.43.14.jar
+- added cobblemoncorrections-0.9.3+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.18.5.jar
+- added plainolpatches-4.1.1+1.21.1.jar
+- added scry-0.4.0.jar
+- removed Cobblecare-1.6.6.jar
+- removed cobblemon-conveniences-0.43.13.jar
+- removed cobblemoncorrections-0.9.2+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.18.3.jar
+- removed plainolpatches-4.0.1+1.21.1.jar
+- removed scry-0.2.0.jar
+
+Tickets closed since the last release:
+- CC-78: Gold blocks/ingots are both standard and preferred. The categories should be...
+- CCV-130: Fungus ball reports no bonus despite targeting a poison type.
+- CCV-131: Caught Pokémon is still targetable.
+- CCV-133: Herd battle hangs when swapping positions and Pokémon in the same turn.
+- CRR-58: Shared raid freezes when a raider switches in after a teammate leaves or is swept out
+- CRR-60: Raid segments deck() hung one server tick 60 s+ (watchdog kill) on a Stickbun slice
+- GEN-438: There's so much of Iron's Gems and Jewelry. We need to reduce its allocation...
+- GEN-461: I can't place super glue in the deployer's hands, it tries to glue it. Placin...
+
 ## 0.80.0 (2026-12-04)
 
 - added mca-karmic-quests-0.9.2.jar

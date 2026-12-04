@@ -6453,8 +6453,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-6-6.pw.toml"
-hash = "56ca778c0044f432fc708229fd641241a3307650d0ecc8db37099f7bc712d979"
+file = "mods/cobblecare-1-6-7.pw.toml"
+hash = "943bf9ff2e7538d723fe97bd94778b259fc01865527200ac423fa73ef7f8d1d8"
 metafile = true
 
 [[files]]
@@ -6483,8 +6483,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-13.pw.toml"
-hash = "c768bb8adae4c45ce31596ab06d5419d82f5a648a37dd23027d0596ea31e947f"
+file = "mods/cobblemon-conveniences-0-43-14.pw.toml"
+hash = "87881625987f613b692d53820191c302fdfb1408cae6314affc4c3ad899ea88a"
 metafile = true
 
 [[files]]
@@ -6563,13 +6563,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-9-2-1-21-1.pw.toml"
-hash = "fda269dc9fdcc4dcf9c051ee2fa2dce988d8234ef1fd00d7cc8e98c8fb96657e"
+file = "mods/cobblemoncorrections-0-9-3-1-21-1.pw.toml"
+hash = "6b5fb00e15e5ff65c105f0181b2a5a5a0a02471ac1c734479ab9594c482c7274"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-18-3.pw.toml"
-hash = "5c7b9495000925bad836a9f59e339218dc609e87368fe6c15ded7e284ead7998"
+file = "mods/cobblemonraidrevolution-neoforge-0-18-5.pw.toml"
+hash = "7acdd63951b72ebea3200d33170a387ff37cc441df5a3f6049f0b0d5cf8b2140"
 metafile = true
 
 [[files]]
@@ -7688,8 +7688,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-0-1-1-21-1.pw.toml"
-hash = "5d14ce07ee191afb228fc63643a66b86085be6dfff40068388ade99ca35f8920"
+file = "mods/plainolpatches-4-1-1-1-21-1.pw.toml"
+hash = "8d01e6cb3e6c1454a76b2b16ed99f097b825803e8918e4c4bbf220c648b5470d"
 metafile = true
 
 [[files]]
@@ -7853,8 +7853,8 @@ hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
 metafile = true
 
 [[files]]
-file = "mods/scry-0-2-0.pw.toml"
-hash = "640251b9de6962d3a663b0dae46eb75e2e1a1964628937a17de666964bd97663"
+file = "mods/scry-0-4-0.pw.toml"
+hash = "03c3b600f1f746ac54f4f31231c930f30009f6ffc859c8f61212d82fbcd14d1f"
 metafile = true
 
 [[files]]

@@ -1,8 +1,0 @@
-name = "plainolpatches-4.0.1+1.21.1"
-filename = "plainolpatches-4.0.1+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/plainolpatches-4.0.1%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "9d520a4a5048a523e17d48449f8ecfde03d4e5adf900989f767d7dc08e34e98b72e8968e14e8d3bcda244a0607525541cf599ce563c877b6a420af7bc3f0d705"
