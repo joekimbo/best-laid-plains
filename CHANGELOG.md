@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.83.0 (2026-12-04)
+
+- added cobblemon-conveniences-0.43.15.jar
+- added cobblemoncorrections-0.10.0+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.18.6.jar
+- added create_flight_control_ponders-0.8.0-mc1.21.1-neoforge.jar
+- added plainolpatches-4.1.3+1.21.1.jar
+- removed cobblemon-conveniences-0.43.14.jar
+- removed cobblemoncorrections-0.9.5+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.18.5.jar
+- removed create_flight_control_ponders-0.7.0-mc1.21.1-neoforge.jar
+- removed plainolpatches-4.1.2+1.21.1.jar
+
+Tickets closed since the last release:
+- CCV-134: Ball sprites should lay flat on the belt.
+- CCV-136: Herd battle hangs if a player switches while no herd member has an entity
+- GEN-451: Eggs should come out of the funnel on the Pasture Block.
+
 ## 0.82.0 (2026-12-04)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
