@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.85.0 (2026-12-04)
+
+- added cobblemon-conveniences-0.43.16.jar
+- added cobblemoncorrections-0.10.2+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.18.7.jar
+- removed cobblemon-conveniences-0.43.15.jar
+- removed cobblemoncorrections-0.10.1+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.18.6.jar
+
+Tickets closed since the last release:
+- CCOR-14: A caching pipe on the Pasture Block's upper half misses a pasture placed without an entity (Oracle, 0.83.0)
+- CCV-121: LodgeReach always searches only 256 path nodes
+- CCV-137: Ball-flat startup warning should notice a moved getModel call
+
 ## 0.84.0 (2026-12-04)
 
 - added cobblemoncorrections-0.10.1+1.21.1.jar
