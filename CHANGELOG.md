@@ -1,5 +1,29 @@
 # Best Laid Plains: changelog
 
+## 0.82.0 (2026-12-04)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+**Update required: Create: I Choose You! 0.11.0 (bigger Poké Burners).** Close Minecraft and launch it again from Prism before joining so the pack updates.
+
+- added cobblemoncorrections-0.9.5+1.21.1.jar
+- added create_flight_control_ponders-0.7.0-mc1.21.1-neoforge.jar
+- added create_i_choose_you-0.11.0.jar
+- added framedoctor-0.3.0+1.21.1.jar
+- added plainolpatches-4.1.2+1.21.1.jar
+- added whenitrains-0.3.1+1.21.1.jar
+- removed cobblemoncorrections-0.9.3+1.21.1.jar
+- removed create_flight_control_ponders-0.5.0-mc1.21.1-neoforge.jar
+- removed create_i_choose_you-0.10.2.jar
+- removed framedoctor-0.2.4+1.21.1.jar
+- removed plainolpatches-4.1.1+1.21.1.jar
+- removed whenitrains-0.3.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-12: The "Ref: 3" "LS: 4" in the top-right covers up the stats. This is probably a...
+- CCOR-13: Share repeated molang constants in Cobblemon animations (client memory)
+- CICY-32: Poke Burners up to 8x8x8 (config, default 5), with shrink for the largest Fire types
+- GEN-428: Snow texture on pulverized cobblestone flickers and glitches. The flashing is...
+
 ## 0.81.0 (2026-12-04)
 
 **Update the pack before joining: cobblecare, plainolpatches changed what clients need (older packs are refused at join).**
