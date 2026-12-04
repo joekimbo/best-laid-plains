@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.89.0 (2026-12-04)
+
+- added cobblemonraidrevolution-neoforge-0.18.9.jar
+- removed cobblemonraidrevolution-neoforge-0.18.8.jar
+
+Tickets closed since the last release:
+- CRR-61: "Raid In Progress" panel stays after a lost raid
+
 ## 0.88.0 (2026-12-04)
 
 - added create_flight_control_ponders-0.12.0-mc1.21.1-neoforge.jar

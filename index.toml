@@ -6568,8 +6568,8 @@ hash = "06d9f8f4e81a31ae1b7df29eea509b1e563919875396e93f16426bd8a25884aa"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-18-8.pw.toml"
-hash = "d5d54634f4c78fc1d79a9cc53c2a29d98225b9aa002cfabd564b0ad208a3634c"
+file = "mods/cobblemonraidrevolution-neoforge-0-18-9.pw.toml"
+hash = "e26ff23016bc10aa51c786566c19e14ac2bb3283ac50331cc7fc5695991f9c59"
 metafile = true
 
 [[files]]
