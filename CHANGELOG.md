@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.88.0 (2026-12-04)
+
+- added create_flight_control_ponders-0.12.0-mc1.21.1-neoforge.jar
+- added scry-0.4.3.jar
+- removed create_flight_control_ponders-0.11.0-mc1.21.1-neoforge.jar
+- removed scry-0.4.1.jar
+
+Tickets closed since the last release:
+- GEN-463: Waypoints appear to only manifest at the border of loaded space, which doesn'...
+
 ## 0.87.0 (2026-12-04)
 
 - added create_flight_control_ponders-0.11.0-mc1.21.1-neoforge.jar

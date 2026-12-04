@@ -1,12 +1,12 @@
 name = "Best Laid Plains"
 author = "nucipersica"
-version = "0.87.0"
+version = "0.88.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4681c2f58a9665006048693fa8fdf705ad4ff0e41a097b6093935c3713679d0a"
+hash = "e7575458afba5ba35aadc8ab17dc429cc8bc2a86f25969ae5384fadf02d74f4f"
 
 [versions]
 minecraft = "1.21.1"
