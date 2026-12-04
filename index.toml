@@ -6478,13 +6478,13 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-10-0.pw.toml"
-hash = "9c153227413c048bf2eabe3d9a81f6562843d11de43d6e4edaa9470fc2d7c23d"
+file = "mods/cobblemon-comes-alive-3-10-1.pw.toml"
+hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-12.pw.toml"
-hash = "1bbfcfd86d5b59e68fc96c252a42bed4774eeb876b3de559aefc5a08eb7b3644"
+file = "mods/cobblemon-conveniences-0-43-13.pw.toml"
+hash = "c768bb8adae4c45ce31596ab06d5419d82f5a648a37dd23027d0596ea31e947f"
 metafile = true
 
 [[files]]
@@ -6798,8 +6798,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-10-0.pw.toml"
-hash = "8df79320d56ef0b1597fc3262d7c6406069d7bd28e0a42bf4021140e667d16d5"
+file = "mods/create-i-choose-you-0-10-2.pw.toml"
+hash = "0390b57bffccc0ddebad160b78c5663098cefced9efa19be2dd973db6bd76e6e"
 metafile = true
 
 [[files]]
@@ -6833,8 +6833,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-13-1-mc1-21-1-neoforge.pw.toml"
-hash = "378571d238f22369a6d2f44359e137ff2861191340f37a51228e68f637e0269a"
+file = "mods/create-prospecting-0-13-2-mc1-21-1-neoforge.pw.toml"
+hash = "ac482b9d5bbc61872cb214bf12ec8186d5d3cd9cfe47d468ce1d05838010c8eb"
 metafile = true
 
 [[files]]
@@ -7513,8 +7513,8 @@ hash = "fdffd04ec596ffe77a07055a0b3307ef601aa29df18cf8bd7abce31ccdd0bd0b"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-8-0.pw.toml"
-hash = "dc328a09ae8dd1e5b3120fb353cbf05dd32b2b1446abab0588af42942b8af9c4"
+file = "mods/mca-karmic-quests-0-9-1.pw.toml"
+hash = "c629138daf3db2ba622e65dfed345f23e27ff9f8551817c02e17723dc1edfaf7"
 metafile = true
 
 [[files]]
@@ -7688,8 +7688,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-3-2-1-1-21-1.pw.toml"
-hash = "65e4076c7a154bc44a00be1d12202e2826e12de3a33b53513e42467ed295c71a"
+file = "mods/plainolpatches-4-0-1-1-21-1.pw.toml"
+hash = "5d14ce07ee191afb228fc63643a66b86085be6dfff40068388ade99ca35f8920"
 metafile = true
 
 [[files]]
@@ -7703,8 +7703,8 @@ hash = "f3d6ab6c30f6c50eda915c49a67c49e0fd0d633d17ff634f164edd47367dd628"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-6-0.pw.toml"
-hash = "cb8ffa0a923c5bcce7bcf5cc193ff2be9a10e749f818999e14fcd75172e7a5c6"
+file = "mods/plainsight-0-6-1.pw.toml"
+hash = "6d5bb3b66621f802a1cddb57c2fa2d02ec2d14bfa0a3acd8bb95a5026f525387"
 metafile = true
 
 [[files]]

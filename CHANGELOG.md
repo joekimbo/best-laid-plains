@@ -1,5 +1,33 @@
 # Best Laid Plains: changelog
 
+## 0.79.0 (2026-12-04)
+
+**Karmic Quests: building projects no longer start with a donation step. A project still collecting donations restarts at building, and donated items are returned.**
+
+- added cobblemon-comes-alive-3.10.1.jar
+- added cobblemon-conveniences-0.43.13.jar
+- added create_i_choose_you-0.10.2.jar
+- added create_prospecting-0.13.2-mc1.21.1-neoforge.jar
+- added mca-karmic-quests-0.9.1.jar
+- added plainolpatches-4.0.1+1.21.1.jar
+- added plainsight-0.6.1.jar
+- removed cobblemon-comes-alive-3.10.0.jar
+- removed cobblemon-conveniences-0.43.12.jar
+- removed create_i_choose_you-0.10.0.jar
+- removed create_prospecting-0.13.1-mc1.21.1-neoforge.jar
+- removed mca-karmic-quests-0.8.0.jar
+- removed plainolpatches-3.2.1+1.21.1.jar
+- removed plainsight-0.6.0.jar
+
+Tickets closed since the last release:
+- CCA-27: A player without MCA: Chatter gets no answer to an accepted battle request (3.10.0 follow-ups)
+- CICY-30: Factory Block recipe is missing despite it being present in EMI.
+- CICY-31: A broken Poké Burner drops an Empty Blaze Burner and loses its tint
+- CP-17: Surface tuff band: deposit ore and halo use stone variants
+- GEN-448: AE2 wireless terminals should not adjust their drain rate based on how far aw...
+- GEN-465: A 6 s Stickbun pause: Plainsight's live class histogram (whole-JVM safepoint)
+- KAR-65: This "Projects" thing—place 192x gravel at "the site". What is "THE SITE"????...
+
 ## 0.78.0 (2026-12-03)
 
 - added cobblemon-comes-alive-3.10.0.jar
