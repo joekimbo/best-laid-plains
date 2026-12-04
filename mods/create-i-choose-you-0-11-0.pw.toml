@@ -1,8 +1,0 @@
-name = "create_i_choose_you-0.11.0"
-filename = "create_i_choose_you-0.11.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_i_choose_you-0.11.0.jar"
-hash-format = "sha512"
-hash = "018f575ea84bfcb172eb5c15843f583c31ccc6a495bf3133aa4127f21cad3e8b923ae8a8d20fe572275d7063696071b97bc2e5f1503c7fe2cec790421c945735"

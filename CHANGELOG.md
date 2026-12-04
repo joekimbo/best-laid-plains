@@ -1,5 +1,17 @@
 # Best Laid Plains: changelog
 
+## 0.84.0 (2026-12-04)
+
+- added cobblemoncorrections-0.10.1+1.21.1.jar
+- added create_i_choose_you-0.11.1.jar
+- removed cobblemoncorrections-0.10.0+1.21.1.jar
+- removed create_i_choose_you-0.11.0.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CICY-33: Bound the burner packer's memo by bytes
+- GEN-460: Harvesting hearty grains breaks the bottom block but not the top block.
+
 ## 0.83.0 (2026-12-04)
 
 - added cobblemon-conveniences-0.43.15.jar
