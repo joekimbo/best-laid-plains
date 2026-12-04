@@ -7513,8 +7513,8 @@ hash = "fdffd04ec596ffe77a07055a0b3307ef601aa29df18cf8bd7abce31ccdd0bd0b"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-9-1.pw.toml"
-hash = "c629138daf3db2ba622e65dfed345f23e27ff9f8551817c02e17723dc1edfaf7"
+file = "mods/mca-karmic-quests-0-9-2.pw.toml"
+hash = "d6a303f75bb405ef08701110af4a0be67ad46fe132dba3352f3ce69a67076c31"
 metafile = true
 
 [[files]]

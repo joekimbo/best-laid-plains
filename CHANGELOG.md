@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.80.0 (2026-12-04)
+
+- added mca-karmic-quests-0.9.2.jar
+- removed mca-karmic-quests-0.9.1.jar
+
+Tickets closed since the last release:
+- KAR-66: Project migration misses a festival saved in its last phase; log what it does
+
 ## 0.79.0 (2026-12-04)
 
 **Karmic Quests: building projects no longer start with a donation step. A project still collecting donations restarts at building, and donated items are returned.**
