@@ -6568,8 +6568,8 @@ hash = "06d9f8f4e81a31ae1b7df29eea509b1e563919875396e93f16426bd8a25884aa"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-18-7.pw.toml"
-hash = "95bb1d761d907195b4e0c409512c32dd480dc696732c9ceaa325d4a98531f78c"
+file = "mods/cobblemonraidrevolution-neoforge-0-18-8.pw.toml"
+hash = "d5d54634f4c78fc1d79a9cc53c2a29d98225b9aa002cfabd564b0ad208a3634c"
 metafile = true
 
 [[files]]
@@ -6783,8 +6783,8 @@ hash = "4c6f2232e99ddc3361bbd19fe7ec73a67c3650f732cb7c300ffc354dc672f893"
 metafile = true
 
 [[files]]
-file = "mods/create-flight-control-ponders-0-8-0-mc1-21-1-neoforge.pw.toml"
-hash = "92d667099f369aaea0cf95853346e4eede232a6497d91927113345f6d40637a6"
+file = "mods/create-flight-control-ponders-0-10-0-mc1-21-1-neoforge.pw.toml"
+hash = "707d12dfe7199f08460466096438c5788e3575155e485e7d3605245514cd2320"
 metafile = true
 
 [[files]]

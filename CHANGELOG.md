@@ -1,5 +1,12 @@
 # Best Laid Plains: changelog
 
+## 0.86.0 (2026-12-04)
+
+- added cobblemonraidrevolution-neoforge-0.18.8.jar
+- added create_flight_control_ponders-0.10.0-mc1.21.1-neoforge.jar
+- removed cobblemonraidrevolution-neoforge-0.18.7.jar
+- removed create_flight_control_ponders-0.8.0-mc1.21.1-neoforge.jar
+
 ## 0.85.0 (2026-12-04)
 
 - added cobblemon-conveniences-0.43.16.jar
