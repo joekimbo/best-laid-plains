@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.87.0 (2026-12-04)
+
+- added create_flight_control_ponders-0.11.0-mc1.21.1-neoforge.jar
+- added scry-0.4.1.jar
+- removed create_flight_control_ponders-0.10.0-mc1.21.1-neoforge.jar
+- removed scry-0.4.0.jar
+
+Tickets closed since the last release:
+- GEN-464: Villager textures are missing on the minimap.
+
 ## 0.86.0 (2026-12-04)
 
 - added cobblemonraidrevolution-neoforge-0.18.8.jar
