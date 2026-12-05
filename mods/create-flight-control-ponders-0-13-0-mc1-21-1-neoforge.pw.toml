@@ -1,0 +1,8 @@
+name = "create_flight_control_ponders-0.13.0-mc1.21.1-neoforge"
+filename = "create_flight_control_ponders-0.13.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_flight_control_ponders-0.13.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "6dc34bf7b3a2e5aecd44c057e278525a635f8c63898f5e7856ce42bd6320608b63d849f5337ea08b8baf4307524247c9d8f1a767b0bd7b48fe304fe7acc5a1f0"

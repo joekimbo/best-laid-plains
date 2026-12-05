@@ -6453,8 +6453,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-6-7.pw.toml"
-hash = "943bf9ff2e7538d723fe97bd94778b259fc01865527200ac423fa73ef7f8d1d8"
+file = "mods/cobblecare-1-7-0.pw.toml"
+hash = "84f605fc4e231a72b3f382389d88c09b1508467c027d9a726ea41962fcc17592"
 metafile = true
 
 [[files]]
@@ -6483,8 +6483,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-16.pw.toml"
-hash = "504a307c46406f0cd7db0fb0656baaf2cb11f5964db9968a4226dfc1fea98e81"
+file = "mods/cobblemon-conveniences-0-43-19.pw.toml"
+hash = "f6aa9d5d7b0d4e54ccf221e3cec58577ee2dc73cd96d278c97baec05b629b97e"
 metafile = true
 
 [[files]]
@@ -6513,8 +6513,8 @@ hash = "908805e81c181be33244a3594475ebb5d4e9d88fc8912024420ae621d2f51367"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-occupied-pokeballs-neoforge-1-2-2.pw.toml"
-hash = "9ffcba361e79d75ab7834a0626c168f4928f80e33c902b64159c7002fb83cfca"
+file = "mods/cobblemon-occupied-pokeballs-neoforge-1-3-0.pw.toml"
+hash = "20b177fd210c1ba82e18e51c2633c13127520ab10959a0875fc8a8c04aa73428"
 metafile = true
 
 [[files]]
@@ -6563,13 +6563,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-10-2-1-21-1.pw.toml"
-hash = "06d9f8f4e81a31ae1b7df29eea509b1e563919875396e93f16426bd8a25884aa"
+file = "mods/cobblemoncorrections-0-10-4-1-21-1.pw.toml"
+hash = "222f9d3aa897e204428144467b5a613304433e8ee554c4990d070703ab7243ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-18-9.pw.toml"
-hash = "e26ff23016bc10aa51c786566c19e14ac2bb3283ac50331cc7fc5695991f9c59"
+file = "mods/cobblemonraidrevolution-neoforge-0-21-1.pw.toml"
+hash = "c7331f69501534636eb7f694fd4b42024b1f5505fbefa1106999066daa1bde65"
 metafile = true
 
 [[files]]
@@ -6783,8 +6783,8 @@ hash = "4c6f2232e99ddc3361bbd19fe7ec73a67c3650f732cb7c300ffc354dc672f893"
 metafile = true
 
 [[files]]
-file = "mods/create-flight-control-ponders-0-12-0-mc1-21-1-neoforge.pw.toml"
-hash = "48d62fb13263cb96026073bfcfba8eca807965bf34e4e2155697cee2e6a3db61"
+file = "mods/create-flight-control-ponders-0-13-0-mc1-21-1-neoforge.pw.toml"
+hash = "5038677c47a9f8ae39d419acf8acddf3e3332ca294d71e6b5a9fe902c2f26f94"
 metafile = true
 
 [[files]]
@@ -6858,8 +6858,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-1.pw.toml"
-hash = "946d3eb56493c00405217b6beafd740fea08c015108d5b8321c9f69bf7f0d709"
+file = "mods/create-renewables-2-7-4.pw.toml"
+hash = "38fb7f92faa698aa63cdea9534c052737cb2ea904969bba41d428961c4d7062d"
 metafile = true
 
 [[files]]

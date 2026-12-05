@@ -1,5 +1,35 @@
 # Best Laid Plains: changelog
 
+## 0.90.0 (2026-12-05)
+
+- added Cobblecare-1.7.0.jar
+- added cobblemon-conveniences-0.43.19.jar
+- added cobblemon-occupied-pokeballs-neoforge-1.3.0.jar
+- added cobblemoncorrections-0.10.4+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.21.1.jar
+- added create_flight_control_ponders-0.13.0-mc1.21.1-neoforge.jar
+- added create_renewables-2.7.4.jar
+- removed Cobblecare-1.6.7.jar
+- removed cobblemon-conveniences-0.43.16.jar
+- removed cobblemon-occupied-pokeballs-neoforge-1.2.2.jar
+- removed cobblemoncorrections-0.10.2+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.18.9.jar
+- removed create_flight_control_ponders-0.12.0-mc1.21.1-neoforge.jar
+- removed create_renewables-2.7.1.jar
+
+Tickets closed since the last release:
+- CC-79: Dragon preferred diet should be expanded a touch. Ideas... Other feasts, any...
+- CCOR-15: Seviper used Gastro Acid twice in a row for no reason.
+- CCV-135: Follow phase test failed once on fixed origins; the logged owner and follower are 449 blocks apart
+- CCV-139: The Friend Ball sequenced assembly shouldn't require emerald grit unless Cobb...
+- CCV-140: Igglybuff used Sing on its herd ally.
+- CCV-142: Magnezone keeps shoving me around when trying to get out of my way during bui...
+- CR-11: Windmill goggles: Create's capacity line ignores the wind-direction factor and ramp
+- CR-12: Water wheels overstressed while their region loads
+- CRR-53: Stat changes are reset every phase, but that's not communicated to Battle Ext...
+- CRR-55: Add the balls from Cobblemon Conveniences to the raids' loot tables.
+- GEN-441: Please add tooltips to Create: Electro Energistics items that lack ponders!
+
 ## 0.89.0 (2026-12-04)
 
 - added cobblemonraidrevolution-neoforge-0.18.9.jar
