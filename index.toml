@@ -788,7 +788,7 @@ hash = "d69f3c5591a6ae67b6fca513d444b3048272da2b71507fc9f15e037fb905a111"
 
 [[files]]
 file = "config/cobbreeding/main.json"
-hash = "cc9feb8fbe5220f38d74d2d9486415540161442d94eaa87728d448394c1eebbd"
+hash = "72385c90e0a26feac9626ed2f68066615ffbaee46c37d3975da4e778cdf990a3"
 
 [[files]]
 file = "config/collective.json5"
@@ -993,6 +993,10 @@ preserve = true
 [[files]]
 file = "config/create_high_seas-server.toml"
 hash = "7d64b2998042abab0dc1864b10e16198f4435c7a5ed8362f86872642b6d2e895"
+
+[[files]]
+file = "config/create_mechanical_auctioneer-server.toml"
+hash = "31b57d175784886802e54cc2425b37701b2bc88dcd877164cc67c1759c7fb305"
 
 [[files]]
 file = "config/create_new_age-client.toml"
@@ -3247,6 +3251,10 @@ hash = "f03258dd68fab838e12affe9c56d7a558a808f0803458b657b77acdc84fd4915"
 [[files]]
 file = "datapacks/MythsAndLegends-Datapack-v1.0.5.zip"
 hash = "5ef1bb64608cb2bf9f6fae613225c672b96e8308acb8b50ede2cca0f39e5c2d9"
+
+[[files]]
+file = "datapacks/cobblemon-champions-addition-v2.3.1.zip"
+hash = "81e5f423d576e854caa9a5b53b5622a9bb50452f6b42eb836ae78ee8aeb6b61c"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -6453,8 +6461,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-7-0.pw.toml"
-hash = "84f605fc4e231a72b3f382389d88c09b1508467c027d9a726ea41962fcc17592"
+file = "mods/cobblecare-1-9-0.pw.toml"
+hash = "bac678888264614c91d7fa9f66cd5e1a0bc9a074c90f50a2ec9aa81142e59955"
 metafile = true
 
 [[files]]
@@ -6483,8 +6491,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-43-19.pw.toml"
-hash = "f6aa9d5d7b0d4e54ccf221e3cec58577ee2dc73cd96d278c97baec05b629b97e"
+file = "mods/cobblemon-conveniences-0-46-1.pw.toml"
+hash = "041f6c4317478c8be202f967abf70400eedc31810f168a30bc2667528a15285e"
 metafile = true
 
 [[files]]
@@ -6563,13 +6571,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-10-4-1-21-1.pw.toml"
-hash = "222f9d3aa897e204428144467b5a613304433e8ee554c4990d070703ab7243ea"
+file = "mods/cobblemoncorrections-0-12-1-1-21-1.pw.toml"
+hash = "324d10332bcca42a6bf31b17d0c8ee63badb78b2468531b4f96de22304b93e65"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-21-1.pw.toml"
-hash = "c7331f69501534636eb7f694fd4b42024b1f5505fbefa1106999066daa1bde65"
+file = "mods/cobblemonraidrevolution-neoforge-0-22-1.pw.toml"
+hash = "2a94f81ea2ed161be112fce45f2d3e57b2dd9298fa15097b594e035456002903"
 metafile = true
 
 [[files]]
@@ -6808,6 +6816,11 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
+file = "mods/create-mechanical-auctioneer-0-9-5.pw.toml"
+hash = "bf6527ec35f9895056f648ec29e20265e7686b22dd903bff9b85fca975c023ed"
+metafile = true
+
+[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "39499039e11a6e0f50542d80af94c172342fdb686f3a59d5ee4457d978a54e75"
 metafile = true
@@ -6858,8 +6871,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-4.pw.toml"
-hash = "38fb7f92faa698aa63cdea9534c052737cb2ea904969bba41d428961c4d7062d"
+file = "mods/create-renewables-2-7-6.pw.toml"
+hash = "708191cda412eb2ad4f66bc5440a6f9c2b9f11289f411a0c306892f556caa2c2"
 metafile = true
 
 [[files]]
@@ -7688,8 +7701,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-1-3-1-21-1.pw.toml"
-hash = "be5b08bb35878e47ac67ef09fd65273561e9d8d6aefc9093bfd126b74ad9523f"
+file = "mods/plainolpatches-4-2-0-1-21-1.pw.toml"
+hash = "abec366d8b57e238c9a5067705f8c57d5af2de14a01e787bf7234f324c3dde96"
 metafile = true
 
 [[files]]
@@ -7983,8 +7996,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-3-3-1-21-1.pw.toml"
-hash = "9f4b5aa093a90ef13979f893a4f0e97cae221f2e83dad02202c3434102fef342"
+file = "mods/structuresrestructured-0-3-7-1-21-1.pw.toml"
+hash = "b67b54b76de08aac23dcf0341d0248f718889a9d945325de20cf5cd0d0c88a59"
 metafile = true
 
 [[files]]
@@ -8063,8 +8076,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-8-0.pw.toml"
-hash = "51e3ff55a003bf601f7b5a37184ace9060fe8ac788e485153617b2ba02be265e"
+file = "mods/trainers-delight-0-8-1.pw.toml"
+hash = "8876f99661c84a6a4e33eafd4964ef48163787bd90ce503e3bbdca91ac7c9bdd"
 metafile = true
 
 [[files]]
@@ -8108,8 +8121,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-3-1-1-21-1.pw.toml"
-hash = "873cbf43d88e2008dfaa495da8e3c72965199d203dd3dce83229aba83f2b14c8"
+file = "mods/whenitrains-0-3-2-1-21-1.pw.toml"
+hash = "a65fa15c337c817091bcf1852fd958c93b11f15799b202d85540a99ca947760d"
 metafile = true
 
 [[files]]

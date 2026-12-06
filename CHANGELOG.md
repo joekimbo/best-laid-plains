@@ -1,5 +1,78 @@
 # Best Laid Plains: changelog
 
+## 0.91.0 (2026-12-06)
+
+**Eggs hatch 6x slower (typical ~1 h, longest ~6 h); existing eggs keep their timer. [GEN-444]**
+
+- added Cobblecare-1.9.0.jar
+- added cobblemon-conveniences-0.46.1.jar
+- added cobblemoncorrections-0.12.1+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.22.1.jar
+- added create_mechanical_auctioneer-0.9.5.jar
+- added create_renewables-2.7.6.jar
+- added plainolpatches-4.2.0+1.21.1.jar
+- added structuresrestructured-0.3.7+1.21.1.jar
+- added trainers-delight-0.8.1.jar
+- added whenitrains-0.3.2+1.21.1.jar
+- removed Cobblecare-1.7.0.jar
+- removed cobblemon-conveniences-0.43.19.jar
+- removed cobblemoncorrections-0.10.4+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.21.1.jar
+- removed create_renewables-2.7.4.jar
+- removed plainolpatches-4.1.3+1.21.1.jar
+- removed structuresrestructured-0.3.3+1.21.1.jar
+- removed trainers-delight-0.8.0.jar
+- removed whenitrains-0.3.1+1.21.1.jar
+- added datapack cobblemon-champions-addition-v2.3.1.zip
+- 5 config, script or data files changed
+
+Tickets closed since the last release:
+- CC-80: Add BBQ on a stick to Fighting preferred.
+- CC-81: A Pokemon called from out of reach stops waiting
+- CC-82: Tests: a mock trainer's Pokemon removes itself, so delayed assertions pass vacuously
+- CC-83: Raw gold should be extra, like the block of raw gold.
+- CC-84: Add gunpowder to the preferred diet for Fire types.
+- CC-85: Server crash: Sable lookup loads ClientLevel on a dedicated server (flying companion falling)
+- CCOR-16: Large Pokemon whip around in tight spaces: no backward or sideways movement
+- CCOR-17: PastureWalls swaps Lodge patrol targets (skip lodge_duty entities)
+- CCOR-18: Cobblemon's per-tick behaviour start scan is the largest single cost in Pokemon ticking (4.9% of the server thread)
+- CCOR-19: Mowzie's Mobs gives every Pokemon an avoid-entity goal that scans each tick (0.9% of the server thread)
+- CCV-113: Throwing a Pokéball at a Pokémon shouldn't mark it.
+- CCV-142: Magnezone keeps shoving me around when trying to get out of my way during bui...
+- CCV-143: A Lodge hunter walled in on patrol waits up to 20 minutes to be recalled
+- CCV-147: A follower's sidestep keeps drifting; hand the reversed walk to Corrections
+- CCV-148: Repel and Max Repel (sulfur cans) suppress lower-level wild spawns for 5 minutes
+- CCV-149: Magnezone is VERY in my way when I mine. As though it's intentionally trying...
+- CMA-17: Partial shift-click out of a display case is not saved
+- CMA-18: Containment Chamber copies a party-owned Pokemon
+- CMA-19: Refused bids keep a lot open forever
+- CMA-20: Ledger names from the client block the server on a profile lookup
+- CMA-21: Payouts are built in single spurs
+- CMA-22: Oracle review: lesser fixes
+- CR-10: Windmill became overstressed on its own for some reason, which should never h...
+- CR-14: Windmill self-heal needs a backoff
+- CR-15: Windmill update before its first tick leaves excess capacity
+- CRR-64: A raider who relogs while swept out of a raid gets the pouch only after another relog
+- CRR-65: The clouds rotate too quickly and not smoothly enough.
+- CRR-66: Beams should fade as they go toward the sky.
+- GEN-450: Backpack food upgrade automatically fires while downed. Also, it eats stuff l...
+- GEN-469: Simply Swords' per-mob tick hooks run for every entity (about 2% of the server thread)
+- GEN-470: Spawn Animations' per-tick function runs an @e selector every tick (about 2.5% of the server thread)
+- GEN-471: ModernFix's between-tick wait burns CPU (2.6%) and its lazy cache check costs 1.0%
+- GEN-473: Create: New Age carbon brushes push power into the network every tick (0.8%)
+- GEN-474: Data Anchor's block-entity tick hook cost 2% until W48, then vanished: confirm why
+- GEN-476: Shift-right-clicking with a shovel on a dirt path should un-path it, returnin...
+- GEN-477: Placing the last member of a stack of blocks into a copycat should proc the s...
+- GEN-478: Suspicious stew stacks to 16
+- GEN-479: BIG server lagspike here.
+- SRS-06: Effortless Building: Using "undo" and "redo" on a block removes it from the t...
+- SRS-07: EB client set: false 'file could not be read' warning on leaving with no world
+- SRS-08: Effortless Building: undo of a replacement duplicates the replaced block in survival
+- SRS-09: Effortless Building: items drawn from AE2 for skipped spots are lost
+- SRS-10: GameTests pass without checking when Effortless Building is absent
+- TD-06: Leek and potato stew should also stack to 16. Audit Cobblemon for other non-s...
+- WIR-02: Atmosphere's rain check runs its provider stream for every entity every tick (2-4% of the server thread)
+
 ## 0.90.0 (2026-12-05)
 
 - added Cobblecare-1.7.0.jar
