@@ -1,0 +1,8 @@
+name = "create_renewables-2.7.7"
+filename = "create_renewables-2.7.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_renewables-2.7.7.jar"
+hash-format = "sha512"
+hash = "2bb419b0caf864fda8554fd35c511c4903a2fb785ee5fdd52ac457f7ee52b411598e1c223fa751c4f999407f2b4b4cd924acf39637681087285c65c3b45e1f74"

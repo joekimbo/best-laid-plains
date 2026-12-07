@@ -6491,8 +6491,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-1.pw.toml"
-hash = "041f6c4317478c8be202f967abf70400eedc31810f168a30bc2667528a15285e"
+file = "mods/cobblemon-conveniences-0-46-4.pw.toml"
+hash = "88bcc636c04078db71d4ba84dd796217262a90ca129f642a66194c9adf1537c8"
 metafile = true
 
 [[files]]
@@ -6576,8 +6576,8 @@ hash = "324d10332bcca42a6bf31b17d0c8ee63badb78b2468531b4f96de22304b93e65"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-22-1.pw.toml"
-hash = "2a94f81ea2ed161be112fce45f2d3e57b2dd9298fa15097b594e035456002903"
+file = "mods/cobblemonraidrevolution-neoforge-0-23-0.pw.toml"
+hash = "7b99642acf9831b6296a96b08cd8fa9bdf6b8b65ac1a90b0e5748ac98fc6a878"
 metafile = true
 
 [[files]]
@@ -6871,8 +6871,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-6.pw.toml"
-hash = "708191cda412eb2ad4f66bc5440a6f9c2b9f11289f411a0c306892f556caa2c2"
+file = "mods/create-renewables-2-7-7.pw.toml"
+hash = "d337223cf561a78e70a1ca602e42059c85a6fab5ecbb3343015e9606e94343e0"
 metafile = true
 
 [[files]]
@@ -7046,8 +7046,8 @@ hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
 metafile = true
 
 [[files]]
-file = "mods/electrolyteboogaloo-0-3-0-1-21-1.pw.toml"
-hash = "0f59e9e8567a7c10d2c3f7204db405dda00191b0690f5b21196c1ea7fad0e59b"
+file = "mods/electrolyteboogaloo-0-4-0-1-21-1.pw.toml"
+hash = "09ca0030e4f5022847b4fda23bdeb4eaaf5953a1a11460e9e577980f1625de5d"
 metafile = true
 
 [[files]]
@@ -7191,8 +7191,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-3-0-1-21-1.pw.toml"
-hash = "5949d7dbcbbb0d02875839c62841f834d1fc81e48552e65e74499e6f8d566b1c"
+file = "mods/framedoctor-0-6-0-1-21-1.pw.toml"
+hash = "9549511c8689ee0f4504ac9b143393597d9530389b42c01868d69c469058c5c4"
 metafile = true
 
 [[files]]
@@ -7701,8 +7701,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-2-0-1-21-1.pw.toml"
-hash = "abec366d8b57e238c9a5067705f8c57d5af2de14a01e787bf7234f324c3dde96"
+file = "mods/plainolpatches-4-3-0-1-21-1.pw.toml"
+hash = "d85731779606f9b228bfa27e636977540f31a0bdd9ab9899f09d546c6f588759"
 metafile = true
 
 [[files]]
@@ -7711,8 +7711,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-23-9.pw.toml"
-hash = "f3d6ab6c30f6c50eda915c49a67c49e0fd0d633d17ff634f164edd47367dd628"
+file = "mods/plainsandpeaks-1-24-1.pw.toml"
+hash = "eb7e23ef64f358fe0a074379f166db4a01da5d68c4a64c313d071ea8844e91a8"
 metafile = true
 
 [[files]]
@@ -7996,8 +7996,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-3-7-1-21-1.pw.toml"
-hash = "b67b54b76de08aac23dcf0341d0248f718889a9d945325de20cf5cd0d0c88a59"
+file = "mods/structuresrestructured-0-3-10-1-21-1.pw.toml"
+hash = "daf6f566001583559cd72a50b571a4bdd99582696cfb7da3c7069043d0ebca5f"
 metafile = true
 
 [[files]]
@@ -8121,8 +8121,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-3-2-1-21-1.pw.toml"
-hash = "a65fa15c337c817091bcf1852fd958c93b11f15799b202d85540a99ca947760d"
+file = "mods/whenitrains-0-3-3-1-21-1.pw.toml"
+hash = "46cd4b1f00a5ea660f4705fc6e79c10b9bd2a52061fdd063170e834552ad74b5"
 metafile = true
 
 [[files]]

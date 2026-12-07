@@ -1,5 +1,48 @@
 # Best Laid Plains: changelog
 
+## 0.92.0 (2026-12-07)
+
+- added cobblemon-conveniences-0.46.4.jar
+- added cobblemonraidrevolution-neoforge-0.23.0.jar
+- added create_renewables-2.7.7.jar
+- added electrolyteboogaloo-0.4.0+1.21.1.jar
+- added framedoctor-0.6.0+1.21.1.jar
+- added plainolpatches-4.3.0+1.21.1.jar
+- added plainsandpeaks-1.24.1.jar
+- added structuresrestructured-0.3.10+1.21.1.jar
+- added whenitrains-0.3.3+1.21.1.jar
+- removed cobblemon-conveniences-0.46.1.jar
+- removed cobblemonraidrevolution-neoforge-0.22.1.jar
+- removed create_renewables-2.7.6.jar
+- removed electrolyteboogaloo-0.3.0+1.21.1.jar
+- removed framedoctor-0.3.0+1.21.1.jar
+- removed plainolpatches-4.2.0+1.21.1.jar
+- removed plainsandpeaks-1.23.9.jar
+- removed structuresrestructured-0.3.7+1.21.1.jar
+- removed whenitrains-0.3.2+1.21.1.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CCV-150: Flaky owner's-way follow test lands at -0.03 inside the personal space
+- CCV-152: Repel cancels non-ambient spawns (Poke Rod, another player's Poke Snack)
+- CCV-153: Repels are consumed with no gain; effect ends silently on death
+- CCV-154: Flaky builder-shuffle follow test: 54 ticks touching
+- CCV-155: Lodge hunters are sometimes in the world twice
+- CR-16: Phantom-stress safety net can misfire at a non-ticking chunk border
+- CRR-67: Beams whose clouds aren't visible should be much more transparent, with this...
+- CRR-68: Raid beams should be thinner and perhaps tapered so it doesn't look like they...
+- CRR-70: Raid beam doesn't cleanly emerge from the crystal. My suggestion: A taper int...
+- GEN-453: Copper Distiller capacity isn't congruous to other TWT objects that do simila...
+- GEN-467: My frames dropped from 55 FPS to 25 FPS upon entering Nucipersica.
+- GEN-475: Slabs from "more concrete" and likely other blocks like stairs don't get refl...
+- GEN-481: I'm trapped on the girder!
+- GEN-486: Fluix Pickaxe sometimes treated as not-a-tool for the purpose of Sophisticate...
+- GEN-487: Docking connectors create power with a New Age pull connector
+- PNP-141: TeleportGuard hold too long; log hold/release
+- SRS-11: Effortless Building undo refunds a whole cake or feast after it was eaten from
+- SRS-12: Undo/redo when placing blocks in copycats doesn't work properly. It removes t...
+- WIR-03: Server may stall when an airship loads (Ecliptic Seasons biome lookup)
+
 ## 0.91.0 (2026-12-06)
 
 **Eggs hatch 6x slower (typical ~1 h, longest ~6 h); existing eggs keep their timer. [GEN-444]**
