@@ -1,0 +1,8 @@
+name = "cobblemoncorrections-0.15.4+1.21.1"
+filename = "cobblemoncorrections-0.15.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemoncorrections-0.15.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "9d3ea8ba84ddad48e9d3987f14b8cb83906e8f07b584600dd02b0010e166223d0bf6d9c097a1eb81f16869fc310d93abc957552c8206252f4b320f5c5acf6ce3"

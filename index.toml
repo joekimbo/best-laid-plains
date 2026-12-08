@@ -6491,8 +6491,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-4.pw.toml"
-hash = "88bcc636c04078db71d4ba84dd796217262a90ca129f642a66194c9adf1537c8"
+file = "mods/cobblemon-conveniences-0-46-6.pw.toml"
+hash = "1e1ba6873fdd35d5bd6d42b5988bed51dd462b2fb188a2fbc56ab951d5a01836"
 metafile = true
 
 [[files]]
@@ -6571,8 +6571,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-3-1-21-1.pw.toml"
-hash = "6b8bd9edb525ad2e2810dba6f94680c211359065151cdb15be6192baeb685862"
+file = "mods/cobblemoncorrections-0-15-4-1-21-1.pw.toml"
+hash = "acd3cc8f31eaf2a56c26bec7f60b8cb9ca8a3b6e01517bb7df7840f7a8e77c8c"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-14-3.pw.toml"
-hash = "52e710c38e29336fb4f9df84fe1d71f7a29bdd7e85d9ad50d957ea8459f874d9"
+file = "mods/create-mechanical-auctioneer-0-15-0.pw.toml"
+hash = "d9560a0efb1004f8a6f16ed9b233c77f131107cc5ef915af651a42e39c453f46"
 metafile = true
 
 [[files]]
@@ -6851,8 +6851,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-13-2-mc1-21-1-neoforge.pw.toml"
-hash = "ac482b9d5bbc61872cb214bf12ec8186d5d3cd9cfe47d468ce1d05838010c8eb"
+file = "mods/create-prospecting-0-14-1-mc1-21-1-neoforge.pw.toml"
+hash = "c7e1d18ff524d87259ee3d3451abcb0703e339e05c5caac9cf965f3ef5437b5f"
 metafile = true
 
 [[files]]
@@ -7016,8 +7016,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-65-2.pw.toml"
-hash = "8429e1d3098158376f20aa0fc946b5f62b05af0ecda4202a41cdbd42f8dddeca"
+file = "mods/dynamicroots-0-66-0.pw.toml"
+hash = "9c726d14cde51ea08adcdd01734e53053fb9f2b22f6e4fc3c032824e0d7a4ca9"
 metafile = true
 
 [[files]]
@@ -7716,13 +7716,13 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-24-1.pw.toml"
-hash = "eb7e23ef64f358fe0a074379f166db4a01da5d68c4a64c313d071ea8844e91a8"
+file = "mods/plainsandpeaks-1-24-2.pw.toml"
+hash = "bc8e6dcfc560e9f4db10c29eb421b91fb17b34ab84bd80ad9e8876a429b7ef25"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-6-1.pw.toml"
-hash = "6d5bb3b66621f802a1cddb57c2fa2d02ec2d14bfa0a3acd8bb95a5026f525387"
+file = "mods/plainsight-0-7-0.pw.toml"
+hash = "868848718b32cc874a6fcc64e3e98545207a36277e3ff0dc90c69b63e5de86d5"
 metafile = true
 
 [[files]]

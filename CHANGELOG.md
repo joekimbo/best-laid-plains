@@ -1,5 +1,39 @@
 # Best Laid Plains: changelog
 
+## 0.95.0 (2026-12-08)
+
+**Update the pack before joining: create_prospecting changed what clients need (older packs are refused at join).**
+- New block: the Sample Scanner. [CP-16]
+- Pruned trees grow back properly. [DR-73]
+- Stored landmasses load much faster. [PNP-146]
+- Pokémon no longer get stuck on fence tops or in tree branches. [CCOR-23]
+- The Team Analyzer scrollbar can be dragged. [CCOR-21]
+- Fast clicks in the Ledger are paced, and nothing you entered is lost. [CMA-27]
+- Payment records that cannot be read are kept instead of dropped. [CMA-27]
+
+- added cobblemon-conveniences-0.46.6.jar
+- added cobblemoncorrections-0.15.4+1.21.1.jar
+- added create_mechanical_auctioneer-0.15.0.jar
+- added create_prospecting-0.14.1-mc1.21.1-neoforge.jar
+- added dynamicroots-0.66.0.jar
+- added plainsandpeaks-1.24.2.jar
+- added plainsight-0.7.0.jar
+- removed cobblemon-conveniences-0.46.4.jar
+- removed cobblemoncorrections-0.15.3+1.21.1.jar
+- removed create_mechanical_auctioneer-0.14.3.jar
+- removed create_prospecting-0.13.2-mc1.21.1-neoforge.jar
+- removed dynamicroots-0.65.2.jar
+- removed plainsandpeaks-1.24.1.jar
+- removed plainsight-0.6.1.jar
+
+Tickets closed since the last release:
+- CCOR-21: Click-and-drag doesn't work on the scrollbar in this Battle Extras analysis m...
+- CCV-156: The owner's-way follow test fails now and then
+- CCV-157: The sharp-turn follow test fails now and then
+- CP-19: Sample Scanner: marks lost after restart, unchecked mineral string, ghost anchor
+- DR-73: Not exactly a complaint, but is it an expected outcome for these two trees to...
+- PNP-146: Joining an empty server loads stored landmasses slowly
+
 ## 0.94.0 (2026-12-08)
 
 **Update the pack before joining: cozyhome, sign_plates changed what clients need (older packs are refused at join).**
