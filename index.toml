@@ -6666,6 +6666,11 @@ hash = "4de667b707480a03017d4a04afca7adaf996935d96b939295f3a94878e460fbd"
 metafile = true
 
 [[files]]
+file = "mods/cozy-home-forge-neoforge-port.pw.toml"
+hash = "bebf0ff9bff491d501024d0500139e3ed4242cf70062ce300d58495240524918"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
@@ -7701,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-4-0-1-21-1.pw.toml"
-hash = "9e6036cef1619e9f2178a18f26d2d63787dbdf8e50741ab0a2a003d3ffd0585c"
+file = "mods/plainolpatches-4-5-1-1-21-1.pw.toml"
+hash = "4dcfdef0e96660756aaed8746a4d1a75641cced7b379c8e45c70dd0b68878990"
 metafile = true
 
 [[files]]
@@ -7898,6 +7903,11 @@ metafile = true
 [[files]]
 file = "mods/servercore.pw.toml"
 hash = "860d3b3e2c407980ece69e51896fb5e2e1ffcdb63b6956d440f331cf73777c83"
+metafile = true
+
+[[files]]
+file = "mods/sign-plates-letters-symbols.pw.toml"
+hash = "80d6357d9175f97ebee8354af3923f6ae09bd5ad64a8ed328cd3090ef9dc2ebf"
 metafile = true
 
 [[files]]

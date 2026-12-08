@@ -1,5 +1,22 @@
 # Best Laid Plains: changelog
 
+## 0.94.0 (2026-12-08)
+
+**Update the pack before joining: cozyhome, sign_plates changed what clients need (older packs are refused at join).**
+- New mods: Sign Plates 1.2.1 and Cozy Home 1.1.1. [CCOR-22]
+- Recipes for 17 more Cozy Home items. [GEN-493]
+- Logging in reads your advancements much faster. [GEN-492]
+
+- added CozyHome-NeoForge-1.21.1-v1.1.1.jar
+- added plainolpatches-4.5.1+1.21.1.jar
+- added SignPlates-NeoForge-1.21.1-v1.2.1.jar
+- removed plainolpatches-4.4.0+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-492: Reading a player's advancements freezes the server at login
+- GEN-493: Crafting recipes for 17 Cozy Home items that have none
+- GEN-495: Sign Plates: breaking a plate with its editor open crashes; Cozy Home: telescope log spam
+
 ## 0.93.0 (2026-12-07)
 
 **Auctioneer: players can be barred from bidding, and vault bids are paid on delivery. [CMA-26]**
