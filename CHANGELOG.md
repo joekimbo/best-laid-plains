@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.96.0 (2026-12-08)
+
+- A pruned tree's special regrowth ends once it has recovered. [DR-73]
+- The loading screen waits for shaders (up to 5 s more) to avoid first-minute hitches. [FD-06]
+- Walking Pokémon no longer wait in front of signs, banners and pressure plates. [CCOR-24]
+
+- added cobblemoncorrections-0.15.5+1.21.1.jar
+- added dynamicroots-0.66.1.jar
+- added framedoctor-0.6.1+1.21.1.jar
+- removed cobblemoncorrections-0.15.4+1.21.1.jar
+- removed dynamicroots-0.66.0.jar
+- removed framedoctor-0.6.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-24: Pokémon paths step up onto signs, pressure plates and banners
+
 ## 0.95.0 (2026-12-08)
 
 **Update the pack before joining: create_prospecting changed what clients need (older packs are refused at join).**

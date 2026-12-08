@@ -6571,8 +6571,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-4-1-21-1.pw.toml"
-hash = "acd3cc8f31eaf2a56c26bec7f60b8cb9ca8a3b6e01517bb7df7840f7a8e77c8c"
+file = "mods/cobblemoncorrections-0-15-5-1-21-1.pw.toml"
+hash = "57d2b4d85595cc74b3eb3974d2ade014164f2a06b66d53523fc3355bc08771ae"
 metafile = true
 
 [[files]]
@@ -7016,8 +7016,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-66-0.pw.toml"
-hash = "9c726d14cde51ea08adcdd01734e53053fb9f2b22f6e4fc3c032824e0d7a4ca9"
+file = "mods/dynamicroots-0-66-1.pw.toml"
+hash = "a6eafaec246da01eade459d7cb1791e0081aaa03e27efa22f141a56fc6e948aa"
 metafile = true
 
 [[files]]
@@ -7196,8 +7196,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-0-1-21-1.pw.toml"
-hash = "9549511c8689ee0f4504ac9b143393597d9530389b42c01868d69c469058c5c4"
+file = "mods/framedoctor-0-6-1-1-21-1.pw.toml"
+hash = "5fc305a82a3ae2339c309aa24b7ab365da1daa644db8c556dedd283be504af0a"
 metafile = true
 
 [[files]]
