@@ -20,7 +20,9 @@ maxPauseSeconds = 172800
 #Whether other players may break an arm or display case that carries someone's Ledger. false: only the Ledger's owner and operators.
 allowBreakingOwnedBlocks = true
 #Whether sellers and auction houses can bar players from bidding. Off: nobody is ever barred and the Ledger shows no barred lists.
-barsEnabled = false
+barsEnabled = true
+#Lots won with vault money become payment-pending (paid on delivery) instead of taken at close.
+pendingPayment = true
 #Seconds after the last bid before a lot closes; also how long an offered bid may take.
 # Default: 10
 # Range: 1 ~ 128

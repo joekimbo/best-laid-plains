@@ -1,5 +1,40 @@
 # Best Laid Plains: changelog
 
+## 0.93.0 (2026-12-07)
+
+**Auctioneer: players can be barred from bidding, and vault bids are paid on delivery. [CMA-26]**
+
+- added Cobblecare-1.10.0.jar
+- added cobblemoncorrections-0.15.3+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.25.0.jar
+- added create_mechanical_auctioneer-0.14.3.jar
+- added plainolpatches-4.4.0+1.21.1.jar
+- added scry-0.5.1.jar
+- added whenitrains-0.3.4+1.21.1.jar
+- removed Cobblecare-1.9.0.jar
+- removed cobblemoncorrections-0.12.1+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.23.0.jar
+- removed create_mechanical_auctioneer-0.9.5.jar
+- removed plainolpatches-4.3.0+1.21.1.jar
+- removed scry-0.4.3.jar
+- removed whenitrains-0.3.3+1.21.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CC-77: Add alcohols from Kaleidoscope Tavern to the Poison extra diet with value bas...
+- CCOR-20: Flying Pokemon are pathed through solid blocks with air below
+- CRR-69: Raid beam is drawn before i.e. in front of LODs w.r.t. the client view, which...
+- CRR-71: Beam showing in front of the clouds when it should be behind them (in this pa...
+- CRR-72: Raid beams taper from the crystal's top to halfway below the lowest ring
+- CRR-73: The raid spot check can stall chunk loading after a server start
+- GEN-340: FE is not moving from outer docking connector to inner docking connector
+- GEN-462: Some of the parts of this airship ("Tequilla Sunset") render when the whole t...
+- GEN-484: Recipe to mill a certus quartz cluster to 6 certus quartz and crush a certus...
+- GEN-485: Breaking a certus quartz blocked (chipped budding quartz, etc.) should drop a...
+- GEN-490: Blue Orb either spawned Kyogre outside of visible area or PokeFinder failed t...
+- GEN-491: Server can crash when an entity is removed while tracked entities are walked
+- WIR-05: Ship plot biome lookup can deadlock when asked from another thread
+
 ## 0.92.0 (2026-12-07)
 
 - added cobblemon-conveniences-0.46.4.jar
