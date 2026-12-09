@@ -1,5 +1,12 @@
 # Best Laid Plains: changelog
 
+## 0.99.0 (2026-12-08)
+
+- Large Field Emitters filter lists no longer crash the server. [GEN-498]
+
+- added plainolpatches-4.5.3+1.21.1.jar
+- removed plainolpatches-4.5.2+1.21.1.jar
+
 ## 0.98.0 (2026-12-08)
 
 - Wide Pokémon get up steps. [CCOR-29]
