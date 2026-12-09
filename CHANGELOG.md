@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.101.0 (2026-12-09)
+
+- Pokémon beside trees no longer get stuck at the start of a path. [CCOR-30]
+- Lodge hunters caught on a branch or leaves step aside instead of standing still. [CCV-158]
+- Bees hovering under a hive now go in. [GEN-504]
+- No more log errors when a Pokémon uses Explosion or Self-Destruct. [CCOR-33]
+
+- added cobblemon-conveniences-0.46.11.jar
+- added cobblemoncorrections-0.15.12+1.21.1.jar
+- removed cobblemon-conveniences-0.46.9.jar
+- removed cobblemoncorrections-0.15.9+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-30: Paths go through tree branches and leaves that the body catches on; blocked start node
+- CCOR-33: Unknown animation group 'explosion' errors in the client log (Cobblemon move effect)
+- CCV-158: Record failed Lodge paths and replay them on a copy of the real terrain
+- GEN-504: All these combees have stuck pathfinding, so they just putz around in a big s...
+
 ## 0.100.0 (2026-12-09)
 
 - Signs and wall lanterns no longer turn invisible after a startup race. [GEN-418]

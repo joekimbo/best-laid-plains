@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-9.pw.toml"
-hash = "9b130621028ada67e2d0cc34b625d0d80c04ae698bfe0dc335219a331ef683ba"
+file = "mods/cobblemon-conveniences-0-46-11.pw.toml"
+hash = "bba2dfc9c2bdf35ff392019d0a734828d1966e9bb4a4e2209d4598c8b6f03bfc"
 metafile = true
 
 [[files]]
@@ -6571,8 +6571,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-9-1-21-1.pw.toml"
-hash = "d01645bfdc30fd4ed96a0afce01fe018f129bf838cc6e478f3e6c6d9f20cedc8"
+file = "mods/cobblemoncorrections-0-15-12-1-21-1.pw.toml"
+hash = "944d253be6affa2ad8a927ac790d8991cf59de6c01ca75411e81278ea6de4787"
 metafile = true
 
 [[files]]
