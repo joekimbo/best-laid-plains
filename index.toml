@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-12.pw.toml"
-hash = "c8a11e97ae620e4a31ffd51cca01024b45f7897eab2c8f4c9288fa98db4db8fd"
+file = "mods/cobblemon-conveniences-0-46-13.pw.toml"
+hash = "24483f7011404a6c9e4c6f25c2994eaaf4d34a4dd8b26c1891164c1980355df4"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-16-0.pw.toml"
-hash = "f824d7817b3004bfa94333d43b219f8f39d9d2b1708b6dba951c9ec5c088262c"
+file = "mods/create-mechanical-auctioneer-0-17-1.pw.toml"
+hash = "cefcf76b2cacfc71a9750494ddc479a83c6f803ae0b281e21326518792f17518"
 metafile = true
 
 [[files]]

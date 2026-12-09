@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.103.0 (2026-12-09)
+
+**Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
+- A Lodge hunter shut in a hole or pen no longer blocks goals for its Lodge mates. [CCV-160]
+- Right-click an auctioneer with an empty hand to bid from a menu: coins, linked card, your account or vaults. [CMA-30]
+
+- added cobblemon-conveniences-0.46.13.jar
+- added create_mechanical_auctioneer-0.17.1.jar
+- removed cobblemon-conveniences-0.46.12.jar
+- removed create_mechanical_auctioneer-0.16.0.jar
+
+Tickets closed since the last release:
+- CCV-160: A shut-in hunter does not forbid goals for the whole Lodge
+
 ## 0.102.0 (2026-12-09)
 
 - Lodge hunters no longer walk to fenced-in spots they cannot reach. [CCV-159]
