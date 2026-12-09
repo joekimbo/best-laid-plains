@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.98.0 (2026-12-08)
+
+- Wide Pokémon get up steps. [CCOR-29]
+- Distant terrain is no longer rebuilt all the time in winter. [FD-07]
+
+- added cobblemoncorrections-0.15.9+1.21.1.jar
+- added framedoctor-0.6.3+1.21.1.jar
+- removed cobblemoncorrections-0.15.7+1.21.1.jar
+- removed framedoctor-0.6.2+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-29: Wide Pokémon don't jump a step under the edge of their body
+- CCOR-31: Wide Pokémon can jump from a slab onto the fence of their pen
+
 ## 0.97.0 (2026-12-08)
 
 - Large Field Emitters networks (about 50 emitters or more) no longer crash the server. [GEN-498]
