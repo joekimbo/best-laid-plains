@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-11.pw.toml"
-hash = "bba2dfc9c2bdf35ff392019d0a734828d1966e9bb4a4e2209d4598c8b6f03bfc"
+file = "mods/cobblemon-conveniences-0-46-12.pw.toml"
+hash = "c8a11e97ae620e4a31ffd51cca01024b45f7897eab2c8f4c9288fa98db4db8fd"
 metafile = true
 
 [[files]]
@@ -6811,8 +6811,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-11-1.pw.toml"
-hash = "dd22abcd2cd4f9f6e0663fdba1c69d2d31d80d57638cdb5315eec63600038192"
+file = "mods/create-i-choose-you-0-11-2.pw.toml"
+hash = "565645f9f67daf92d18e9bcacf55907b88357c38561b8a00bf34022ad32b0ebe"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-15-0.pw.toml"
-hash = "d9560a0efb1004f8a6f16ed9b233c77f131107cc5ef915af651a42e39c453f46"
+file = "mods/create-mechanical-auctioneer-0-16-0.pw.toml"
+hash = "f824d7817b3004bfa94333d43b219f8f39d9d2b1708b6dba951c9ec5c088262c"
 metafile = true
 
 [[files]]
@@ -7531,8 +7531,8 @@ hash = "fdffd04ec596ffe77a07055a0b3307ef601aa29df18cf8bd7abce31ccdd0bd0b"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-9-2.pw.toml"
-hash = "d6a303f75bb405ef08701110af4a0be67ad46fe132dba3352f3ce69a67076c31"
+file = "mods/mca-karmic-quests-0-9-4.pw.toml"
+hash = "b0ab1a6a4fa17d8b1fab0e5b6b0705251a5d2414e90e9ceabdc4d21f637064cf"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-5-5-1-21-1.pw.toml"
-hash = "d662861531ee428b166912138b506f1164b25dd4dda3e10e0c7954c686907fc9"
+file = "mods/plainolpatches-4-5-6-1-21-1.pw.toml"
+hash = "0a9e35a748369b416ee141846ebc4a676513fbb29f2588c28d9b7c43a9ab7efa"
 metafile = true
 
 [[files]]

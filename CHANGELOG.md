@@ -1,5 +1,28 @@
 # Best Laid Plains: changelog
 
+## 0.102.0 (2026-12-09)
+
+- Lodge hunters no longer walk to fenced-in spots they cannot reach. [CCV-159]
+- The plain healing machine can no longer be crafted; only the mechanical one. [CICY-34]
+- The 'outside the build area' message no longer shows when you're far from the project's village. [GEN-501]
+- Link a Bank Card to an auctioneer by right-click to bid from its account. [CMA-29]
+
+- added cobblemon-conveniences-0.46.12.jar
+- added create_i_choose_you-0.11.2.jar
+- added create_mechanical_auctioneer-0.16.0.jar
+- added mca-karmic-quests-0.9.4.jar
+- added plainolpatches-4.5.6+1.21.1.jar
+- removed cobblemon-conveniences-0.46.11.jar
+- removed create_i_choose_you-0.11.1.jar
+- removed create_mechanical_auctioneer-0.15.0.jar
+- removed mca-karmic-quests-0.9.2.jar
+- removed plainolpatches-4.5.5+1.21.1.jar
+
+Tickets closed since the last release:
+- CCV-159: Lodge hunters are not sent to goals they cannot reach
+- CICY-34: The plain healing machine is craftable; it should not be
+- GEN-501: Why is this action line popping up? Nothing it says is relevant to what I'm d...
+
 ## 0.101.0 (2026-12-09)
 
 - Pokémon beside trees no longer get stuck at the start of a path. [CCOR-30]
