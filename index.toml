@@ -6486,8 +6486,8 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-comes-alive-3-10-1.pw.toml"
-hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
+file = "mods/cobblemon-comes-alive-3-10-2.pw.toml"
+hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
@@ -6576,8 +6576,8 @@ hash = "d01645bfdc30fd4ed96a0afce01fe018f129bf838cc6e478f3e6c6d9f20cedc8"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-26-0.pw.toml"
-hash = "09d08a96e902860aed4d20e1eb14fefa30de05f3a3c1b18376e346a59a55f085"
+file = "mods/cobblemonraidrevolution-neoforge-0-26-1.pw.toml"
+hash = "e70235a20397b6fbda84b38127904598bd6dd291077e310bdd2f7f493774b2a1"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-5-3-1-21-1.pw.toml"
-hash = "12f19f4259e31bcde45781c7fb50a71305f342add0cc7675b4343b5b0c96047d"
+file = "mods/plainolpatches-4-5-5-1-21-1.pw.toml"
+hash = "d662861531ee428b166912138b506f1164b25dd4dda3e10e0c7954c686907fc9"
 metafile = true
 
 [[files]]

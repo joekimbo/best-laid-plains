@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.100.0 (2026-12-09)
+
+- Signs and wall lanterns no longer turn invisible after a startup race. [GEN-418]
+- Far raid clouds flicker much less. [CRR-76]
+- A Pokémon Center accepts either healing machine. [CCA-28]
+
+- added cobblemon-comes-alive-3.10.2.jar
+- added cobblemonraidrevolution-neoforge-0.26.1.jar
+- added plainolpatches-4.5.5+1.21.1.jar
+- removed cobblemon-comes-alive-3.10.1.jar
+- removed cobblemonraidrevolution-neoforge-0.26.0.jar
+- removed plainolpatches-4.5.3+1.21.1.jar
+
+Tickets closed since the last release:
+- CRR-76: The textures on the clouds flicker frame by frame, as though they had interse...
+
 ## 0.99.0 (2026-12-08)
 
 - Large Field Emitters filter lists no longer crash the server. [GEN-498]

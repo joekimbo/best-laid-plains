@@ -1,0 +1,8 @@
+name = "cobblemon-comes-alive-3.10.2"
+filename = "cobblemon-comes-alive-3.10.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemon-comes-alive-3.10.2.jar"
+hash-format = "sha512"
+hash = "385853e7810b1d817ab31686e879910f22d9af4aabccbebee7aadac2e6698f23d714e47e96ac4ac1cd6e018e06b91982c977001a4525e887428676d9b7c32bd9"
