@@ -1,5 +1,31 @@
 # Best Laid Plains: changelog
 
+## 0.97.0 (2026-12-08)
+
+- Large Field Emitters networks (about 50 emitters or more) no longer crash the server. [GEN-498]
+- Pokémon get stuck far less: wide ones no longer cut corners, and paths go around things overhead. [CCOR-26]
+- Lodge hunters are placed where their body fits, not inside leaves. [CCV-158]
+- New option "Soft cloud shading" for raid crowns, off by default. [CRR-74]
+
+- added cobblemon-conveniences-0.46.9.jar
+- added cobblemoncorrections-0.15.7+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.26.0.jar
+- added framedoctor-0.6.2+1.21.1.jar
+- added plainolpatches-4.5.2+1.21.1.jar
+- removed cobblemon-conveniences-0.46.6.jar
+- removed cobblemoncorrections-0.15.5+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.25.0.jar
+- removed framedoctor-0.6.1+1.21.1.jar
+- removed plainolpatches-4.5.1+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-25: Wide Pokémon turn too early and get caught at corners
+- CCOR-26: Pokémon paths ignore leaves, lanterns and planks hanging overhead
+- CCOR-27: Wide Pokémon can lock up on their own path point
+- CCOR-28: Corner and overhead path checks: lower their cost
+- CRR-74: A hung saved-chunk check stops all further checks until restart
+- GEN-498: A large Field Emitters network crashes the server
+
 ## 0.96.0 (2026-12-08)
 
 - A pruned tree's special regrowth ends once it has recovered. [DR-73]

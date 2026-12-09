@@ -6491,8 +6491,8 @@ hash = "a4ddb67a9b1a70bc73a168eda61acf6890ee5a9aeccbf6d17cfe6ec4af6a3514"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-6.pw.toml"
-hash = "1e1ba6873fdd35d5bd6d42b5988bed51dd462b2fb188a2fbc56ab951d5a01836"
+file = "mods/cobblemon-conveniences-0-46-9.pw.toml"
+hash = "9b130621028ada67e2d0cc34b625d0d80c04ae698bfe0dc335219a331ef683ba"
 metafile = true
 
 [[files]]
@@ -6571,13 +6571,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-5-1-21-1.pw.toml"
-hash = "57d2b4d85595cc74b3eb3974d2ade014164f2a06b66d53523fc3355bc08771ae"
+file = "mods/cobblemoncorrections-0-15-7-1-21-1.pw.toml"
+hash = "89339e35bfef37243b320ae0d9b04bcdccae1cb7b933dca5305acb5359975e8e"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-25-0.pw.toml"
-hash = "0ae09914c03862acfa4e3ef99455bb1ae003506ed975544d07aea1f22038a5f0"
+file = "mods/cobblemonraidrevolution-neoforge-0-26-0.pw.toml"
+hash = "09d08a96e902860aed4d20e1eb14fefa30de05f3a3c1b18376e346a59a55f085"
 metafile = true
 
 [[files]]
@@ -7196,8 +7196,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-1-1-21-1.pw.toml"
-hash = "5fc305a82a3ae2339c309aa24b7ab365da1daa644db8c556dedd283be504af0a"
+file = "mods/framedoctor-0-6-2-1-21-1.pw.toml"
+hash = "fa7c912f189720c438271ada81fae3e124b95953ed178dcbcf52957f9ebc1261"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-5-1-1-21-1.pw.toml"
-hash = "4dcfdef0e96660756aaed8746a4d1a75641cced7b379c8e45c70dd0b68878990"
+file = "mods/plainolpatches-4-5-2-1-21-1.pw.toml"
+hash = "6193431119bdb5ea29551f30ed4b2de3bb7ee72514d57b1ba5e8bf8cfb6900c7"
 metafile = true
 
 [[files]]
