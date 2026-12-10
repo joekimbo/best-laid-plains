@@ -6461,8 +6461,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-10-0.pw.toml"
-hash = "5ee3c16723031d4698a7e9f8bc20271b21d33525523de8a2ea8228c93351ac04"
+file = "mods/cobblecare-1-10-2.pw.toml"
+hash = "a524c782b0d74529c0675b59cfc0a31fab8b2097b57004db40220f565ea34443"
 metafile = true
 
 [[files]]
@@ -6541,8 +6541,8 @@ hash = "d5f641ff91ff558945c58fc9bc79153e44f989f7e44a09ee85b49ff5e1c31f3d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-ride-or-die-0-6-2.pw.toml"
-hash = "f865036a5298dc651991ffe3c1d0aaadb1ac6743141de5033d3109039a223cf5"
+file = "mods/cobblemon-ride-or-die-0-7-0.pw.toml"
+hash = "8eeec58d01853420d98f50c872e35d8b0c85fb7ed715122f7d09cb0bd5c47162"
 metafile = true
 
 [[files]]
@@ -6571,13 +6571,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-12-1-21-1.pw.toml"
-hash = "944d253be6affa2ad8a927ac790d8991cf59de6c01ca75411e81278ea6de4787"
+file = "mods/cobblemoncorrections-0-15-14-1-21-1.pw.toml"
+hash = "b1f38ae4563346cf150e7c46d34e078005cfbb646e424b054ee4f0bfe930868f"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-26-1.pw.toml"
-hash = "e70235a20397b6fbda84b38127904598bd6dd291077e310bdd2f7f493774b2a1"
+file = "mods/cobblemonraidrevolution-neoforge-0-26-3.pw.toml"
+hash = "92a9206e9a8da79cac44c88eebd3c41c83ee86c08178fa5838f7206d84b59d2b"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-17-1.pw.toml"
-hash = "cefcf76b2cacfc71a9750494ddc479a83c6f803ae0b281e21326518792f17518"
+file = "mods/create-mechanical-auctioneer-0-19-0.pw.toml"
+hash = "63d216407c4cc47df382c8e30c3d120ae16b20505752145ae305a32fa6305a90"
 metafile = true
 
 [[files]]
@@ -6851,8 +6851,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-14-1-mc1-21-1-neoforge.pw.toml"
-hash = "c7e1d18ff524d87259ee3d3451abcb0703e339e05c5caac9cf965f3ef5437b5f"
+file = "mods/create-prospecting-0-14-2-mc1-21-1-neoforge.pw.toml"
+hash = "c7d5269a2856055419c4db23ec351e1999006915ce03b2c0d1311f9242a2f47c"
 metafile = true
 
 [[files]]
@@ -7016,8 +7016,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-66-1.pw.toml"
-hash = "a6eafaec246da01eade459d7cb1791e0081aaa03e27efa22f141a56fc6e948aa"
+file = "mods/dynamicroots-0-66-3.pw.toml"
+hash = "197bf8a83358009a2531fd2a567fd253ae1f5c132589031082cbb888ee1aa1b4"
 metafile = true
 
 [[files]]
@@ -7526,8 +7526,8 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-13-2.pw.toml"
-hash = "fdffd04ec596ffe77a07055a0b3307ef601aa29df18cf8bd7abce31ccdd0bd0b"
+file = "mods/mca-karma-4-13-4.pw.toml"
+hash = "d624754d48d5f9465ef4cc9785d12c266f0f5539f8e5e3d6046d47865a816623"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-5-6-1-21-1.pw.toml"
-hash = "0a9e35a748369b416ee141846ebc4a676513fbb29f2588c28d9b7c43a9ab7efa"
+file = "mods/plainolpatches-4-6-1-1-21-1.pw.toml"
+hash = "d3214c477258b421d6acdcb2619e68d423546170416827aede079e17f7cec8e6"
 metafile = true
 
 [[files]]

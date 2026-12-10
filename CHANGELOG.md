@@ -1,5 +1,77 @@
 # Best Laid Plains: changelog
 
+## 0.104.0 (2026-12-10)
+
+**Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
+- Use a paddle on an auctioneer to bind it and join its auction; use it in the air to bid. [CMA-31]
+- Sneak-use the auctioneer to pick how you pay; sneak-use in the air to unbind. [CMA-31]
+- Every bid names what you paid from and what is left; a short bid says the shortfall. [CMA-31]
+- Sneak with a Bank Card on an auctioneer to set where lots paid from its account are sent. [CMA-31]
+- New setting `paddleOwnAccount` (default on): a paddle may be set to pay from your own account. [CMA-31]
+- The seller is paid before the winner's prize leaves. [CMA-31]
+- A paddle bound to a banker now links that account to the arm as a card. [CMA-31]
+- Taking back a payment you owe: sneak with an empty hand on the arm. [CMA-31]
+- Removed: the bid menu, and bidding with a paddle bound to no auctioneer. [CMA-31]
+- Removed: the paddle screen. Clear paddle marks by sneaking with it in the air. [CMA-31]
+- Removed: auctioneers no longer link chests as stock; fill the cases with an ordinary arm. [CMA-31]
+- Removed: "Clear all links" with a sneak on the arm; use remove marks. [CMA-31]
+- Karma is now licensed GPL-3.0-or-later. [LIC-01]
+- On the village map, a Karma site's text no longer prints over the building under the cursor. [KAR-67]
+- Right-click a ridden Pokémon or its rider with an empty hand to climb aboard. [GEN-510]
+- Right-clicking with an item in hand works again after getting off a ridden Pokémon. [GEN-420]
+- No more client log errors when a held item changes on a dedicated server. [CCOR-34]
+- Operators: `/auction package deliver <player>` sends a player's auction packages to them. [CMA-32]
+- Operators: `/auction package collect <player>` brings a player's auction packages to you. [CMA-32]
+- Auction packages show when they were sent. [CMA-32]
+- A broken Blaze Banker keeps its account; its Banking Guide restores it on a Blaze Burner. [GEN-503]
+- A removed banker's account is read-only (nothing in or out) until the banker is placed again. [GEN-503]
+- A plain Banking Guide with the account card in your off hand also reconnects that account. [GEN-503]
+- A Blaze Banker holding money can be broken by trusted players; its coins no longer spill. [GEN-503]
+- A leftover sample record no longer logs an error every time its chunk loads. [CP-20]
+- A Whimsy Deco ATM given a precision mechanism works as a bank terminal. [GEN-505]
+- Stacks of gold coins can be put into Supplementaries jars. [GEN-506]
+- Hearty Grains work in the grain slot of Trainer's Delight's trail mix. [GEN-508]
+- Trees no longer fast-forward in front of you; missed growth happens out of sight or gently. [DR-75]
+- Sneak-using a berry no longer opens the feed menu; Cobblemon's own berry use applies. [CC-86]
+- Backpack feeding returns the empty bowl, bottle or glass. [CC-77]
+- No boss HP bar at the top of the screen while you fight a raid; the boss tile shows its HP. [CRR-77]
+- A shared raid no longer freezes after a raider is knocked out of the battle. [CRR-81]
+- EMI shows jewelry melting for any ring or necklace, with that piece's own materials. [GEN-509]
+
+- added Cobblecare-1.10.2.jar
+- added cobblemon-ride-or-die-0.7.0.jar
+- added cobblemoncorrections-0.15.14+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.26.3.jar
+- added create_mechanical_auctioneer-0.19.0.jar
+- added create_prospecting-0.14.2-mc1.21.1-neoforge.jar
+- added dynamicroots-0.66.3.jar
+- added mca-karma-4.13.4.jar
+- added plainolpatches-4.6.1+1.21.1.jar
+- removed Cobblecare-1.10.0.jar
+- removed cobblemon-ride-or-die-0.6.2.jar
+- removed cobblemoncorrections-0.15.12+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.26.1.jar
+- removed create_mechanical_auctioneer-0.17.1.jar
+- removed create_prospecting-0.14.1-mc1.21.1-neoforge.jar
+- removed dynamicroots-0.66.1.jar
+- removed mca-karma-4.13.2.jar
+- removed plainolpatches-4.5.6+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-86: Berries still appear to give one segment when shift-used. They shouldn't go t...
+- CCOR-34: Cobblemon held_item_update errors on clients of a dedicated server
+- CMA-31: Bidding only with the paddle (no menu); no chest stock; seller paid before the winner
+- CMA-32: Operator commands to deliver or collect auction packages; sent time on the package
+- CP-20: A stale sample block-entity record logs an error on every chunk load
+- CRR-77: The HP bar at the top-center isn't necessary anymore.
+- CRR-81: Softlock: After one player loses a raid, the others can't proceed.
+- DR-75: The tree catch-up updates are very visible and quite odd.
+- GEN-420: Right-clicking with a berry makes the target berry bush's berries blink in an...
+- GEN-503: Not an urgent issue, but if we can't break the blaze bankers, how are we supp...
+- GEN-509: The recipes for melting down jewelry aren't showing up in EMI the way I expec...
+- GEN-510: Overly difficult for additional passengers to mount Corviknight. It's possibl...
+- KAR-67: The farm site text is drawn above the church text.
+
 ## 0.103.0 (2026-12-09)
 
 **Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
