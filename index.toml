@@ -6576,8 +6576,8 @@ hash = "b1f38ae4563346cf150e7c46d34e078005cfbb646e424b054ee4f0bfe930868f"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-26-3.pw.toml"
-hash = "92a9206e9a8da79cac44c88eebd3c41c83ee86c08178fa5838f7206d84b59d2b"
+file = "mods/cobblemonraidrevolution-neoforge-0-26-5.pw.toml"
+hash = "da91fc2bdf16610432045b2077840f8392b1485f154cdb9772376f3181461853"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-19-0.pw.toml"
-hash = "63d216407c4cc47df382c8e30c3d120ae16b20505752145ae305a32fa6305a90"
+file = "mods/create-mechanical-auctioneer-0-20-0.pw.toml"
+hash = "9c54979137aab18ac57c8cc71c36055ccf8fcc97df372e0a62da0f9ca8add2d4"
 metafile = true
 
 [[files]]
@@ -8006,8 +8006,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-3-10-1-21-1.pw.toml"
-hash = "daf6f566001583559cd72a50b571a4bdd99582696cfb7da3c7069043d0ebca5f"
+file = "mods/structuresrestructured-0-3-13-1-21-1.pw.toml"
+hash = "dcb980b95edb0b8d6dde3ba6abf41eb5c6558d3f6a925615e38593908b9c6d8d"
 metafile = true
 
 [[files]]

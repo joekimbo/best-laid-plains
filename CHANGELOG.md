@@ -1,5 +1,25 @@
 # Best Laid Plains: changelog
 
+## 0.105.0 (2026-12-10)
+
+- Undo works again after stripping, tilling or making paths with Effortless Building. [SRS-13]
+- Effortless Building tools now work on the blocks you select, not the ones behind them. [SRS-13]
+- You are told when a lot you won is waiting for its auctioneer to be loaded. [CMA-31]
+- You see your Pokémon faint before being knocked out of a raid battle. [CRR-79]
+- A raid boss that Terastallizes now shows the burst, tint and crown. [CRR-95]
+
+- added cobblemonraidrevolution-neoforge-0.26.5.jar
+- added create_mechanical_auctioneer-0.20.0.jar
+- added structuresrestructured-0.3.13+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.26.3.jar
+- removed create_mechanical_auctioneer-0.19.0.jar
+- removed structuresrestructured-0.3.10+1.21.1.jar
+
+Tickets closed since the last release:
+- CRR-79: I got swept from battle before seeing what played out in battle i.e. my Pokém...
+- CRR-95: Terastallize animation didn't play.
+- SRS-13: This sent a chat message when it shouldn't have surfaced at all.
+
 ## 0.104.0 (2026-12-10)
 
 **Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
