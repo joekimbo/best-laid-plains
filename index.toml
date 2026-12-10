@@ -6576,8 +6576,8 @@ hash = "b1f38ae4563346cf150e7c46d34e078005cfbb646e424b054ee4f0bfe930868f"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-26-8.pw.toml"
-hash = "3419bc705058194d43839c4e541872862bb6a09894c26618dc419d750a94c379"
+file = "mods/cobblemonraidrevolution-neoforge-0-29-1.pw.toml"
+hash = "15232bbe63a23baafdfdc34ce48938b9fd556a9f99e9ad75b5e2b3a87dede901"
 metafile = true
 
 [[files]]
@@ -7196,8 +7196,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-3-1-21-1.pw.toml"
-hash = "8f379128454169028e47e700be389b5c94b5a99f903221411f5c632362e50d5b"
+file = "mods/framedoctor-0-6-4-1-21-1.pw.toml"
+hash = "c35570190f0a858b178f5fb8715948d1ced391e272df5ecee666470928bacf0b"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-7-2-1-21-1.pw.toml"
-hash = "532c0b467efa2a169750cbb7be30ee82d65e00828ba0d805acf125ca8bc63c82"
+file = "mods/plainolpatches-4-7-3-1-21-1.pw.toml"
+hash = "fac10c409e46dbba3bea30a63b1b4881659a0bc351667256e1d958e2a23de794"
 metafile = true
 
 [[files]]
@@ -7721,8 +7721,8 @@ hash = "bc8e6dcfc560e9f4db10c29eb421b91fb17b34ab84bd80ad9e8876a429b7ef25"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-7-0.pw.toml"
-hash = "868848718b32cc874a6fcc64e3e98545207a36277e3ff0dc90c69b63e5de86d5"
+file = "mods/plainsight-0-8-1.pw.toml"
+hash = "115bafdfda040c63bc53edb594f26b35a3cb222672e0adf0e26162aeaab42af7"
 metafile = true
 
 [[files]]

@@ -1,5 +1,42 @@
 # Best Laid Plains: changelog
 
+## 0.107.0 (2026-12-10)
+
+- A boss move on two players is one log line under the boss, not two lines. [CRR-84]
+- The battle log says who was hit by a critical hit from a move that hits several. [CRR-94]
+- While watching a battle, long Speed ranges stay inside their panel. [CRR-92]
+- A knocked-out player no longer sees every battle log line twice. [CRR-97]
+- After a restart the server warms up spawn and recent logout places, so first joins stall less. [ENG-98]
+- While warming up, the server list says so; joining still works. [ENG-98]
+- Joining is quicker: Steam 'n' Rails no longer re-upgrades unchanged entities every time. [GEN-511]
+- Healing on raid bosses counts half, matching their doubled HP; so does Leech Seed on them. [CRR-88]
+- Raid bosses no longer waste turns raising a stat that is already at its maximum. [CRR-91]
+- A Pokémon caught from a raid joins no higher than your highest-level party member. [CRR-86]
+- The Beyond no longer spends frame time on its End creatures' collisions outside the End. [FD-08]
+- New boss phase: a roar that drags your Pokémon out for another of yours. [CRR-78]
+
+- added cobblemonraidrevolution-neoforge-0.29.1.jar
+- added framedoctor-0.6.4+1.21.1.jar
+- added plainolpatches-4.7.3+1.21.1.jar
+- added plainsight-0.8.1.jar
+- removed cobblemonraidrevolution-neoforge-0.26.8.jar
+- removed framedoctor-0.6.3+1.21.1.jar
+- removed plainolpatches-4.7.2+1.21.1.jar
+- removed plainsight-0.7.0.jar
+
+Tickets closed since the last release:
+- CRR-75: A boss-faint GameTest failed once: body gone during the fade
+- CRR-78: Phase event that forces all raiders' mons to be force-switched if they have a...
+- CRR-84: The "Spiritomb Used Shadow Ball" text is duplicated, and one part is in the P...
+- CRR-86: This level-70 Spiritomb I caught from a raid should be downleveled to my high...
+- CRR-88: Life-restoring effects should be half as effective on/for raid bosses, essent...
+- CRR-91: Regirock used Iron Defense to no benefit. Why?
+- CRR-92: Speed (94-218) text in the Battle Extras elements in the bottom-right of the...
+- CRR-94: Unclear who got crit by rock slide.
+- CRR-97: A knocked-out raider sees every battle log line twice
+- CRR-98: A replacement GameTest sometimes times out with the battle's queue held
+- GEN-511: Steam 'n' Rails re-upgrades entity data at every load
+
 ## 0.106.0 (2026-12-10)
 
 - Battle Extras stat bars now follow a raid boss resetting stat changes. [CRR-83]

@@ -1,8 +1,0 @@
-name = "plainsight-0.7.0"
-filename = "plainsight-0.7.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/plainsight-0.7.0.jar"
-hash-format = "sha512"
-hash = "10f75863b307b94b630d4dcca3810a5d70de071c2664597cfb92b95901f7f2a5dced071cadc6e0c98831613cc88e009adbca199e7a44927b6482d5729e210def"
