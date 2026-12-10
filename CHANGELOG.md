@@ -1,5 +1,28 @@
 # Best Laid Plains: changelog
 
+## 0.106.0 (2026-12-10)
+
+- Battle Extras stat bars now follow a raid boss resetting stat changes. [CRR-83]
+- The Rechiseled menu offers every stonecutting result that divides evenly. [GEN-507]
+- The Rechiseled menu now swaps between glass and Create's framed glass. [GEN-507]
+- Watching a battle no longer mirrors it, so stat changes sit under the right Pokémon. [CRR-89]
+- Lodge hunters no longer set out for places they cannot reach, however far off. [CCV-161]
+- A Lodge hunter with no way forward from where it stands steps to a spot that has one. [CCV-161]
+- The raid boss status icons, such as Encore, are drawn once, not once per player. [CRR-85]
+
+- added cobblemon-conveniences-0.46.14.jar
+- added cobblemonraidrevolution-neoforge-0.26.8.jar
+- added plainolpatches-4.7.2+1.21.1.jar
+- removed cobblemon-conveniences-0.46.13.jar
+- removed cobblemonraidrevolution-neoforge-0.26.5.jar
+- removed plainolpatches-4.6.1+1.21.1.jar
+
+Tickets closed since the last release:
+- CRR-83: Stat changes were reset, but that doesn't appear to be the case in the Battle...
+- CRR-85: Encore icon shows up twice on the right side even though there's only one foe.
+- CRR-89: Regirock used Iron Defense, but that isn't reflected in the Battle Extras sta...
+- GEN-507: Add all stonecutting recipes to the Rechiseled menu so that any input/output...
+
 ## 0.105.0 (2026-12-10)
 
 - Undo works again after stripping, tilling or making paths with Effortless Building. [SRS-13]
