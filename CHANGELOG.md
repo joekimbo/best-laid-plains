@@ -1,5 +1,28 @@
 # Best Laid Plains: changelog
 
+## 0.108.0 (2026-12-10)
+
+- Fixed: game settings were reset to defaults at every launch since the last update. Your settings can't be recovered automatically, sorry; set them again once after updating. [GEN-512]
+- Follow Me and Rage Powder now pull the boss's damaging moves, spread ones too, onto the user. [CRR-82]
+- The server no longer pauses for several seconds for memory snapshots after starting up. [ENG-98]
+- Raid beams no longer show jagged, dashed edges. [CRR-96]
+- The flat round puffs at a raid crystal's foot are gone; its particles stay. [CRR-93]
+- Joining a raid that is already fighting now shows you the battle. [CRR-87]
+
+- added cobblemonraidrevolution-neoforge-0.31.1.jar
+- added plainolpatches-4.7.4+1.21.1.jar
+- added plainsight-0.11.0.jar
+- removed cobblemonraidrevolution-neoforge-0.29.1.jar
+- removed plainolpatches-4.7.3+1.21.1.jar
+- removed plainsight-0.8.1.jar
+
+Tickets closed since the last release:
+- CRR-82: Follow Me should force the boss to single-target you if it uses a damaging mo...
+- CRR-87: I can't spectate a battle that I wasn't present at to start.
+- CRR-93: The extra flickers around raid crystals are 2d panes when they shoudl be 3d b...
+- CRR-96: The different raid beams are visibly aliased.
+- GEN-512: Pack 0.107.0 resets players' game settings on every launch (POP 4.7.3 Rails skip)
+
 ## 0.107.0 (2026-12-10)
 
 - A boss move on two players is one log line under the boss, not two lines. [CRR-84]
