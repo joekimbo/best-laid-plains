@@ -6571,8 +6571,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-14-1-21-1.pw.toml"
-hash = "b1f38ae4563346cf150e7c46d34e078005cfbb646e424b054ee4f0bfe930868f"
+file = "mods/cobblemoncorrections-0-15-15-1-21-1.pw.toml"
+hash = "6e9d37528eb0eeb58fd6fa5dd9618eb50dc4e24c03754fd6a0b41deb8129aed6"
 metafile = true
 
 [[files]]
@@ -7196,8 +7196,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-4-1-21-1.pw.toml"
-hash = "c35570190f0a858b178f5fb8715948d1ced391e272df5ecee666470928bacf0b"
+file = "mods/framedoctor-0-6-5-1-21-1.pw.toml"
+hash = "9fb27166cac419613fcd02278fb40dd1532f24e0dfd42c3574129259c00a74bb"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-7-4-1-21-1.pw.toml"
-hash = "4c0503ab1e82ea0baba717b1eaa080b001f069dc23ebe638b26aae2fd20d0ff7"
+file = "mods/plainolpatches-4-7-5-1-21-1.pw.toml"
+hash = "1d223a289d3d47580704e87cfb3ba7cee87ccf533c0fa89e286b9061a2d6ab4f"
 metafile = true
 
 [[files]]

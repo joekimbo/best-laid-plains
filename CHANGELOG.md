@@ -1,5 +1,22 @@
 # Best Laid Plains: changelog
 
+## 0.109.0 (2026-12-11)
+
+- The server no longer hangs when a Pokémon on an airship looks for a path. [CCOR-35]
+- A replaced Blaze Banker no longer secretly keeps trusting players; re-add them with their ID cards. [GEN-514]
+- Pipes n' Physics no longer searches every machine around you each frame for glass pipes. [FD-09]
+
+- added cobblemoncorrections-0.15.15+1.21.1.jar
+- added framedoctor-0.6.5+1.21.1.jar
+- added plainolpatches-4.7.5+1.21.1.jar
+- removed cobblemoncorrections-0.15.14+1.21.1.jar
+- removed framedoctor-0.6.4+1.21.1.jar
+- removed plainolpatches-4.7.4+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-35: Server hang: StartCells.reaches scans without bound (Stickbun watchdog crash 12-11)
+- GEN-514: A restored Blaze Banker's account still trusts players its list no longer shows
+
 ## 0.108.0 (2026-12-10)
 
 - Fixed: game settings were reset to defaults at every launch since the last update. Your settings can't be recovered automatically, sorry; set them again once after updating. [GEN-512]
