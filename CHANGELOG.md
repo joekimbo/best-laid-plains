@@ -1,5 +1,58 @@
 # Best Laid Plains: changelog
 
+## 0.110.0 (2026-12-11)
+
+**Items taken from your ME network while building now show AE2's transfer particles at your hand. [SRS-14]**
+**Build-area outline no longer draws a line above the hotbar; sneak-use an empty hand on air to hide it. [KQ-16]**
+**Emergency quests can no longer end up at an altar; item quests listed as praying can be handed in there. [KQ-17, KQ-15]**
+**Pokémon on airships get Corrections' path-start and corner fixes; wide Pokémon path again. [CCOR-36, CCOR-37, GEN-519]**
+**Auctioneer: caught Pokémon can be auctioned from a Containment Chamber in an Occupied Poké Ball. [CMA-33]**
+**Burnt add-on hardwoods resprout; a burnt apple oak regrows as an apple oak. [DR-79, DR-78]**
+**Story Ball sunrise and sunset bonus shows in the catch rate HUD and follows the seasons. [CCV-162]**
+**A Lodge hunter that fails to reach a far spot tries a nearer one. [CCV-161]**
+**Left-clicking with a chisel no longer turns a block into a different shape. [GEN-515]**
+**Villagers nudged along when stuck on a walk; "Lead me…" interrupts walks and chores. [KAR-68, KAR-69]**
+**Fullness bars and the feed preview now match. [CC-87]**
+**"Surroundings (structure)" follows tall things in view and drops when you look down. [DR-76]**
+
+- added buggered-0.31.0.jar
+- added Cobblecare-1.10.3.jar
+- added cobblemon-conveniences-0.46.15.jar
+- added cobblemoncorrections-0.15.17+1.21.1.jar
+- added create_mechanical_auctioneer-0.21.1.jar
+- added dynamicroots-0.67.0.jar
+- added mca-karma-4.13.5.jar
+- added mca-karmic-quests-0.10.1.jar
+- added plainolpatches-4.7.6+1.21.1.jar
+- added sable_pathfinding_compat-1.5.3.jar
+- added structuresrestructured-0.4.0+1.21.1.jar
+- removed buggered-0.30.0.jar
+- removed Cobblecare-1.10.2.jar
+- removed cobblemon-conveniences-0.46.14.jar
+- removed cobblemoncorrections-0.15.15+1.21.1.jar
+- removed create_mechanical_auctioneer-0.20.0.jar
+- removed dynamicroots-0.66.3.jar
+- removed mca-karma-4.13.4.jar
+- removed mca-karmic-quests-0.9.4.jar
+- removed plainolpatches-4.7.5+1.21.1.jar
+- removed sable_pathfinding_compat-1.5.1.jar
+- removed structuresrestructured-0.3.13+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-87: It appears that the number of segments in the preview isn't 100% accurate to...
+- CCOR-36: Reproduce the StartCells hang on a Sable airship and guard it specifically
+- CCOR-37: CCOR-27 is silently skipped: redirect conflict with Sable Pathfinding Compat
+- CCV-162: At dawn, the Story Ball extra bonus doesn't seem to apply.
+- CMA-33: Auction caught Pokémon from a Containment Chamber using Occupied Poké Balls
+- DR-78: A burnt oak variant may regrow as a plain oak
+- DR-79: Burnt add-on hardwoods never resprout
+- GEN-515: Chisel left-click shouldn't be able to transform one block shape to another b...
+- GEN-519: Sable Pathfinding Compat: answer Corrections' PathSpace in sub-level coordinates
+- KAR-69: A lead request was rejected with "x is busy". Why? Such requests should almos...
+- KQ-15: I can't hand in this quest either at the altar OR with the giver. How am I su...
+- KQ-16: This project text is stuck on my screen! Aaaaaa
+- KQ-17: Emergency quests held at an altar can't be accepted
+
 ## 0.109.0 (2026-12-11)
 
 - The server no longer hangs when a Pokémon on an airship looks for a path. [CCOR-35]

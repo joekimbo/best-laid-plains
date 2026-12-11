@@ -6371,8 +6371,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-30-0.pw.toml"
-hash = "36643ae76a20cdbe8ce725740bf071ce00980aa7ff14561eab9d7b7346bd5b20"
+file = "mods/buggered-0-31-0.pw.toml"
+hash = "28a8b4fdff437c041efb594f1bfafa1e0d0878068e55bee6f257d89cd2ceb1b0"
 metafile = true
 
 [[files]]
@@ -6461,8 +6461,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-10-2.pw.toml"
-hash = "a524c782b0d74529c0675b59cfc0a31fab8b2097b57004db40220f565ea34443"
+file = "mods/cobblecare-1-10-3.pw.toml"
+hash = "6a4633abb6e5a2c855536845f3f50c1163607abe99a29d673626c783851436b5"
 metafile = true
 
 [[files]]
@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-14.pw.toml"
-hash = "b43f2bfc2f11d015dda8ec318673d419aadb6d105738494d53ccf8488251b21e"
+file = "mods/cobblemon-conveniences-0-46-15.pw.toml"
+hash = "dc89976f9873c23a32e13cdee6cc34f159eaee10fbfc01cf611ff55e0411eed6"
 metafile = true
 
 [[files]]
@@ -6571,8 +6571,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-15-1-21-1.pw.toml"
-hash = "6e9d37528eb0eeb58fd6fa5dd9618eb50dc4e24c03754fd6a0b41deb8129aed6"
+file = "mods/cobblemoncorrections-0-15-17-1-21-1.pw.toml"
+hash = "4efe45bab8d462681c80a3e9b27b68ae6d15c63d7ef649a51dfb8099d8503559"
 metafile = true
 
 [[files]]
@@ -6821,8 +6821,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-20-0.pw.toml"
-hash = "9c54979137aab18ac57c8cc71c36055ccf8fcc97df372e0a62da0f9ca8add2d4"
+file = "mods/create-mechanical-auctioneer-0-21-1.pw.toml"
+hash = "c5a31ba14470cae00ca65e50ad27e9e9e062e2d86ff33ac68d00dfb6590815f9"
 metafile = true
 
 [[files]]
@@ -7016,8 +7016,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-66-3.pw.toml"
-hash = "197bf8a83358009a2531fd2a567fd253ae1f5c132589031082cbb888ee1aa1b4"
+file = "mods/dynamicroots-0-67-0.pw.toml"
+hash = "2da36134d62663110da3b1df48b743774c8bd52a1e4bd22eacbd46af5f2e804e"
 metafile = true
 
 [[files]]
@@ -7526,13 +7526,13 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-13-4.pw.toml"
-hash = "d624754d48d5f9465ef4cc9785d12c266f0f5539f8e5e3d6046d47865a816623"
+file = "mods/mca-karma-4-13-5.pw.toml"
+hash = "c8fe43abade92d343b07a46f191ea3e665fde49ba40065fdd464beca4c88b3e4"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-9-4.pw.toml"
-hash = "b0ab1a6a4fa17d8b1fab0e5b6b0705251a5d2414e90e9ceabdc4d21f637064cf"
+file = "mods/mca-karmic-quests-0-10-1.pw.toml"
+hash = "48ac1688d91a676dfcc3a61d5eb7b16861d71a07ae9b9c71befcf8dc6a039205"
 metafile = true
 
 [[files]]
@@ -7706,8 +7706,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-7-5-1-21-1.pw.toml"
-hash = "1d223a289d3d47580704e87cfb3ba7cee87ccf533c0fa89e286b9061a2d6ab4f"
+file = "mods/plainolpatches-4-7-6-1-21-1.pw.toml"
+hash = "0b935e11f3d79da617ac38f88346fd707800077021ff8a938136c12399716840"
 metafile = true
 
 [[files]]
@@ -7856,8 +7856,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-5-1.pw.toml"
-hash = "ab11a330f6808b4ab2b383ee8aafd04d4c3115350316acb71993372ad4b55ac7"
+file = "mods/sable-pathfinding-compat-1-5-3.pw.toml"
+hash = "cc0d9e675840e2ae6b77a9d7f1f4e64ae79ae7fa763b31be513b7fe5c80f23e0"
 metafile = true
 
 [[files]]
@@ -8006,8 +8006,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-3-13-1-21-1.pw.toml"
-hash = "dcb980b95edb0b8d6dde3ba6abf41eb5c6558d3f6a925615e38593908b9c6d8d"
+file = "mods/structuresrestructured-0-4-0-1-21-1.pw.toml"
+hash = "4b1e573208aea53a43ddc8291fe2c89ce075d1da39fdf4b3bc89660e8cdbdbc6"
 metafile = true
 
 [[files]]
