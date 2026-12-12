@@ -1,5 +1,31 @@
 # Best Laid Plains: changelog
 
+## 0.113.0 (2026-12-12)
+
+- Effortless Building no longer places a floating full block when you put a slab on a slab. [SRS-15]
+- Villager speech bubbles from MCA: Chatter now show bright white text, day and night. [CHAT-04]
+- Mushroom colony harvest now gives the same as breaking it. [GEN-521]
+- The Ender Ball's catch-rate figure no longer drops for a frame when you look away. [CCV-163]
+- The Ender Ball's aim and catch-rate display catch small, far Pokémon more generously. [CCV-164]
+- Vinegar: bone broth with vinegar gives two bowls, tomato sauce needs one tomato fewer, and vinegar cleans like soap. [TD-07]
+- Cobblemon berries now have flavours: only sweet berries count as sweet berries, and sour, bitter, dry and balanced berries get their own recipe uses. [GEN-524]
+
+- added cobblemon-conveniences-0.46.16.jar
+- added mca-chatter-0.1.4.jar
+- added plainolpatches-4.9.1+1.21.1.jar
+- added structuresrestructured-0.4.4+1.21.1.jar
+- added trainers-delight-0.10.0.jar
+- removed cobblemon-conveniences-0.46.15.jar
+- removed mca-chatter-0.1.3.jar
+- removed plainolpatches-4.9.0+1.21.1.jar
+- removed structuresrestructured-0.4.1+1.21.1.jar
+- removed trainers-delight-0.8.1.jar
+
+Tickets closed since the last release:
+- CHAT-04: Speech bubble text should be brighter and easier to read
+- GEN-524: Berry flavours: tags by flavour, only sweet berries count as sweet, flavours in Farmer's Delight recipes
+- TD-07: Vinegar: bone broth, tomato sauce, and cleaning like soap with tiered durability
+
 ## 0.112.0 (2026-12-12)
 
 - Right-click a fully grown mushroom colony to harvest it, like crops. [GEN-521]

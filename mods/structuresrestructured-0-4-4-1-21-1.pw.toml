@@ -1,0 +1,8 @@
+name = "structuresrestructured-0.4.4+1.21.1"
+filename = "structuresrestructured-0.4.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/structuresrestructured-0.4.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "78b79513f2807932f6c1146035be97b56a38e0707b5f78b818d884be032496165cbf027084236da2cfd61a9b808dc0dd19f539b8d65b031c7774e90d0a94c907"

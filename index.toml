@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-15.pw.toml"
-hash = "dc89976f9873c23a32e13cdee6cc34f159eaee10fbfc01cf611ff55e0411eed6"
+file = "mods/cobblemon-conveniences-0-46-16.pw.toml"
+hash = "3b1f527ba4b65923cd7d0f24fe061a7230d0de967b4c1e40ea7c621e1eb6f1e9"
 metafile = true
 
 [[files]]
@@ -7521,8 +7521,8 @@ hash = "4239c4788ebb951cc15a49c700401828b712a1382f3c8c1419ca875cbb61b5df"
 metafile = true
 
 [[files]]
-file = "mods/mca-chatter-0-1-3.pw.toml"
-hash = "601e839fa2bb9ea42fcc3d33ed0dd23ef4bde1162fb9289a30a16fabb7bf5ed1"
+file = "mods/mca-chatter-0-1-4.pw.toml"
+hash = "a1328d103880c7e0f64ef3caf00c50a54f79f347326617125a1a4a482709a9ab"
 metafile = true
 
 [[files]]
@@ -7711,8 +7711,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-0-1-21-1.pw.toml"
-hash = "fff80d7ea7fa6fea7909a2400377d2d4fc197d00f6a428231e04a7d66337d911"
+file = "mods/plainolpatches-4-9-1-1-21-1.pw.toml"
+hash = "fb0d40bf8c2e352ad203cfb0d53265b93742f1070a5105785c52066386ed37cb"
 metafile = true
 
 [[files]]
@@ -8011,8 +8011,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-4-1-1-21-1.pw.toml"
-hash = "4b997e3ec9603a472a598cfaae817c4e59bf77db411c98655a5773a089259b29"
+file = "mods/structuresrestructured-0-4-4-1-21-1.pw.toml"
+hash = "f82fb724eb4e8a6e574dfa09cf698211e8aa9b3fdf671fd30dd4ccfab8456a7b"
 metafile = true
 
 [[files]]
@@ -8091,8 +8091,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-8-1.pw.toml"
-hash = "8876f99661c84a6a4e33eafd4964ef48163787bd90ce503e3bbdca91ac7c9bdd"
+file = "mods/trainers-delight-0-10-0.pw.toml"
+hash = "8774afef02dcc5c399e57df54362343443cf5db94099a7f6dd7b6214e36eb768"
 metafile = true
 
 [[files]]
