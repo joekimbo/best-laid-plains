@@ -6836,6 +6836,11 @@ hash = "f0d299fc96182918a7397a8a50084c0299ab5a021830eda7e609291e403f5a5e"
 metafile = true
 
 [[files]]
+file = "mods/create-oxidation.pw.toml"
+hash = "64ef59933d5a1f64cb65fbfa1e30212b1db87436d9f9309521e8002c6f1b6626"
+metafile = true
+
+[[files]]
 file = "mods/create-pipes-n-physics.pw.toml"
 hash = "89afd006b5f23684e154a93864f7ecd63abcdd450f1050b1daad2eb0798f53e8"
 metafile = true
@@ -7051,8 +7056,8 @@ hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
 metafile = true
 
 [[files]]
-file = "mods/electrolyteboogaloo-0-4-0-1-21-1.pw.toml"
-hash = "09ca0030e4f5022847b4fda23bdeb4eaaf5953a1a11460e9e577980f1625de5d"
+file = "mods/electrolyteboogaloo-0-5-0-1-21-1.pw.toml"
+hash = "1da05ed455b1aea539f2dc6f8044b116e200f604301d942bc72af4932d2413f4"
 metafile = true
 
 [[files]]
@@ -7526,13 +7531,13 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-13-5.pw.toml"
-hash = "c8fe43abade92d343b07a46f191ea3e665fde49ba40065fdd464beca4c88b3e4"
+file = "mods/mca-karma-4-15-3.pw.toml"
+hash = "1f5f318c788117f1ec6f9940ea81f05e96bb03621a314c77b6473d7a6e455d11"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-10-1.pw.toml"
-hash = "48ac1688d91a676dfcc3a61d5eb7b16861d71a07ae9b9c71befcf8dc6a039205"
+file = "mods/mca-karmic-quests-0-10-2.pw.toml"
+hash = "d44cca2282047cf80c37dcab5c60b4a5780be958cc6ee4256f9441d45ce8983c"
 metafile = true
 
 [[files]]
@@ -7706,8 +7711,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-7-6-1-21-1.pw.toml"
-hash = "0b935e11f3d79da617ac38f88346fd707800077021ff8a938136c12399716840"
+file = "mods/plainolpatches-4-8-0-1-21-1.pw.toml"
+hash = "f352e6548c92d6ad7d2279ed5b2ec1aee8e7ae2fb24420a734264f6a25375978"
 metafile = true
 
 [[files]]
@@ -8006,8 +8011,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-4-0-1-21-1.pw.toml"
-hash = "4b1e573208aea53a43ddc8291fe2c89ce075d1da39fdf4b3bc89660e8cdbdbc6"
+file = "mods/structuresrestructured-0-4-1-1-21-1.pw.toml"
+hash = "4b997e3ec9603a472a598cfaae817c4e59bf77db411c98655a5773a089259b29"
 metafile = true
 
 [[files]]

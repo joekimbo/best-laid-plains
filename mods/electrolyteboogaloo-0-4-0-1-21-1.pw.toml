@@ -1,8 +1,0 @@
-name = "electrolyteboogaloo-0.4.0+1.21.1"
-filename = "electrolyteboogaloo-0.4.0+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/electrolyteboogaloo-0.4.0%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "807269c3ff37246ac5dd12585f31dc07e43fe4ce14f643e8c99fefb69580b17689161c852b15a3c4ff11eccd366d07d11f8f3ae8983506187041b92743480269"

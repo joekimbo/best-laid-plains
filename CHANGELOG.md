@@ -1,5 +1,32 @@
 # Best Laid Plains: changelog
 
+## 0.111.0 (2026-12-12)
+
+- Correction to 0.110.0: the AE2 particles while building are switched off for now; a subtler version follows. [SRS-14]
+- Create's copper blocks (pipes, tanks, casings, valves and more) now weather like vanilla copper; existing builds start fresh and age from now. Wax with honeycomb, scrape with an axe. [PACK-06]
+- Canteens, flasks and waterskins fill to the brim from a Cozy Home sink with water, one level each. [ELB-05]
+
+- added createoxidized-neoforge-1.21.1-1.0.0.jar
+- added electrolyteboogaloo-0.5.0+1.21.1.jar
+- added mca-karma-4.15.3.jar
+- added mca-karmic-quests-0.10.2.jar
+- added plainolpatches-4.8.0+1.21.1.jar
+- added structuresrestructured-0.4.1+1.21.1.jar
+- removed electrolyteboogaloo-0.4.0+1.21.1.jar
+- removed mca-karma-4.13.5.jar
+- removed mca-karmic-quests-0.10.1.jar
+- removed plainolpatches-4.7.6+1.21.1.jar
+- removed structuresrestructured-0.4.0+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-513: Docking matrix GameTest sometimes finds a rig that delivers nothing
+- KAR-68: Villager trips time out on short, reachable targets
+- KAR-71: Karma shouldn't have decimal places. "38.000 Karma"
+- KAR-73: Brews can be placed on offering altars
+- KAR-74: Villagers pray for Kaleidoscope Tavern brews (in Karma's prayer engine)
+- KAR-75: Saving a prayer whose definition is gone throws (NPE in PrayerInstance.save)
+- KQ-18: Villagers can pray for Kaleidoscope Tavern brews
+
 ## 0.110.0 (2026-12-11)
 
 **Items taken from your ME network while building now show AE2's transfer particles at your hand. [SRS-14]**

@@ -1,0 +1,8 @@
+name = "mca-karmic-quests-0.10.2"
+filename = "mca-karmic-quests-0.10.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/mca-karmic-quests-0.10.2.jar"
+hash-format = "sha512"
+hash = "126642050f56342b2442421a70a0892a16491b4de2a46fdce2d77b48a8683d40f5be972be8c8aa6d055e51e382350282935e6e87d109d671aa0e0538248d5278"
