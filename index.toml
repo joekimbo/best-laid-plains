@@ -7711,8 +7711,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-8-0-1-21-1.pw.toml"
-hash = "f352e6548c92d6ad7d2279ed5b2ec1aee8e7ae2fb24420a734264f6a25375978"
+file = "mods/plainolpatches-4-9-0-1-21-1.pw.toml"
+hash = "fff80d7ea7fa6fea7909a2400377d2d4fc197d00f6a428231e04a7d66337d911"
 metafile = true
 
 [[files]]

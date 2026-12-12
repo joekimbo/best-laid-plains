@@ -1,5 +1,12 @@
 # Best Laid Plains: changelog
 
+## 0.112.0 (2026-12-12)
+
+- Right-click a fully grown mushroom colony to harvest it, like crops. [GEN-521]
+
+- added plainolpatches-4.9.0+1.21.1.jar
+- removed plainolpatches-4.8.0+1.21.1.jar
+
 ## 0.111.0 (2026-12-12)
 
 - Correction to 0.110.0: the AE2 particles while building are switched off for now; a subtler version follows. [SRS-14]
