@@ -1,5 +1,26 @@
 # Best Laid Plains: changelog
 
+## 0.116.0 (2026-12-13)
+
+- Crowds of wild Pokémon no longer pile up at one spot as easily. [CCV-161]
+- Repels can now be made with bitter berries. [CCV-166]
+- Leftover skeleton horses from sprung traps are cleaned up. [CCV-167]
+- Large Field Emitter setups no longer crash the server. [GEN-499]
+- Flying Pokémon no longer get stuck hovering on long recalls. [CCV-146]
+- Affectionate Pokémon now get their own battle lines and heart particles. [CC-88]
+- New affection focus: builds up over a battle, then lands a crit or dodges an attack. [CC-89]
+
+- added Cobblecare-1.11.0.jar
+- added cobblemon-conveniences-0.48.0.jar
+- added plainolpatches-4.9.4+1.21.1.jar
+- removed Cobblecare-1.10.3.jar
+- removed cobblemon-conveniences-0.46.17.jar
+- removed plainolpatches-4.9.3+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-88: Affection effects: own battle lines and heart particles
+- CC-89: Affection focus: builds up, crits when attacking, dodges when attacked first
+
 ## 0.115.0 (2026-12-13)
 
 **Update the pack before joining: creategearsandtavern, fluidlogistics, trainers_delight changed what clients need (older packs are refused at join).**

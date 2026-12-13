@@ -6461,8 +6461,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-10-3.pw.toml"
-hash = "6a4633abb6e5a2c855536845f3f50c1163607abe99a29d673626c783851436b5"
+file = "mods/cobblecare-1-11-0.pw.toml"
+hash = "9997c5c6b98dabd4aad97bbd0e0b14e328f4cb0ff15dbc5bea15e8103acb63c7"
 metafile = true
 
 [[files]]
@@ -6491,8 +6491,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-46-17.pw.toml"
-hash = "4619802b8341e85f1a509fae31e7f6940545ebda7461cb5efc42d3529f400ff5"
+file = "mods/cobblemon-conveniences-0-48-0.pw.toml"
+hash = "383d5ec64b9a7fd8eb997d729367ad87645456275a3b5b1b6b096a717f3f161a"
 metafile = true
 
 [[files]]
@@ -7711,8 +7711,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-3-1-21-1.pw.toml"
-hash = "b32a7204d9dd2781cb535e4ee13c365598adf0c16760bbb2914ef52a1fb6f555"
+file = "mods/plainolpatches-4-9-4-1-21-1.pw.toml"
+hash = "293ee74abf96caa049ec95f5b8d02a061fe163b8e350fdcec81a5e664449fd4a"
 metafile = true
 
 [[files]]
