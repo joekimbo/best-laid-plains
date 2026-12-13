@@ -1,5 +1,20 @@
 # Best Laid Plains: changelog
 
+## 0.114.0 (2026-12-13)
+
+**Update the pack before joining: silverformonsters changed what clients need (older packs are refused at join).**
+- New zirconium and thorium tools, knives and shields; zirconium ones need Split the Atom's ingot. [SFM-02]
+- Pokémon hunters get stuck in crowds at their Lodge less often, and give up on fenced-in spots. [CCV-161]
+
+- field-emitters-neoforge-1.21.1-1.4.0.jar -> field-emitters-neoforge-1.21.1-1.4.0.jar
+- added cobblemon-conveniences-0.46.17.jar
+- added silverformonsters-0.2.0+1.21.1.jar
+- removed cobblemon-conveniences-0.46.16.jar
+- removed silverformonsters-0.1.1+1.21.1.jar
+
+Tickets closed since the last release:
+- SFM-02: Tools for the new metals (uranium, zirconium, thorium)
+
 ## 0.113.0 (2026-12-12)
 
 - Effortless Building no longer places a floating full block when you put a slab on a slab. [SRS-15]

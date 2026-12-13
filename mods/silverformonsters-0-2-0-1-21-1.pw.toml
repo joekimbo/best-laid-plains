@@ -1,0 +1,8 @@
+name = "silverformonsters-0.2.0+1.21.1"
+filename = "silverformonsters-0.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/silverformonsters-0.2.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "ac7b3832cbd8bc8b897c5e63b835648a5aba3b77df3d5b010a0a9c0a1c2784fb56c89a141a0eede2ff44c1d7bf40a6a829c169d9786f25740eb62b46a495db50"
