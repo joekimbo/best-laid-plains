@@ -7676,8 +7676,8 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
-file = "mods/packtactics-0-16-1.pw.toml"
-hash = "1d6f88c72978284291e21db7d1f2d078db42b02d0d37add1b7313705846cbe99"
+file = "mods/packtactics-0-17-0.pw.toml"
+hash = "92211505d6b6bff2dd754cc2eaf6d36d6777cf500d0920c76a28bdb8b74128ff"
 metafile = true
 
 [[files]]
@@ -7711,8 +7711,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-1-1-21-1.pw.toml"
-hash = "fb0d40bf8c2e352ad203cfb0d53265b93742f1070a5105785c52066386ed37cb"
+file = "mods/plainolpatches-4-9-3-1-21-1.pw.toml"
+hash = "b32a7204d9dd2781cb535e4ee13c365598adf0c16760bbb2914ef52a1fb6f555"
 metafile = true
 
 [[files]]
@@ -8091,8 +8091,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-10-0.pw.toml"
-hash = "8774afef02dcc5c399e57df54362343443cf5db94099a7f6dd7b6214e36eb768"
+file = "mods/trainers-delight-0-11-0.pw.toml"
+hash = "40a3135d6bfeda50b15934db7bfa290d84239b8de13357adaeab9e37fe3d8b7b"
 metafile = true
 
 [[files]]

@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.115.0 (2026-12-13)
+
+**Update the pack before joining: creategearsandtavern, fluidlogistics, trainers_delight changed what clients need (older packs are refused at join).**
+- The server pauses airship physics instead of crashing when it gets stuck. [GEN-530]
+- Pack Tactics: packs may hunt by day (server setting, on by default), fewer hunts are wasted, and packs stay longer before giving up.
+- New Kaleidoscope brews: Fiery Spirit from spicy berries and Bitter Tonic from bitter berries. [TD-08]
+
+- added packtactics-0.17.0.jar
+- added plainolpatches-4.9.3+1.21.1.jar
+- added trainers-delight-0.11.0.jar
+- removed packtactics-0.16.1.jar
+- removed plainolpatches-4.9.1+1.21.1.jar
+- removed trainers-delight-0.10.0.jar
+
+Tickets closed since the last release:
+- GEN-530: Stickbun watchdog crash: runaway Sable physics step (2 sub-levels)
+- TD-08: Sour berries make vinegar; flavour brews from tinted brew art
+
 ## 0.114.0 (2026-12-13)
 
 **Update the pack before joining: silverformonsters changed what clients need (older packs are refused at join).**
