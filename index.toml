@@ -6617,8 +6617,8 @@ hash = "92f227550c488d1d7814ec5af04ecc14937fab628b3043c7809965fa1bbe42b8"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-31-3.pw.toml"
-hash = "8cbdad27d028d4a7510d0f9e472ae30f2c92f4c598f51f3cf41c28f64231f263"
+file = "mods/cobblemonraidrevolution-neoforge-0-31-4.pw.toml"
+hash = "f5ba013c13c0568e20f3a13a6f292a4b9caeeb6005dc616e53f6d194afeab9da"
 metafile = true
 
 [[files]]
@@ -7587,8 +7587,8 @@ hash = "1f5f318c788117f1ec6f9940ea81f05e96bb03621a314c77b6473d7a6e455d11"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-10-2.pw.toml"
-hash = "d44cca2282047cf80c37dcab5c60b4a5780be958cc6ee4256f9441d45ce8983c"
+file = "mods/mca-karmic-quests-0-10-3.pw.toml"
+hash = "e58a49273f7b0ba4cd9457fcfeeeb10128426c4e31b2165e9708fd275daabe8a"
 metafile = true
 
 [[files]]
@@ -7917,8 +7917,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-6-0.pw.toml"
-hash = "2ba6fcfd8aeaf575b955311c3ee92e606f83d35ff12b8032ea88dbe3a117a8ba"
+file = "mods/sable-pathfinding-compat-1-6-1.pw.toml"
+hash = "ab778050e42c5cf948f37c9e30cd55844b45a9eba20f69b6e6fed83844e3feb1"
 metafile = true
 
 [[files]]
@@ -8067,8 +8067,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-4-5-1-21-1.pw.toml"
-hash = "69a70b1e59038ac6e11b85954e0774025edf1af210d680d91ba012097eaa1d60"
+file = "mods/structuresrestructured-0-4-7-1-21-1.pw.toml"
+hash = "b9742d9e4995373145eefed984b4fca60140cf6ca45aaccd43fd1e273372419b"
 metafile = true
 
 [[files]]

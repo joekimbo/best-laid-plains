@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.120.0 (2026-12-14)
+
+- Placed blocks, copycats included, no longer stay invisible while terrain loads. [GEN-517]
+- ME-refill sparks seen by other players fade as fast as your own. [SRS-14]
+- Airship mods keep working in dimensions without airships. [SPC-02]
+- Raid lobby buttons no longer cut off long labels. [CRR-100]
+- "The air begins to stir..." now appears after the knockout, not before. [CRR-105]
+- The "outside the build area" hint now shows only near the area, once per project. [GEN-545]
+
+- added cobblemonraidrevolution-neoforge-0.31.4.jar
+- added mca-karmic-quests-0.10.3.jar
+- added sable_pathfinding_compat-1.6.1.jar
+- added structuresrestructured-0.4.7+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.31.3.jar
+- removed mca-karmic-quests-0.10.2.jar
+- removed sable_pathfinding_compat-1.6.0.jar
+- removed structuresrestructured-0.4.5+1.21.1.jar
+
 ## 0.119.0 (2026-12-14)
 
 - Stat bars of nicknamed raiders now clear when the boss removes stat changes. [CRR-103]
