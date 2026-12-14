@@ -1,5 +1,33 @@
 # Best Laid Plains: changelog
 
+## 0.118.0 (2026-12-14)
+
+- Battle log no longer shows a move user's own HP cost as damage to the target. [CRR-101]
+- Alpha Pokémon's glowing eyes no longer streak into beams on moving airships. [GEN-535]
+- Create's Full Heal mixing recipe works again. [CCV-168]
+- The server now pauses airship physics sooner when it slows the whole server. [GEN-539]
+- "X fainted" no longer appears on the action bar for benched Pokémon. [CRR-108]
+- Joining a world no longer freezes the game for several seconds. [GEN-546]
+- Airship physics no longer runs in dimensions without airships. [SPC-01]
+- The Holo Battle Tower recipe also accepts the Mechanical Healing Machine. [GEN-541]
+
+- added cobblemon-conveniences-0.49.0.jar
+- added cobblemon-ride-or-die-0.7.1.jar
+- added cobblemoncorrections-0.15.18+1.21.1.jar
+- added plainolpatches-4.9.7+1.21.1.jar
+- added sable_pathfinding_compat-1.6.0.jar
+- removed cobblemon-conveniences-0.48.0.jar
+- removed cobblemon-ride-or-die-0.7.0.jar
+- removed cobblemoncorrections-0.15.17+1.21.1.jar
+- removed plainolpatches-4.9.5+1.21.1.jar
+- removed sable_pathfinding_compat-1.5.3.jar
+
+Tickets closed since the last release:
+- CCV-168: Create Full Heal mixing recipe has an empty ingredient
+- GEN-539: Sable guard cross dimension
+- GEN-546: World join freezes the game for about 8 s (stonecutting menu setup)
+- SPC-01: Stickbun stalls: Sable's native Rapier step takes seconds in dimensions with no sub-levels
+
 ## 0.117.0 (2026-12-13)
 
 - Undo now also undoes slabs merged onto another slab. [SRS-17]

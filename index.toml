@@ -6532,8 +6532,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-48-0.pw.toml"
-hash = "383d5ec64b9a7fd8eb997d729367ad87645456275a3b5b1b6b096a717f3f161a"
+file = "mods/cobblemon-conveniences-0-49-0.pw.toml"
+hash = "15be0e0584809dcec06fdea2cb1b6d6974df42c7b756e785553833f0b9f8fd0b"
 metafile = true
 
 [[files]]
@@ -6582,8 +6582,8 @@ hash = "d5f641ff91ff558945c58fc9bc79153e44f989f7e44a09ee85b49ff5e1c31f3d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-ride-or-die-0-7-0.pw.toml"
-hash = "8eeec58d01853420d98f50c872e35d8b0c85fb7ed715122f7d09cb0bd5c47162"
+file = "mods/cobblemon-ride-or-die-0-7-1.pw.toml"
+hash = "03b6cb1770d1fc1430dd6bf602cf7afcef2bd968b3594119447c16c6569d887e"
 metafile = true
 
 [[files]]
@@ -6612,8 +6612,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-17-1-21-1.pw.toml"
-hash = "4efe45bab8d462681c80a3e9b27b68ae6d15c63d7ef649a51dfb8099d8503559"
+file = "mods/cobblemoncorrections-0-15-18-1-21-1.pw.toml"
+hash = "92f227550c488d1d7814ec5af04ecc14937fab628b3043c7809965fa1bbe42b8"
 metafile = true
 
 [[files]]
@@ -7767,8 +7767,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-5-1-21-1.pw.toml"
-hash = "30d0bc705942ef555e87a3157c255b8cc78a2781113073c6aff17deffd719482"
+file = "mods/plainolpatches-4-9-7-1-21-1.pw.toml"
+hash = "71d725e253bea71f86ddbf81f6ee86a2417eeeb771d12c92c57e01da376298aa"
 metafile = true
 
 [[files]]
@@ -7917,8 +7917,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-5-3.pw.toml"
-hash = "cc0d9e675840e2ae6b77a9d7f1f4e64ae79ae7fa763b31be513b7fe5c80f23e0"
+file = "mods/sable-pathfinding-compat-1-6-0.pw.toml"
+hash = "2ba6fcfd8aeaf575b955311c3ee92e606f83d35ff12b8032ea88dbe3a117a8ba"
 metafile = true
 
 [[files]]
