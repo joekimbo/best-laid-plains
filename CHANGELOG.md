@@ -1,5 +1,17 @@
 # Best Laid Plains: changelog
 
+## 0.119.0 (2026-12-14)
+
+- Stat bars of nicknamed raiders now clear when the boss removes stat changes. [CRR-103]
+
+- added cobblemonraidrevolution-neoforge-0.31.3.jar
+- added plainolpatches-4.9.8+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.31.2.jar
+- removed plainolpatches-4.9.7+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-547: Measure the Sable guard's window sum before trusting its budget
+
 ## 0.118.0 (2026-12-14)
 
 - Battle log no longer shows a move user's own HP cost as damage to the target. [CRR-101]

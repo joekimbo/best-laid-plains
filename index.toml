@@ -6617,8 +6617,8 @@ hash = "92f227550c488d1d7814ec5af04ecc14937fab628b3043c7809965fa1bbe42b8"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-31-2.pw.toml"
-hash = "05c8f436622bb3c04ab1604305b05dd547b292caa3e4ccdc69ca88ec979e1f23"
+file = "mods/cobblemonraidrevolution-neoforge-0-31-3.pw.toml"
+hash = "8cbdad27d028d4a7510d0f9e472ae30f2c92f4c598f51f3cf41c28f64231f263"
 metafile = true
 
 [[files]]
@@ -7767,8 +7767,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-7-1-21-1.pw.toml"
-hash = "71d725e253bea71f86ddbf81f6ee86a2417eeeb771d12c92c57e01da376298aa"
+file = "mods/plainolpatches-4-9-8-1-21-1.pw.toml"
+hash = "a482056abaf55ff66bb1f58949a78a6ac8d0ed09a3991e22df239a16a2a9a834"
 metafile = true
 
 [[files]]
