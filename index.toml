@@ -1777,7 +1777,7 @@ preserve = true
 
 [[files]]
 file = "config/fml.toml"
-hash = "fd37de7cca2523ade7f4d8787a6c392966b7d09b308148a3975a36c5c33e7217"
+hash = "e0d26c3169a675b1c6ccdc6855ef33d883c16cc37a120e1d3473cf76526021f9"
 
 [[files]]
 file = "config/fml.toml.bak-2026-10-03"
@@ -3565,6 +3565,10 @@ file = "kubejs/data/burnt/tags/block/burnt_leaves_stick.json"
 hash = "9d72bbdff51dee90398f61d50be4ef35fb6dedf6d2dc3beb0f91209dc483cdd9"
 
 [[files]]
+file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
+hash = "c0e65d595afd7843b7eb72876dbac4f1a70c4f8378b2d6726cf2946d1ba16970"
+
+[[files]]
 file = "kubejs/data/cobblemon/spawn_detail_presets/flowers.json"
 hash = "c20c31689335bad5237b830d6fb20725ba692e14d91a55ce7ac686225f6eb1cd"
 
@@ -4051,6 +4055,10 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "kubejs/data/createdeco/recipe/placard.json"
 hash = "ddc3d0dd56b604d914bedbf2f985a2f0b5f7374eac79aad668a8a2cfd7cc154c"
+
+[[files]]
+file = "kubejs/data/culturaldelights/neoforge/biome_modifier/add_tree_lemon.json"
+hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
 
 [[files]]
 file = "kubejs/data/deco_storage/recipe/barrel_with_raw_zinc_undo_recipe.json"
@@ -5071,6 +5079,26 @@ hash = "117fd68b536315b0f5d4b54a5c7cdce2ec93f27ac1245ec2e82f7b54d307d765"
 [[files]]
 file = "kubejs/data/kubejs/recipe/kjs/dtcobblemon_yellow_apricorn_seed.json"
 hash = "3f53ed848fb3f89ba60e9a2c791394001121413845412fe31e418b1c492208ee"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/beetroot_soup.json"
+hash = "b3ce4c9e5163a189a5c9cde6a75c5102247525717d6352f8c2dbbbcce600f424"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/fermented_spider_eye.json"
+hash = "8f8d342df4c846a6036e3080973d6086414832bc82a667096411a9eadad329d7"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/mushroom_stew.json"
+hash = "da829ebcf559b29585c6185977b65d30a2e2dd299de788dbeb5b922223cfcfc1"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/rabbit_stew_from_brown_mushroom.json"
+hash = "6dff2e3d12fc872eee28565daf85dff461eca372ce55006435d04579e04b38d9"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/rabbit_stew_from_red_mushroom.json"
+hash = "cff48b805e3dc78abef1b81db09082c9f500c6bae5631d0c3770f9900fe48efc"
 
 [[files]]
 file = "kubejs/data/neoforge/data_maps/item/compostables.json"
@@ -6217,6 +6245,14 @@ file = "kubejs/server_scripts/apricorn_replace.js"
 hash = "778d769b770f329c1fe6e7c0f526f08fa6c64f38755b9d7564b31accc1a0d35b"
 
 [[files]]
+file = "kubejs/server_scripts/delights_unlist.js"
+hash = "8dcb1d9e0fa544e446813e8bb70c06933d2abb6eb729b1d4151c580663e13477"
+
+[[files]]
+file = "kubejs/startup_scripts/delights_hide.js"
+hash = "b9d37d9a4cb8805f161aeb012f1ec2338ad907bb8950a4243da3edeeb8e144af"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
@@ -6371,8 +6407,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-31-0.pw.toml"
-hash = "28a8b4fdff437c041efb594f1bfafa1e0d0878068e55bee6f257d89cd2ceb1b0"
+file = "mods/buggered-0-33-0.pw.toml"
+hash = "980ce7ac40569126fdf45d6534c55b31d587a3475691672246a64de14c87ffef"
 metafile = true
 
 [[files]]
@@ -6428,6 +6464,11 @@ metafile = true
 [[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "80455b28c3010ad153ccabc2998cb445b9854b26b386628243a9c8160b8d7e8e"
+metafile = true
+
+[[files]]
+file = "mods/chefs-delight.pw.toml"
+hash = "114dcc3cdc8283320c4a22a586cb9f826490fc2332e0d7b1b88b78043fda5634"
 metafile = true
 
 [[files]]
@@ -6576,8 +6617,8 @@ hash = "4efe45bab8d462681c80a3e9b27b68ae6d15c63d7ef649a51dfb8099d8503559"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-31-1.pw.toml"
-hash = "9cedfee4e1dda17c73e3756d5fa535066625c78f186bb4c978b416a613cb4105"
+file = "mods/cobblemonraidrevolution-neoforge-0-31-2.pw.toml"
+hash = "05c8f436622bb3c04ab1604305b05dd547b292caa3e4ccdc69ca88ec979e1f23"
 metafile = true
 
 [[files]]
@@ -6941,6 +6982,11 @@ hash = "e0b7b35b16b7bd9bd494a4e32c2b5058bb67fa4b0979e33551fe40247ea937ef"
 metafile = true
 
 [[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "07405961487e4b3d3c094205097b204e4ac18b7205374813201d07a22f6f531c"
+metafile = true
+
+[[files]]
 file = "mods/cupboard.pw.toml"
 hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
@@ -6963,6 +7009,11 @@ metafile = true
 [[files]]
 file = "mods/decorative-storage.pw.toml"
 hash = "95886e82193b5392aaa9f91d3e7b855e25ab9b096f5e93a4814ce5a9959e9190"
+metafile = true
+
+[[files]]
+file = "mods/delight-lib.pw.toml"
+hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
 metafile = true
 
 [[files]]
@@ -7591,6 +7642,11 @@ hash = "af08c145608a13f68a624394b68611753f7d7d6f439538e2c328eea60be5a8e1"
 metafile = true
 
 [[files]]
+file = "mods/more-delight.pw.toml"
+hash = "7b00b0ef46a798a4a46fe541314c63cfd62017190cd554e855cc21ef44e32635"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "bf8fe95846cd7a26b1e90c703abaa3963a122a938b5ed1710df1929a792054c9"
 metafile = true
@@ -7711,8 +7767,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-4-1-21-1.pw.toml"
-hash = "293ee74abf96caa049ec95f5b8d02a061fe163b8e350fdcec81a5e664449fd4a"
+file = "mods/plainolpatches-4-9-5-1-21-1.pw.toml"
+hash = "30d0bc705942ef555e87a3157c255b8cc78a2781113073c6aff17deffd719482"
 metafile = true
 
 [[files]]
@@ -8011,8 +8067,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-4-4-1-21-1.pw.toml"
-hash = "f82fb724eb4e8a6e574dfa09cf698211e8aa9b3fdf671fd30dd4ccfab8456a7b"
+file = "mods/structuresrestructured-0-4-5-1-21-1.pw.toml"
+hash = "69a70b1e59038ac6e11b85954e0774025edf1af210d680d91ba012097eaa1d60"
 metafile = true
 
 [[files]]

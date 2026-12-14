@@ -1,5 +1,34 @@
 # Best Laid Plains: changelog
 
+## 0.117.0 (2026-12-13)
+
+- Undo now also undoes slabs merged onto another slab. [SRS-17]
+- Bug reports now record the items in your hands and basic game performance. [BUG-45, BUG-46]
+- New food mods: Chef's Delight, Cultural Delights and More Delight, with Cook and Chef villagers. [PACK-08, PACK-09, PACK-12]
+- Raid crit messages now name the Pokémon that was hit. [CRR-99]
+- Redstone Quill dust can be placed on Create's Threshold Switch by sneaking. [GEN-528]
+- Threshold Switches now read Sophisticated Storage capacity correctly. [GEN-529]
+
+- added buggered-0.33.0.jar
+- added chefsdelight-1.0.6.jar
+- added cobblemonraidrevolution-neoforge-0.31.2.jar
+- added culturaldelights-1.21.1-0.19.8.jar
+- added delightlib-26.05.18-1.21-neoforge.jar
+- added moredelight-26.05.20a-1.21-neoforge.jar
+- added plainolpatches-4.9.5+1.21.1.jar
+- added structuresrestructured-0.4.5+1.21.1.jar
+- removed buggered-0.31.0.jar
+- removed cobblemonraidrevolution-neoforge-0.31.1.jar
+- removed plainolpatches-4.9.4+1.21.1.jar
+- removed structuresrestructured-0.4.4+1.21.1.jar
+- 11 config, script or data files changed
+
+Tickets closed since the last release:
+- BUG-45: Reports should record the items in the player's hands
+- BUG-46: Reports should record graphics, settings and memory context
+- CRR-99: "A critical hit on Duraludon!" after Duraludon attacked. Did it attack itself?
+- SRS-16: EB undo for a slab merge
+
 ## 0.116.0 (2026-12-13)
 
 - Crowds of wild Pokémon no longer pile up at one spot as easily. [CCV-161]
