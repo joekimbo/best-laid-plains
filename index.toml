@@ -6532,8 +6532,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-49-0.pw.toml"
-hash = "15be0e0584809dcec06fdea2cb1b6d6974df42c7b756e785553833f0b9f8fd0b"
+file = "mods/cobblemon-conveniences-0-49-2.pw.toml"
+hash = "116cfb136e182ad0f6713d6b5c908eda27e256d98d0b080ed506403e88a90fff"
 metafile = true
 
 [[files]]
@@ -6612,13 +6612,13 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-18-1-21-1.pw.toml"
-hash = "92f227550c488d1d7814ec5af04ecc14937fab628b3043c7809965fa1bbe42b8"
+file = "mods/cobblemoncorrections-0-15-21-1-21-1.pw.toml"
+hash = "36bb202be14aed4eb962c207bf17a61bc029de718473d88ff09698797a3da80c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-31-4.pw.toml"
-hash = "f5ba013c13c0568e20f3a13a6f292a4b9caeeb6005dc616e53f6d194afeab9da"
+file = "mods/cobblemonraidrevolution-neoforge-0-33-1.pw.toml"
+hash = "e99d85bbeb8c2b3778fb47b9237eeeb5ba07b64a20b12130aa55fb8945fa2ee4"
 metafile = true
 
 [[files]]
@@ -6837,8 +6837,8 @@ hash = "4c6f2232e99ddc3361bbd19fe7ec73a67c3650f732cb7c300ffc354dc672f893"
 metafile = true
 
 [[files]]
-file = "mods/create-flight-control-ponders-0-13-0-mc1-21-1-neoforge.pw.toml"
-hash = "5038677c47a9f8ae39d419acf8acddf3e3332ca294d71e6b5a9fe902c2f26f94"
+file = "mods/create-flight-control-ponders-0-14-0-mc1-21-1-neoforge.pw.toml"
+hash = "2affd075988e4661ee99628663cfd09e4db9f955cdda94ed091e60718f01ab93"
 metafile = true
 
 [[files]]
@@ -7582,8 +7582,8 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-15-3.pw.toml"
-hash = "1f5f318c788117f1ec6f9940ea81f05e96bb03621a314c77b6473d7a6e455d11"
+file = "mods/mca-karma-4-15-4.pw.toml"
+hash = "677b79e998cf0e228d1e7db8642c4ae4dd03318e4bcd9f4bacf85f41bbb7c152"
 metafile = true
 
 [[files]]
@@ -7767,8 +7767,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-9-8-1-21-1.pw.toml"
-hash = "a482056abaf55ff66bb1f58949a78a6ac8d0ed09a3991e22df239a16a2a9a834"
+file = "mods/plainolpatches-4-10-1-1-21-1.pw.toml"
+hash = "d94be68cd9f60ed39f64d4f6d9c3497db9cfc80341b8882741f8fcd1d9a65e1f"
 metafile = true
 
 [[files]]
@@ -8067,8 +8067,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-4-7-1-21-1.pw.toml"
-hash = "b9742d9e4995373145eefed984b4fca60140cf6ca45aaccd43fd1e273372419b"
+file = "mods/structuresrestructured-0-5-0-1-21-1.pw.toml"
+hash = "85f873468c30c9b70097346901a61231e0eaa39b9e7e8f263cb6952e39315829"
 metafile = true
 
 [[files]]
@@ -8147,8 +8147,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-11-0.pw.toml"
-hash = "40a3135d6bfeda50b15934db7bfa290d84239b8de13357adaeab9e37fe3d8b7b"
+file = "mods/trainers-delight-0-12-0.pw.toml"
+hash = "417427f84103401c82258273b4907c79a1927a98904c31395458b28575f12d3f"
 metafile = true
 
 [[files]]

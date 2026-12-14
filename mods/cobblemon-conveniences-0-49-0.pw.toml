@@ -1,8 +1,0 @@
-name = "cobblemon-conveniences-0.49.0"
-filename = "cobblemon-conveniences-0.49.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemon-conveniences-0.49.0.jar"
-hash-format = "sha512"
-hash = "8349ea2611f882e5d6970aec429dd5331d48a478edc846a0f05f79cfc31cb9b3198b74f614cfc4522c509f22d8bcc093c66b18eb6e58f29ac02ebf7ec3421de4"

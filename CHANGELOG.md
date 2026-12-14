@@ -1,5 +1,46 @@
 # Best Laid Plains: changelog
 
+## 0.121.0 (2026-12-14)
+
+**Update the pack before joining: trainers_delight changed what clients need (older packs are refused at join).**
+- New raid setting caps how far crystal beams render, in chunks (default unchanged). [GEN-538]
+- Battle menu buttons can no longer be drawn on top of each other. [CRR-104]
+- Right-click harvesting a mushroom colony works with an item in hand. [GEN-534]
+- Bug reports filed during or just after a raid now include a raid trace. [CRR-109]
+- Walking Lodge hunters no longer stall on far patrol points. [CCV-169]
+- A diesel engine can take a silencer and a turbocharger together. [GEN-540]
+- Villagers stuck in a pit no longer keep retrying farm trips they can't reach. [KAR-70]
+- Raid battle menus no longer stack up after a rejected choice. [CRR-107]
+- Torch refill sparks now rise off the flame and drift away like campfire ash. [SRS-14]
+- Sneak no longer stays stuck on after dismounting a Pokémon. [GEN-420]
+- New ponder scenes for Linear Bearings' parts. [GEN-459]
+- New Spicy Spray fires up allies; new Bitter Spray turns mobs to stone for a short time. [TD-10]
+
+- added cobblemon-conveniences-0.49.2.jar
+- added cobblemoncorrections-0.15.21+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.33.1.jar
+- added create_flight_control_ponders-0.14.0-mc1.21.1-neoforge.jar
+- added mca-karma-4.15.4.jar
+- added plainolpatches-4.10.1+1.21.1.jar
+- added structuresrestructured-0.5.0+1.21.1.jar
+- added trainers-delight-0.12.0.jar
+- removed cobblemon-conveniences-0.49.0.jar
+- removed cobblemoncorrections-0.15.18+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.31.4.jar
+- removed create_flight_control_ponders-0.13.0-mc1.21.1-neoforge.jar
+- removed mca-karma-4.15.3.jar
+- removed plainolpatches-4.9.8+1.21.1.jar
+- removed structuresrestructured-0.4.7+1.21.1.jar
+- removed trainers-delight-0.11.0.jar
+
+Tickets closed since the last release:
+- CCV-169: Walking hunters stall on goals over 32 blocks away
+- GEN-420: Right-clicking with a berry makes the target berry bush's berries blink in an...
+- GEN-459: Linear Bearings ponders
+- GEN-540: Diesel motors don't want to accept two upgrades
+- KAR-70: Long walks up the slope time out
+- TD-10: Spicy and bitter sprays (Pikmin-style)
+
 ## 0.120.0 (2026-12-14)
 
 - Placed blocks, copycats included, no longer stay invisible while terrain loads. [GEN-517]
