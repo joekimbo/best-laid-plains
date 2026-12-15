@@ -1,0 +1,13 @@
+name = "Cobblemon Ride+"
+filename = "cobblemon-ride-plus-neoforge-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NM0WpQvk/versions/BXhSJmdI/cobblemon-ride-plus-neoforge-1.4.2.jar"
+hash-format = "sha512"
+hash = "f3416d0a27fa857c40ff56ca2cdd429ec532d3f0332c69a74ecd72475c480fe779fce95c43c4bf07862ddf04b02d1794deca4bbde6a18b2ece30d58850d5f416"
+
+[update]
+[update.modrinth]
+mod-id = "NM0WpQvk"
+version = "BXhSJmdI"

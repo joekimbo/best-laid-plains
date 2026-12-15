@@ -1,5 +1,24 @@
 # Best Laid Plains: changelog
 
+## 0.123.0 (2026-12-15)
+
+**Update the pack before joining: cobblemonrideplus changed what clients need (older packs are refused at join).**
+- Cobblemon Ride+ makes over 100 more Pokémon rideable; Dondozo keeps its land riding. [PACK-14]
+- Raid crystals no longer need or use raid keys. [CRR-31]
+- Moving a Factory block onto a ship no longer duplicates carried apricorns. [CICY-39]
+
+- added cobblemon-ride-plus-neoforge-1.4.2.jar
+- added cobblemonraidrevolution-neoforge-0.35.0.jar
+- added create_i_choose_you-0.12.1.jar
+- added os-cobblemon-library-neoforge-1.7.1.jar
+- removed cobblemonraidrevolution-neoforge-0.34.0.jar
+- removed create_i_choose_you-0.12.0.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CRR-31: Remove the deprecated raid key feature
+- CRR-62: Let a raid client scenario fix the crystal's move seed
+
 ## 0.122.0 (2026-12-15)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
