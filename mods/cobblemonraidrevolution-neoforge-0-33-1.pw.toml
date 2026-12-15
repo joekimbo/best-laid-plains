@@ -1,8 +1,0 @@
-name = "cobblemonraidrevolution-neoforge-0.33.1"
-filename = "cobblemonraidrevolution-neoforge-0.33.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemonraidrevolution-neoforge-0.33.1.jar"
-hash-format = "sha512"
-hash = "8469dc82eba5c8c8f9d11817e3aebf80ac4f46d102e42fdcbf8c269dd3decea10860ba2df7f225aa743f3c8d9483c16254be86e97dbe371ead2573b140d6ac18"

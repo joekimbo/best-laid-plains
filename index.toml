@@ -6502,8 +6502,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-11-0.pw.toml"
-hash = "9997c5c6b98dabd4aad97bbd0e0b14e328f4cb0ff15dbc5bea15e8103acb63c7"
+file = "mods/cobblecare-1-12-0.pw.toml"
+hash = "60626a66da1d4952ad2166ecd8013c5603049e4271eb6a333d9af82b47312e1f"
 metafile = true
 
 [[files]]
@@ -6532,8 +6532,8 @@ hash = "2b4c2f5810a8c23325e0317d615b60e1142b14189522aa97e58b8d38915f5cbe"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-49-2.pw.toml"
-hash = "116cfb136e182ad0f6713d6b5c908eda27e256d98d0b080ed506403e88a90fff"
+file = "mods/cobblemon-conveniences-0-50-0.pw.toml"
+hash = "51700fb703ba25239ffd660a9839a3e6473e5127af77cdf9d10d1bbcb7abd6fa"
 metafile = true
 
 [[files]]
@@ -6612,13 +6612,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-15-21-1-21-1.pw.toml"
-hash = "36bb202be14aed4eb962c207bf17a61bc029de718473d88ff09698797a3da80c"
-metafile = true
-
-[[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-33-1.pw.toml"
-hash = "e99d85bbeb8c2b3778fb47b9237eeeb5ba07b64a20b12130aa55fb8945fa2ee4"
+file = "mods/cobblemonraidrevolution-neoforge-0-34-0.pw.toml"
+hash = "5cb860dbc1e050c1185460c34ae3216d44da2f4a0b79e77ad4b240fc7f7bce32"
 metafile = true
 
 [[files]]
@@ -6852,8 +6847,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-11-2.pw.toml"
-hash = "565645f9f67daf92d18e9bcacf55907b88357c38561b8a00bf34022ad32b0ebe"
+file = "mods/create-i-choose-you-0-12-0.pw.toml"
+hash = "9ac0dbf4c20ae65ce263e1b3e20538fb2d43901205bc8c99585fb174ff861fdb"
 metafile = true
 
 [[files]]
@@ -7072,8 +7067,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-67-0.pw.toml"
-hash = "2da36134d62663110da3b1df48b743774c8bd52a1e4bd22eacbd46af5f2e804e"
+file = "mods/dynamicroots-0-67-1.pw.toml"
+hash = "bd043bee0fbc9b8a387e4114c8a1cf6529529d8998e7fda417b31b50add21b84"
 metafile = true
 
 [[files]]
@@ -7582,8 +7577,8 @@ hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-15-4.pw.toml"
-hash = "677b79e998cf0e228d1e7db8642c4ae4dd03318e4bcd9f4bacf85f41bbb7c152"
+file = "mods/mca-karma-4-16-1.pw.toml"
+hash = "13ccdbf994699f2dbf8125d03fa1d1390fecc11932a187c6e00b42cb1e2d42fd"
 metafile = true
 
 [[files]]
@@ -7614,6 +7609,11 @@ metafile = true
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
 hash = "21fd5aa24c3dcd3da912d6f0fd37df905c108bf613a18bafe9bb97ee2576b42c"
+metafile = true
+
+[[files]]
+file = "mods/mob-armory.pw.toml"
+hash = "9fb80a2900f0c2fdd5f7e17f94747005a35eae053768b001933c65bdf7bd28e1"
 metafile = true
 
 [[files]]
@@ -7767,8 +7767,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-10-1-1-21-1.pw.toml"
-hash = "d94be68cd9f60ed39f64d4f6d9c3497db9cfc80341b8882741f8fcd1d9a65e1f"
+file = "mods/plainolpatches-4-10-2-1-21-1.pw.toml"
+hash = "0da3dfb1261e40d100713c5ea5c64c04152b8ce128800101c2daa8a0d41269c8"
 metafile = true
 
 [[files]]
@@ -8147,8 +8147,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-12-0.pw.toml"
-hash = "417427f84103401c82258273b4907c79a1927a98904c31395458b28575f12d3f"
+file = "mods/trainers-delight-0-13-0.pw.toml"
+hash = "1efc262e759902ec00eb37cb7f71dee957e95eab882e0694d62ec7186c6a7dce"
 metafile = true
 
 [[files]]

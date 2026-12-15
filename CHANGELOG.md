@@ -1,5 +1,57 @@
 # Best Laid Plains: changelog
 
+## 0.122.0 (2026-12-15)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+- Storage baskets, crates and barrels show their stored count in Jade, not twice above the hotbar. [GEN-516]
+- The Sewing Machine recipe page has its name again. [GEN-518]
+- Petrified mobs walk again once the stone wears off, and can't attack while petrified. [TD-10]
+- Factory Blocks get a Jobs tab: see each Pokémon's jobs and switch jobs off per block. [CICY-38]
+- Water-type Pokémon fill fluid hatches and drains with water. [CICY-35]
+- Flying and grasping Pokémon pick ripe apricorns into containers you mark. [CICY-36]
+- New ponders for Factory jobs, water filling and apricorn picking. [CICY-37]
+- Battle Extras' switch menu shows the right PP during raids. [CRR-106]
+- Villager cooks use lit campfires to cook food. [KAR-77]
+- Calling your Pokémon over with a right-click now swings your arm. [GEN-520]
+- Feeding Upgrade shows its proper name. [CC-90]
+- Apple Cider is no longer a Poison-type favourite. [CC-91]
+- Affection battle lines name the trainer in co-op battles. [CC-92]
+- Fairy types now love marshmallows, muffins, ice cream and other sweets. [CC-93]
+- Fruit Salad and Candied Berries take only sweet berries. [GEN-548, GEN-549]
+- Villagers stuck with nowhere to step are moved beside their bed. [KAR-78]
+- Each Battle Tower hosts one battle at a time; others wait until it's free. [CCOR-39]
+
+- added Cobblecare-1.12.0.jar
+- added cobblemon-conveniences-0.50.0.jar
+- added cobblemonraidrevolution-neoforge-0.34.0.jar
+- added create_i_choose_you-0.12.0.jar
+- added dynamicroots-0.67.1.jar
+- added mca-karma-4.16.1.jar
+- added cobblemoncorrections-0.16.0+1.21.1.jar
+- added plainolpatches-4.10.2+1.21.1.jar
+- added trainers-delight-0.13.0.jar
+- removed Cobblecare-1.11.0.jar
+- removed cobblemon-conveniences-0.49.2.jar
+- removed cobblemoncorrections-0.15.21+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.33.1.jar
+- removed create_i_choose_you-0.11.2.jar
+- removed dynamicroots-0.67.0.jar
+- removed mca-karma-4.15.4.jar
+- removed plainolpatches-4.10.1+1.21.1.jar
+- removed trainers-delight-0.12.0.jar
+
+Tickets closed since the last release:
+- CC-90: Missing tooltip.
+- CC-91: Cider is in the Poison diet for some reason. Please audit the new lists.
+- CC-92: In a co-op battle, the Cobblecare text that refers to "you" the trainer shoul...
+- CRR-106: My Clefable should have 0 PP on a couple moves, but it shows up as full.
+- GEN-516: This "stored" text should go into Jade, not on the action bar/above the hotbar.
+- GEN-518: Missing string.
+- GEN-520: When using right-click to beckon a Pokémon closer, play the "use" animation.
+- KAR-77: Villagers cook on campfires
+- KAR-78: Rescue villagers stuck on trips with no free cell
+- TD-09: Teas use Delightful Fares' tea system when installed
+
 ## 0.121.0 (2026-12-14)
 
 **Update the pack before joining: trainers_delight changed what clients need (older packs are refused at join).**
