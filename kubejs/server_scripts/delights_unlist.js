@@ -8,7 +8,12 @@ ServerEvents.recipes(event => {
   DRINKS.concat(LEMON).forEach(i => event.remove({ output: 'culturaldelights:' + i }))
   // pickles and pickled eggs use Kaleidoscope Tavern's vinegar now
   event.replaceInput({}, 'culturaldelights:vinegar', 'kaleidoscope_tavern:vinegar')
-  event.remove({ input: 'culturaldelights:lemon' })
+  // literal mentions only: an `input` filter also matches tag ingredients (#c:foods/fruit holds the lemon), which removed Sweet Salad (GEN-556)
+  let lemonKept = 0, lemonCut = 0
+  event.forEachRecipe({ input: 'culturaldelights:lemon' }, r => {
+    if (r.json.toString().includes('culturaldelights:lemon')) { r.remove(); lemonCut++ } else lemonKept++
+  })
+  console.info('delights_unlist: lemon-input recipes removed ' + lemonCut + ', kept (tag ingredient) ' + lemonKept)
   // calamari + cooking oil: Rustic Delight's items are kept
   event.replaceInput({}, 'culturaldelights:raw_calamari', 'rusticdelight:calamari')
   event.replaceInput({}, 'culturaldelights:cooked_calamari', 'rusticdelight:cooked_calamari')
@@ -16,4 +21,7 @@ ServerEvents.recipes(event => {
   event.remove({ output: 'culturaldelights:raw_calamari' })
   event.remove({ output: 'culturaldelights:cooked_calamari' })
   event.remove({ output: 'culturaldelights:cooking_oil' })
+  let saladSeen = 0
+  event.forEachRecipe({ id: 'rusticdelight:sweet_salad' }, () => { saladSeen++ })
+  console.info('delights_unlist: rusticdelight:sweet_salad recipes present after unlisting: ' + saladSeen)
 })

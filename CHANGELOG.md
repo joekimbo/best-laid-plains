@@ -1,5 +1,29 @@
 # Best Laid Plains: changelog
 
+## 0.124.0 (2026-12-15)
+
+- Bread Slice and Slice of Rustic Loaf are interchangeable; cutting bread gives 2 slices. [GEN-552]
+- Scry's config screen shows names instead of raw keys. [GEN-462]
+- A Rope Pulley drill no longer goes below the world floor and gets lost. [GEN-525]
+- Create: Prospecting 0.15.0 adds the lava-cave drain tool (runs later in a maintenance window). [CP-24]
+- A Lodge hunter walled in 3-4 blocks short of its patrol point now counts as stalled and moves on. [CCV-144]
+- A Battle Tower refuses to start a second battle while one is already running. [CCOR-39]
+
+- added cobblemon-conveniences-0.50.1.jar
+- added cobblemoncorrections-0.16.1+1.21.1.jar
+- added create_prospecting-0.15.0-mc1.21.1-neoforge.jar
+- added plainolpatches-4.11.2+1.21.1.jar
+- added scry-0.5.2.jar
+- removed cobblemon-conveniences-0.50.0.jar
+- removed create_prospecting-0.14.2-mc1.21.1-neoforge.jar
+- removed cobblemoncorrections-0.16.0+1.21.1.jar
+- removed plainolpatches-4.10.2+1.21.1.jar
+- removed scry-0.5.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCV-144: A hunter walled in just short of its patrol point neither stalls nor counts as boxed in
+
 ## 0.123.0 (2026-12-15)
 
 **Update the pack before joining: cobblemonrideplus changed what clients need (older packs are refused at join).**
