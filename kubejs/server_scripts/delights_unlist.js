@@ -1,4 +1,4 @@
-// Delights unlisting (Orchestrator rulings 2026-12-13, Vat kept). PREPARED, NOT INSTALLED.
+// Delights unlisting (Orchestrator rulings 2026-12-13, Vat kept). LIVE since the 0.12x pack releases (installed; edit with care).
 // Items stay registered (existing worlds safe); only recipes go.
 const DRINKS = ['acid','apple_cider','beer','bloody_mary','brandy','butterbeer','cola','gin','ginger_beer','glow_wine',
   'lemon_liqueur','lemonade','margarita','mead','mojito','rum','tequila','vodka','whiskey','wine','vinegar']

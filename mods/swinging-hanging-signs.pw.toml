@@ -3,11 +3,11 @@ filename = "swingingsigns-neoforge-1.0.1-mc1.21.1.jar"
 side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "c554104a4145d0ac2687101940257dcb9db7b15e"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/PRKHb4fW/versions/6fyDkMBg/swingingsigns-neoforge-1.0.1%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "ada81f237df8bb1f408da2573a374486a8d823c1252a758e03c207c4f6f97ef9952b3def1dbc3cd85d66e99f46d446a07509aa52711807aac1a5e6f25698c271"
 
 [update]
-[update.curseforge]
-file-id = 9421286
-project-id = 1747756
+[update.modrinth]
+mod-id = "PRKHb4fW"
+version = "6fyDkMBg"

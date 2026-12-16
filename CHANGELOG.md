@@ -1,5 +1,41 @@
 # Best Laid Plains: changelog
 
+## 0.125.0 (2026-12-16)
+
+- Packs of hunters come about once every 10 days for an active player, by day as well. [PT-19]
+- Pack Tactics adds hunter bounty tiers (tougher packs for players who keep winning); off by default. [PT-19]
+- Sliced bread can no longer be crafted back into a loaf. [GEN-552]
+- A potato cut with a knife gives 2 diced potatoes. [GEN-553]
+- Fixed ~1,000 Traveler's Toolbelt log errors at client start. [GEN-557]
+- Salt can be boiled out of salty water bottles in a cooking pot or heated mixer. [GEN-551]
+- The backpack anvil no longer raises repair costs or says Too Expensive where Easy Anvils does not. [GEN-550]
+- Pack archers no longer get stuck at one-block ledges while drawing their bows. [PT-21]
+- The Jewelry melting page in EMI is laid out like Create's recipe pages. [GEN-555]
+- Teleporting far into unexplored land no longer freezes the server while the land is prepared. [PNP-175]
+
+- swingingsigns-neoforge-1.0.1-mc1.21.1.jar -> swingingsigns-neoforge-1.0.1-mc1.21.1.jar
+- added framedoctor-0.6.6+1.21.1.jar
+- added packtactics-0.18.1.jar
+- added plainolpatches-4.12.1+1.21.1.jar
+- added plainsandpeaks-1.24.3.jar
+- added sable_pathfinding_compat-1.6.2.jar
+- removed framedoctor-0.6.5+1.21.1.jar
+- removed packtactics-0.17.0.jar
+- removed plainolpatches-4.11.2+1.21.1.jar
+- removed plainsandpeaks-1.24.2.jar
+- removed sable_pathfinding_compat-1.6.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- FD-12: Sodium 0.8.15: port the fast entity vertex patch and check this round's updates
+- GEN-550: I thought we installed a mod to get rid of the escalating anvil repair costs....
+- GEN-551: Allow producing salt by evaporating saltwater.
+- GEN-552: Unify "bread slice" with "slice of rustic loaf". "Bread slice" cutting board...
+- PNP-175: Far-teleport hold blocks the server thread in its own log line (describeDestination)
+- PT-19: Escalating packs: a per-player bounty raises pack quality, not size
+- PT-21: Archers stall at a 1-block ledge while drawing their bow
+- SPC-03: MCA 7.8 made tryTeleport static: our teleport mixin crashes world creation
+
 ## 0.124.0 (2026-12-15)
 
 - Bread Slice and Slice of Rustic Loaf are interchangeable; cutting bread gives 2 slices. [GEN-552]

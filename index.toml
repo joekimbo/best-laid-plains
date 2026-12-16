@@ -6250,7 +6250,7 @@ hash = "778d769b770f329c1fe6e7c0f526f08fa6c64f38755b9d7564b31accc1a0d35b"
 
 [[files]]
 file = "kubejs/server_scripts/delights_unlist.js"
-hash = "4dc85a46dd8ef99287a9109d334fda5fa2f0cb2cbce83b2b2c6c7f65ec85ac3a"
+hash = "66f0654ded790df908f35573077c456f74c0f67228c8f5af886c77d7e1584807"
 
 [[files]]
 file = "kubejs/startup_scripts/delights_hide.js"
@@ -7261,8 +7261,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-5-1-21-1.pw.toml"
-hash = "9fb27166cac419613fcd02278fb40dd1532f24e0dfd42c3574129259c00a74bb"
+file = "mods/framedoctor-0-6-6-1-21-1.pw.toml"
+hash = "4f96e643fb085b1855910c16486bbe79a0bb3f4803a117dc2bf76fa7df5fe934"
 metafile = true
 
 [[files]]
@@ -7746,8 +7746,8 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
-file = "mods/packtactics-0-17-0.pw.toml"
-hash = "92211505d6b6bff2dd754cc2eaf6d36d6777cf500d0920c76a28bdb8b74128ff"
+file = "mods/packtactics-0-18-1.pw.toml"
+hash = "e6d46d779315a137407ae0c065bd4811a88525ac8066f56533680eef7bbdb9bc"
 metafile = true
 
 [[files]]
@@ -7781,8 +7781,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-11-2-1-21-1.pw.toml"
-hash = "41cb3c28847b36137b19e25c39601d11ca4c18a4ed22fa3a6d38ce8154ef0301"
+file = "mods/plainolpatches-4-12-1-1-21-1.pw.toml"
+hash = "e47a6ad1ce4bea2c1655895b2d7fc422b9c34bb9322d0468040e62e2d0862c6c"
 metafile = true
 
 [[files]]
@@ -7791,8 +7791,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-24-2.pw.toml"
-hash = "bc8e6dcfc560e9f4db10c29eb421b91fb17b34ab84bd80ad9e8876a429b7ef25"
+file = "mods/plainsandpeaks-1-24-3.pw.toml"
+hash = "ad9885e712ddce0b12d889773a0d7789e27c0932f46deacaf9c86b731ddbdf5a"
 metafile = true
 
 [[files]]
@@ -7931,8 +7931,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-6-1.pw.toml"
-hash = "ab778050e42c5cf948f37c9e30cd55844b45a9eba20f69b6e6fed83844e3feb1"
+file = "mods/sable-pathfinding-compat-1-6-2.pw.toml"
+hash = "5685b99cb5884f51a9784036ac9ef5de2f4fe4d10e190550a2bdf910c3b91a93"
 metafile = true
 
 [[files]]
@@ -8112,7 +8112,7 @@ metafile = true
 
 [[files]]
 file = "mods/swinging-hanging-signs.pw.toml"
-hash = "41b69e914f5498d0074abed36e2f7481ff896315dddbb9a08c476daf117f7324"
+hash = "d2721323da4a55bb149e25d4839c6d71c80c538d441d9475d51c34e2336d8509"
 metafile = true
 
 [[files]]

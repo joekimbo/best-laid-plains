@@ -1,0 +1,8 @@
+name = "packtactics-0.18.1"
+filename = "packtactics-0.18.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/packtactics-0.18.1.jar"
+hash-format = "sha512"
+hash = "b0350f181ca8852b1419cc98de6f7ace4daa30cb365c6af2294ecb2ed5739f3a89a7f11c9c061b0be14e0c45dc30ba9c373dd06405782f7185bdf9fbd3ca75ae"
