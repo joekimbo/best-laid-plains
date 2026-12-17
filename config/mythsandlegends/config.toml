@@ -10,7 +10,7 @@ inventory_check_interval = 3600
 # 2: Force Spawn Only - Consumes triggering item + required items ONLY on successful force spawns.
 # 3: Always Consume - Consumes required items on both regular and force spawns, ignoring 'consume' flag.
 # 4: Consume Flag Only - Consumes CustomItems marked 'consume: true' on regular/force spawns. Key/Zygarde items only consumed if used as force spawn trigger.
-item_consumption_mode = 1
+item_consumption_mode = 4
 
 # Scan shulker boxes during inventory checks? Default: true.
 inventory_check_shulker_boxes = true

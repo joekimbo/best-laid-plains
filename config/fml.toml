@@ -31,6 +31,8 @@ disableConfigWatcher = false
 #Example dependency override for the mod with the id 'targetMod': dependency constraints (incompatibility clauses or restrictive version ranges) against mod 'dep1' are removed, and the mod will now load after the mod 'dep2'
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
 [dependencyOverrides]
+	# Chloride 2.0.3 declares an incompatibility with Distraction Free Recipes; the user keeps both (2026-12-15), DFR does the EMI list hiding.
+	chloride = ["-distraction_free_recipes"]
 	# Cobblemon Integrations 1.1.8 declares minecraft [1.21,1.21.1) and neoforge [21.0,21.1) by mistake; it is published for 1.21.1.
 	cobblemonintegrations = ["-minecraft", "-neoforge"]
 	# More Delight 26.05.20a and Delight Lib 26.05.18 declare minecraft [1.21,1.21.1); they are published for 1.21.1 (PACK-07..13).

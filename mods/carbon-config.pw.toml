@@ -1,13 +1,13 @@
 name = "Carbon Config"
-filename = "CarbonConfig-Neoforge-1.21.1-2.0.3.jar"
+filename = "CarbonConfig-Neoforge-1.21.1-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1jDdpgcc/versions/v0OYRX00/CarbonConfig-Neoforge-1.21.1-2.0.3.jar"
+url = "https://cdn.modrinth.com/data/1jDdpgcc/versions/cnCG5wio/CarbonConfig-Neoforge-1.21.1-2.1.0.jar"
 hash-format = "sha512"
-hash = "4aab1ed5e2f8857559e821239f6f2d04f607c2748137b81b2f99b2fa03888ab3e3fb02de49cd4d27f2da69cbabb7e36959f724f341a72c09e28cb8a1fef3978a"
+hash = "353389a3e1aacead6c1301445281c5dc06f449bffa45b27eac98753eba88df3743a2dc42f4d92a39bbef9ccb462294c3c76a51f655310ba5fca2bce3b3a8ecb3"
 
 [update]
 [update.modrinth]
 mod-id = "1jDdpgcc"
-version = "v0OYRX00"
+version = "cnCG5wio"

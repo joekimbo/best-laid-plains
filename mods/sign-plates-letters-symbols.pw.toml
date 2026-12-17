@@ -3,11 +3,11 @@ filename = "SignPlates-NeoForge-1.21.1-v1.2.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9d8818b669a5810bde3028aef5efe4bb78214507"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/wugi0dCa/versions/wjSZa836/SignPlates-NeoForge-1.21.1-v1.2.1.jar"
+hash-format = "sha512"
+hash = "916657f9afa972fb401ef4e32d0161adbf733247a86fb4b6230d1feb8f2a40aad6435558b98c55299b58fffa9189edb18444b154c765264d84944445360a4600"
 
 [update]
-[update.curseforge]
-file-id = 9342317
-project-id = 1493614
+[update.modrinth]
+mod-id = "wugi0dCa"
+version = "wjSZa836"

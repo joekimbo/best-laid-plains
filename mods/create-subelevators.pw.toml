@@ -1,0 +1,13 @@
+name = "Create: SubElevators"
+filename = "create-subelevators-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "331700bca16db18b0ed3fcc7b9b0fccdae05a01c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9556678
+project-id = 1798221

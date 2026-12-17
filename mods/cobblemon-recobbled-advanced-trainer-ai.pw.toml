@@ -1,13 +1,13 @@
 name = "Cobblemon: Run & Bun(Advanced Trainer AI)"
-filename = "rbrctai-neoforge-1.21.1-0.16.2-beta.jar"
+filename = "rbrctai-neoforge-1.21.1-0.17.0-beta.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KWljXemF/versions/P2wvmTwr/rbrctai-neoforge-1.21.1-0.16.2-beta.jar"
+url = "https://cdn.modrinth.com/data/KWljXemF/versions/3KdyxABi/rbrctai-neoforge-1.21.1-0.17.0-beta.jar"
 hash-format = "sha512"
-hash = "29392c2b6f320f84c70d37f30fe8e217eefeed04a212b53ce9552e133be0ae6be7bd6c4e5a34707dc66f46773ad88473184699910daf6e031620656cb4c49403"
+hash = "a312de7e25d9b7f5116ea61155375707c581918ff0350856bf1e0a35c80c87da86ef526b496e552d38b95e14787f77584f66fbb6e98f188de1b823a38fef2c29"
 
 [update]
 [update.modrinth]
 mod-id = "KWljXemF"
-version = "P2wvmTwr"
+version = "3KdyxABi"

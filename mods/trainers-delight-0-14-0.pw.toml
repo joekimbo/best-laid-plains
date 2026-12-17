@@ -1,0 +1,8 @@
+name = "trainers-delight-0.14.0"
+filename = "trainers-delight-0.14.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/trainers-delight-0.14.0.jar"
+hash-format = "sha512"
+hash = "caa568c8b85515ed27f1b51226bf500f2bfc23e78e68f9294d7e2b14b8fbbab442858939aa46d5d707278e159f202e6aef0ae550c06bc06354eec7cfef2cd3ac"

@@ -1,5 +1,140 @@
 # Best Laid Plains: changelog
 
+## 0.126.0 (2026-12-17)
+
+**Update the pack before joining: amendments, bits_n_tracks, create_i_choose_you, create_wooden_sails, dashpanels, escalated, extra_gauges, let_it_walk, livingwind, sophisticatedbackpacks, sophisticatedcore, sophisticatedstorage, subelevators, supplementaries, the_beyond changed what clients need (older packs are refused at join).**
+- Ridden Pokémon like Absol now animate their walk. [GEN-558]
+- Followers no longer keep zipping out of view while you build. [CCV-171]
+- Poison types no longer eat bred Pokémon eggs from Cobbreeding. [CC-94]
+- Villagers accept Cobblemon gifts (berries, treats, balls, held items and more) and rate them by need. [CCA-30, CCA-32]
+- Villagers use the candies, vitamins, mints and held items they are given. [CCA-31]
+- Rested, healthy villager trainers ask for battles and spar sooner. [CCA-29]
+- Fishermen with a Poké Rod fish Pokémon from real water and try to catch them. [CCA-33]
+- Lodge hunters on a stale path re-plan once before counting as stalled. [CCV-170]
+- Follower telemetry now reports each nature's behaviour and how well it matches its profile. [CCV-172]
+- Jade names the right block when you look at a moving airship. [GEN-537]
+- Myths and Legends updated to 2.0: legendary key items are used up only when the legendary is engaged. [PACK-16]
+- Battle Tower: the pause after a long floor no longer lets a rival take the tower. [CCOR-39]
+- Recipes that need an empty item tag no longer show up in EMI. [GEN-560]
+- Status effect icons no longer cover the Map Frontiers banner. [GEN-561]
+- Spicy Curry takes spicy berries instead of blaze powder. [TD-11]
+- Bitter berries work beside cocoa in chocolate dishes. [TD-11]
+- Syrup no longer works in Honey Coffee (Syrup Coffee already exists). [GEN-559]
+- Salt from salty water in a cooking pot no longer needs a second bottle. [GEN-551]
+- The backpack anvil screen no longer says Too Expensive! below the anvil cost limit. [GEN-550]
+- The server thread no longer waits for the landmass index in the prefetch tick. [PNP-176]
+- Added Create: Wooden Sails, Escalated and SubElevators. [GEN-366]
+- Let it Walk updated to 1.0.0 (adds Dashpanels). [PACK-17]
+- Many third-party mods updated (Sophisticated, Supplementaries, JourneyMap, Living Wind and more). [PACK-17]
+- The Factory Block screen is rebuilt on Cobblemon's PC screen: hire from your boxes; Work, Jobs, Potions tabs. [CICY-41, CICY-42]
+- Factory refusals show in the screen's status line, not the action bar. [CICY-41]
+- Factory outdoor work reaches as far as the block's radius setting. [CICY-40]
+- Factory screen: tabs read Hire, Factory, Jobs, Potions; send a worker back from the Hire list. [CICY-43]
+- About 100 Cultural Delights and More Delight dishes now have favourite types; Steel favours steel, bronze and brass. [CC-95]
+- Ground types eat golden carrots (ranked no higher than carrots). [GEN-564]
+- Grass types eat clay and mud when hungry. [CC-95]
+- Update the pack before joining: Rechiseled adds 420 new blocks and Myths and Legends 4 new items (older packs cannot join). [ENG-123]
+
+- AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar -> AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar
+- amendments-1.21-2.3.0-neoforge.jar -> amendments-1.21-2.3.6-neoforge.jar
+- balm-neoforge-1.21.1-21.0.67.jar -> balm-neoforge-1.21.1-21.0.68.jar
+- beautify-3.7.0-neoforge+1.21.1.jar -> beautify-3.7.5-neoforge+1.21.1.jar
+- bits_n_tracks-3.0.4.jar -> bits_n_tracks-3.1.0.jar
+- CarbonConfig-Neoforge-1.21.1-2.0.3.jar -> CarbonConfig-Neoforge-1.21.1-2.1.0.jar
+- catchrate-display-neoforge-2.12.10.jar -> catchrate-display-neoforge-2.12.11.jar
+- chloride-NEOFORGE-mc1.21.1-v1.8.1.jar -> chloride-NEOFORGE-mc1.21.1-v2.0.3.jar
+- clienttweaks-neoforge-1.21.1-21.1.15.jar -> clienttweaks-neoforge-1.21.1-21.1.16.jar
+- cloth-config-15.0.140-neoforge.jar -> cloth-config-15.0.166-neoforge.jar
+- fightorflight-neoforge-0.11.3.jar -> fightorflight-neoforge-0.11.4.jar
+- MythsAndLegends-neoforge-1.9.0.jar -> MythsAndLegends-neoforge-2.0.0.jar
+- cobblenav-neoforge-2.4.3.jar -> cobblenav-neoforge-2.4.4.jar
+- rbrctai-neoforge-1.21.1-0.16.2-beta.jar -> rbrctai-neoforge-1.21.1-0.17.0-beta.jar
+- collective-1.21.1-8.88.jar -> collective-1.21.1-8.99.jar
+- colorwheel-neoforge-1.3.2+mc1.21.1.jar -> colorwheel-neoforge-1.3.3+mc1.21.1.jar
+- numismaticsutils-2.3-1.21.1.jar -> numismaticsutils-2.4-1.21.1.jar
+- pipesnphysics-3.2.1.jar -> pipesnphysics-3.3.0.jar
+- CreativeCore_NEOFORGE_v2.13.55_mc1.21.1.jar -> CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar
+- deployer-1.1.0.jar -> deployer-1.2.0.jar
+- distraction_free_recipes-neoforge-1.2.1-1.21.1.jar -> distraction_free_recipes-2.0.0+1.21.1-neoforge.jar
+- effortlessbuilding-extra-orientations-neoforge-1.21.1-1.4.0.jar -> effortlessbuilding-extra-orientations-neoforge-1.21.1-1.5.0.jar
+- entity_model_features-3.3.15-1.21-neoforge.jar -> entity_model_features-3.3.16-1.21-neoforge.jar
+- entityculling-neoforge-1.12.2-mc1.21.1.jar -> entityculling-neoforge-1.12.3-mc1.21.1.jar
+- entity_texture_features-7.2.7-1.21-neoforge.jar -> entity_texture_features-7.2.9-1.21-neoforge.jar
+- extra_gauges-2.2.0.jar -> extra_gauges-2.3.0.jar
+- fusion-1.3.16-neoforge-mc1.21.1.jar -> fusion-1.3.17-neoforge-mc1.21.1.jar
+- geckolib-neoforge-1.21.1-4.9.4.jar -> geckolib-neoforge-1.21.1-4.9.6.jar
+- immersive_paintings-neoforge-1.21.1-0.8.1.jar -> immersive_paintings-neoforge-1.21.1-0.8.2.jar
+- ItemLocks-NeoForged-1.21.1-1.3.13.jar -> ItemLocks-NeoForged-1.21.1-1.3.15.jar
+- Ixeris-4.6.11+1.21.1-neoforge.jar -> Ixeris-4.7.1+1.21.1-neoforge.jar
+- journeymap-neoforge-1.21.1-6.0.10.jar -> journeymap-neoforge-1.21.1-6.0.11.jar
+- Kiwi-1.21.1-NeoForge-15.8.7.jar -> Kiwi-1.21.1-NeoForge-15.8.9.jar
+- lambdynamiclights-4.8.11+1.21.1.jar -> lambdynamiclights-4.8.12+1.21.1.jar
+- let_it_walk-0.1.0.jar -> let_it_walk-1.0.0.jar
+- LivingWind-NeoForge-1.21.1-v1.3.8.jar -> LivingWind-NeoForge-1.21.1-v1.4.2.jar
+- 1.21.1-neoforge-1.0.jar -> lootr_break_to_loot-1.21.1-neoforge-1.1.jar
+- MapFrontiers-1.21.1-neoforge-3.0.0-beta.13.jar -> MapFrontiers-1.21.1-neoforge-3.0.0-beta.14.jar
+- midnightlib-neoforge-1.10.0+1.21.1.jar -> midnightlib-neoforge-1.10.1+1.21.1.jar
+- modernfix-neoforge-5.27.27+mc1.21.1.jar -> modernfix-neoforge-5.28.0+mc1.21.1.jar
+- moonlight-1.21.1-3.8.5-neoforge.jar -> moonlight-1.21.1-3.9.6-neoforge.jar
+- rechiseled-1.2.6-neoforge-mc1.21.jar -> rechiseled-1.3.0-neoforge-mc1.21.jar
+- rustling_leaves-neoforge-1.21.1-2.9.0.jar -> rustling_leaves-neoforge-1.21.1-2.9.3.jar
+- SignPlates-NeoForge-1.21.1-v1.2.1.jar -> SignPlates-NeoForge-1.21.1-v1.2.1.jar
+- sophisticatedbackpacks-1.21.1-3.26.23.2263.jar -> sophisticatedbackpacks-1.21.1-3.26.27.2292.jar
+- sophisticatedcore-1.21.1-1.5.44.2506.jar -> sophisticatedcore-1.21.1-1.5.49.2524.jar
+- sophisticatedstorage-1.21.1-1.6.24.2256.jar -> sophisticatedstorage-1.21.1-1.6.28.2278.jar
+- spawnanimations-v1.11.6-mc1.17-26.3.9-mod.jar -> spawnanimations-v1.11.7-mc1.17-26.4.9-mod.jar
+- supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar -> supermartijn642corelib-1.1.28-neoforge-mc1.21.jar
+- supplementaries-1.21.1-4.1.4-neoforge.jar -> supplementaries-1.21.1-4.1.6-neoforge.jar
+- the_beyond-1.0.1.jar -> the_beyond-1.0.2.jar
+- added Cobblecare-1.14.1.jar
+- added cobblemon-comes-alive-3.14.3.jar
+- added cobblemon-conveniences-0.52.0.jar
+- added cobblemon-ride-or-die-0.7.2.jar
+- added cobblemoncorrections-0.17.1+1.21.1.jar
+- added create_i_choose_you-0.13.1.jar
+- added create-subelevators-neoforge-1.21.1-1.0.0.jar
+- added Create Wooden Sails-1.21.1-1.0.jar
+- added dashpanels-2.1+neoforge1.21.1.jar
+- added escalated-1.3.2+mc.1.21.1.jar
+- added plainolpatches-4.12.4+1.21.1.jar
+- added plainsandpeaks-1.24.4.jar
+- added sable_pathfinding_compat-1.7.1.jar
+- added trainers-delight-0.14.0.jar
+- removed Cobblecare-1.12.0.jar
+- removed cobblemon-comes-alive-3.10.2.jar
+- removed cobblemon-conveniences-0.50.1.jar
+- removed cobblemon-ride-or-die-0.7.1.jar
+- removed cobblemoncorrections-0.16.1+1.21.1.jar
+- removed create_i_choose_you-0.12.1.jar
+- removed plainolpatches-4.12.1+1.21.1.jar
+- removed plainsandpeaks-1.24.3.jar
+- removed sable_pathfinding_compat-1.6.2.jar
+- removed trainers-delight-0.13.0.jar
+- removed datapack MythsAndLegends-Datapack-v1.0.5.zip
+- 3 config, script or data files changed
+
+Tickets closed since the last release:
+- CC-94: Poison types can eat bred Pokémon eggs
+- CCA-29: Villager intent/wish to battle if their team is in good condition and they ha...
+- CCA-30: Villagers should accept Cobblemon-themed gifts where reasonable. Need info on...
+- CCA-31: Villagers keep and use gifts they are given, as a player would
+- CCA-32: Gift ratings should count the villager's own wants
+- CCA-33: Fishermen use Poké Rods to catch Pokémon near water
+- CCOR-39: Config option to restrict each Battle Tower to only hosting 1 battle at a tim...
+- CCV-171: Despite being calm, my Absol is zipping around me constantly while I build. I...
+- CICY-40: The search radius scales by chunk, rather than block, as it should.
+- CICY-41: Factory Block UI unusable: redesign after the Lodge Block screen (Oracle review)
+- CICY-42: This UI doesn't look anything like the pasture block! It also prevents me fro...
+- GEN-558: Absol doesn't play walking animation while mounted. Other Pokémon may have th...
+- GEN-559: Syrup shouldn't be usable for honey coffee; there's already a syrup coffee.
+- GEN-560: Empty tag for c:crops/ginger.
+- GEN-561: Absorption icon covers up the map frontiers banner in the top right. Shift ic...
+- GEN-564: Allow ground type pokemon to eat golden carrots, not just normal ones.
+- PACK-16: Update Myths and Legends to 2.0: inspect and report
+- PNP-176: Pnp server thread index wait
+- SPC-04: Port the MCA navigation compat to MCA 7.8 (climb redirects stopped applying)
+- TD-11: Berry uses in the new food mods (sweet, balanced, dry, sour)
+
 ## 0.125.0 (2026-12-16)
 
 - Packs of hunters come about once every 10 days for an active player, by day as well. [PT-19]

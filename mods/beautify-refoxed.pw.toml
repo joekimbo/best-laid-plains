@@ -1,13 +1,13 @@
 name = "Beautify: ReFoxed"
-filename = "beautify-3.7.0-neoforge+1.21.1.jar"
+filename = "beautify-3.7.5-neoforge+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZQCyyWBM/versions/wP0QdRWU/beautify-3.7.0-neoforge%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ZQCyyWBM/versions/VXbI7rcC/beautify-3.7.5-neoforge%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "91b59fa9028b9adbfa61ada98be306c7493fe2d76032376c94250c4144776f3c3564f6121ad0c0aa0c412f2b3d0239db4261f3b317139f5b1c0cf68447b07893"
+hash = "27d9b47e82c802f2e0400d9c0f1b4d150d05d9d375deb9ff611e634e5fed1912a3d3653ccf82214ad2edf297ccc62f447ee3a614b0b2f5874e40839e0924a75d"
 
 [update]
 [update.modrinth]
 mod-id = "ZQCyyWBM"
-version = "wP0QdRWU"
+version = "VXbI7rcC"

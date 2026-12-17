@@ -1,13 +1,13 @@
 name = "Lootr ：Break to Loot"
-filename = "1.21.1-neoforge-1.0.jar"
+filename = "lootr_break_to_loot-1.21.1-neoforge-1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "795fb06ee2fae9bc768aaae8d416f5f1a30f0afe"
+hash = "1933bfb6bdb3af070c76c8ed4bd8d1104a290361"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8798847
+file-id = 9807556
 project-id = 1679930
