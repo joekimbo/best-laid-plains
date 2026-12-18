@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.128.0 (2026-12-18)
+
+- Battle Tower trainers no longer freeze a battle by choosing a Dynamax that isn't allowed. [GEN-578]
+- The camera smooths over steps while riding a Pokémon (with Smooth Steps). [GEN-577]
+
+- added cobblemon-ride-or-die-0.8.0.jar
+- added cobblemoncorrections-0.17.2+1.21.1.jar
+- removed cobblemon-ride-or-die-0.7.2.jar
+- removed cobblemoncorrections-0.17.1+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-577: Apply Smooth Steps when going up and down steps on a Cobblemon mount.
+- GEN-578: Battle Tower soft locked on first turn after selecting moves.
+
 ## 0.127.0 (2026-12-18)
 
 **Update the pack before joining: offroadstepup changed what clients need (older packs are refused at join).**
