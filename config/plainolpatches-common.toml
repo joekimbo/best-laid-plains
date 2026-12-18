@@ -232,3 +232,9 @@
 		blockedClasses = []
 		#Client only, toasts: log each toast as it is added (class, kind, mod, translation key, verdict) to help find what to block.
 		printClasses = false
+
+[sableGuard]
+	#GEN-572: window trip off until POP 4.13.2 is verified (user, 2026-12-17)
+	windowBudgetMs = 0
+	#GEN-581: no automatic physics pause until POP 5.0.0's crash-only trigger (user, 2026-12-18)
+	enabled = false

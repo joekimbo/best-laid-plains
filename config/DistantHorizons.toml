@@ -1,4 +1,4 @@
-_version = 5
+_version = 6
 
 [client]
 	#
@@ -339,6 +339,30 @@ _version = 5
 				# 
 				# Changes require a restart.
 				blocksAlwaysRasterizeTextureCsv = "minecraft:beacon"
+
+			[client.advanced.graphics.model]
+				#
+				# If true nearby LODs will render blocks with their real shape 
+				# instead of full cubes. 
+				# If false all LODs render as full cubes. 
+				#  
+				# Only applies to the highest detail LODs.
+				enableBlockModels = true
+				#
+				# If true blocks without collision (plants, flowers) 
+				# also render with their block model. 
+				#  
+				# Turned off when LOD block models are turned off.
+				enableNonCollidingBlockModels = true
+				#
+				# A comma separated list of block resource locations 
+				# that DH won't render with their model. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:oak_fence,stairs" 
+				# 
+				# Changes require a restart.
+				blocksDontRenderModelCsv = ""
 
 			[client.advanced.graphics.noiseTexture]
 				#

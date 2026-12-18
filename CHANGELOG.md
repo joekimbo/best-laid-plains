@@ -1,5 +1,51 @@
 # Best Laid Plains: changelog
 
+## 0.127.0 (2026-12-18)
+
+**Update the pack before joining: offroadstepup changed what clients need (older packs are refused at join).**
+- Small rocky outcrops show where an ore deposit comes near the ground, with loose float lying downhill. [CP-21]
+- Gold and silver placers: suspicious gravel in river banks and beds below a deposit. [CP-21]
+- The Sample Scanner Ponder shows an energy source instead of a copper block. [CP-22]
+- A modified client can no longer give itself items through Dashpanels. [GEN-565]
+- The Supplementaries faucet error is gone from the log. [GEN-560]
+- Plainsight no longer holds the logout spot loaded after you leave. [PSI-05]
+- Distant Horizons updated: far terrain stops until you update the pack. [PACK-18]
+- Abyss Balls are stronger the deeper you go, and better on Dark types. [CCV-175]
+- EV-lowering berries now raise friendship by the EVs they remove. [CCV-176]
+- The faded coordinates above the health bar are gone. [GEN-573]
+- Raid stat bars clear for nicknamed Pokémon when the boss resets them. [CRR-103]
+- Changing your raid lead after pressing Ready now counts. [GEN-582]
+- Sable physics no longer pauses itself under ordinary load. [GEN-572]
+- Create Offroad: Narrow Roads added. [PACK-19]
+
+- DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar -> DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
+- added Cobblecare-1.14.2.jar
+- added cobblemon-conveniences-0.54.0.jar
+- added cobblemonraidrevolution-neoforge-0.35.3.jar
+- added offroadstepup-0.5.1.jar
+- added create_prospecting-0.17.2-mc1.21.1-neoforge.jar
+- added plainolpatches-4.13.2+1.21.1.jar
+- added plainsight-0.13.0.jar
+- removed Cobblecare-1.14.1.jar
+- removed cobblemon-conveniences-0.52.0.jar
+- removed cobblemonraidrevolution-neoforge-0.35.0.jar
+- removed create_prospecting-0.15.0-mc1.21.1-neoforge.jar
+- removed plainolpatches-4.12.4+1.21.1.jar
+- removed plainsight-0.11.0.jar
+- 3 config, script or data files changed
+
+Tickets closed since the last release:
+- CCV-173: These Lodge Pokémon appear to have dynamaxed permanently for no reason. They'...
+- CCV-175: Abyss Ball seems weak. I'm 100 below sea level, but I'm only getting a 1.5x c...
+- CCV-176: Using the Hondew Berry on my Absol, it lowered my EVs as expected but didn't...
+- CRR-103: It says my stat changes were removed, but they still appear in the Battle Ext...
+- GEN-565: Dashpanels: modified clients can set their own inventory slots
+- GEN-567: The item is offcentered for some reason.
+- GEN-568: Mega Showdown never reverts dynamax for non-player battle actors
+- GEN-569: Macaw's Lights wall lamp has no model for Dye Depot's 16 extra dye colours
+- GEN-572: Sable physics paused on Stickbun by the window guard under ordinary load
+- GEN-582: Raid battle begins with non-selected mon entering. I'm pretty sure, at least.
+
 ## 0.126.0 (2026-12-17)
 
 **Update the pack before joining: amendments, bits_n_tracks, create_i_choose_you, create_wooden_sails, dashpanels, escalated, extra_gauges, let_it_walk, livingwind, sophisticatedbackpacks, sophisticatedcore, sophisticatedstorage, subelevators, supplementaries, the_beyond changed what clients need (older packs are refused at join).**

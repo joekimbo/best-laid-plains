@@ -6,8 +6,7 @@ hash = "d86beab1176c367beeed3b8fb8a2a8dfbd8a1db7293f067c01bc38c73020e398"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "33ae1ace266948fcf43cbd835256ecb0ee4bb415b8c7bccb38904b17be2de7e5"
-preserve = true
+hash = "afbaeccdff97138ae8d7059d4d204c790527524452b1f310109560e4f0528dcb"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -506,8 +505,7 @@ preserve = true
 
 [[files]]
 file = "config/chloride-client.toml"
-hash = "40e398b5361756ed4fbfcbcda8d6f4019a297a97481c185abb3ae6eeefe6a2db"
-preserve = true
+hash = "df862ee61ced0d5eb8276708dffb3905365a09a9ff15d0736925477d1023b1e1"
 
 [[files]]
 file = "config/citadel-common.toml"
@@ -2555,7 +2553,7 @@ preserve = true
 
 [[files]]
 file = "config/plainolpatches-common.toml"
-hash = "5017ec3561feaeeb00fdc0262d133712d8b5df1429a1dd84332df84cc436fc0c"
+hash = "baec231d1b5e81e60c2bbbab5ffe2cf0d4887b946c8c155dee956a23e3f585c0"
 
 [[files]]
 file = "config/plainolpatches-logfilter.txt"
@@ -6502,8 +6500,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-14-1.pw.toml"
-hash = "ae6932b2fbce8b4a01ae54a5a59215436ae353110c34547b4b21c2eb1467f59a"
+file = "mods/cobblecare-1-14-2.pw.toml"
+hash = "9335eae6e2d52c105438ec859962b53c8ae8c9ce46a489e6eca5979d43686d42"
 metafile = true
 
 [[files]]
@@ -6532,8 +6530,8 @@ hash = "fcbfc7b7734085761b013ddc1f99d2bf540f1f4934062751fc25a99d88a05a97"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-52-0.pw.toml"
-hash = "47d31440336a6b2e4f247131467c740563b9749978c2b03764305cd6f213d9c0"
+file = "mods/cobblemon-conveniences-0-54-0.pw.toml"
+hash = "fbaf82404b978ceb3ffb25893572344d31abe0bc833743d517d924dcac97bb05"
 metafile = true
 
 [[files]]
@@ -6622,8 +6620,8 @@ hash = "bae45ca466d36e9f3f29b35167d3b782d0a318a572510fda6117f3773098e15c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-35-0.pw.toml"
-hash = "6c7122adcf750dca284173d552fbe70f55e2e1f88efaed3d86ed3d04f1b75c77"
+file = "mods/cobblemonraidrevolution-neoforge-0-35-3.pw.toml"
+hash = "78afa44003276350c88092bb2f9f866af3161982d5608baa584e3b1eb292986e"
 metafile = true
 
 [[files]]
@@ -6882,6 +6880,11 @@ hash = "29379fa84ebabb8259f464d0fecde16a5b3bc787da161916b7ed886d6a9a6859"
 metafile = true
 
 [[files]]
+file = "mods/create-offroad-narrow-roads.pw.toml"
+hash = "06688ebcb4d11f3dd8e3805e5207ac6e0a78bbafa880fb0f1ab76f251cf8bbd5"
+metafile = true
+
+[[files]]
 file = "mods/create-oxidation.pw.toml"
 hash = "64ef59933d5a1f64cb65fbfa1e30212b1db87436d9f9309521e8002c6f1b6626"
 metafile = true
@@ -6902,8 +6905,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-15-0-mc1-21-1-neoforge.pw.toml"
-hash = "7ebfe22d5aca70051ea309f7a18cb14b77749692965427de8745e86acd14e0d7"
+file = "mods/create-prospecting-0-17-2-mc1-21-1-neoforge.pw.toml"
+hash = "0d22d877f2562413d65004b30809cf4c885e9600a73be9c4638d054fe6ac115a"
 metafile = true
 
 [[files]]
@@ -7053,7 +7056,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
@@ -7797,8 +7800,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-12-4-1-21-1.pw.toml"
-hash = "cf6e974907b55b5b82469e6f23e190ea981d6a718a94c999adf25ee2a8f6b0d1"
+file = "mods/plainolpatches-4-13-2-1-21-1.pw.toml"
+hash = "90f185b597da83f139ddfacf014bcb79d06d9cad2bf71164e1d54732e2460201"
 metafile = true
 
 [[files]]
@@ -7812,8 +7815,8 @@ hash = "3da1f0ff6f5e518dd2287660891785f3eaa71b2a56cca9d69fb24e9e95e33d93"
 metafile = true
 
 [[files]]
-file = "mods/plainsight-0-11-0.pw.toml"
-hash = "69f9094fa74a067923bdd577780e5c4a5aa6a256f2802bc5dca62a08d12cec79"
+file = "mods/plainsight-0-13-0.pw.toml"
+hash = "5cf84fe8e946ecc5a67bd6b3f5e9aa62e4174ba019506cd35faf64678bc7edb2"
 metafile = true
 
 [[files]]
