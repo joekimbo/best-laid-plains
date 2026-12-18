@@ -438,6 +438,10 @@ file = "config/bountiful/bountiful.json"
 hash = "62850bd2d4ce6f6bedd1444ae42d258ef66e7300e11afdd41ff46167258a2890"
 
 [[files]]
+file = "config/bountifulfares-common.toml"
+hash = "6d71c271d07a6b6f2b80bfccea98c84957941cb12489286ec43c1fc9bc12e55f"
+
+[[files]]
 file = "config/break_my_fall-common.toml"
 hash = "14e82be0d16b73834e9d0bfcf2c809c885379f6b37697d62e391b1532322791c"
 
@@ -1480,6 +1484,10 @@ hash = "35a9853d167a32e93bbb829c1054454b065bf985c7148bb85e61ea065c8b42f7"
 [[files]]
 file = "config/dramaticdoors-startup.toml"
 hash = "ee4c4f849b571ddce8328359c809d74fe83b341607a10be55d0faa3fb90289b4"
+
+[[files]]
+file = "config/dtbountiful-common.toml"
+hash = "a02997733500125cc7d6897d86421be5b056931ebc45bc2ad727f6fac5bec8ed"
 
 [[files]]
 file = "config/dtcobblemon-common.toml"
@@ -2555,7 +2563,7 @@ preserve = true
 
 [[files]]
 file = "config/plainolpatches-common.toml"
-hash = "baec231d1b5e81e60c2bbbab5ffe2cf0d4887b946c8c155dee956a23e3f585c0"
+hash = "e960fa9884ab9ff7fd0d8449dd811a4ce593a175a9b44f9300437910f2c352fd"
 
 [[files]]
 file = "config/plainolpatches-logfilter.txt"
@@ -6402,6 +6410,11 @@ hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
 
 [[files]]
+file = "mods/bountiful-fares.pw.toml"
+hash = "0d5d97c1094ee34741f345d597907af2f85b1a38bdb91836c1ea4d1f8a6bc303"
+metafile = true
+
+[[files]]
 file = "mods/bountiful.pw.toml"
 hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
@@ -6622,8 +6635,8 @@ hash = "4b89fba55f513bfc88963f2d7d271f534095731f6067db2a4fbbdda9cf4bcc7c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-35-3.pw.toml"
-hash = "78afa44003276350c88092bb2f9f866af3161982d5608baa584e3b1eb292986e"
+file = "mods/cobblemonraidrevolution-neoforge-0-36-5.pw.toml"
+hash = "6254449c17c49f9b371a0cc5eb6e583e9ec4de5fb2939b5e877d50988f9da9f8"
 metafile = true
 
 [[files]]
@@ -6712,8 +6725,8 @@ hash = "4de667b707480a03017d4a04afca7adaf996935d96b939295f3a94878e460fbd"
 metafile = true
 
 [[files]]
-file = "mods/cozy-home-forge-neoforge-port.pw.toml"
-hash = "bebf0ff9bff491d501024d0500139e3ed4242cf70062ce300d58495240524918"
+file = "mods/cozy-home-enhanced.pw.toml"
+hash = "6a057d423536f5d5d2befb71430164d8873da0c906e13fed02e37893adb6cfeb"
 metafile = true
 
 [[files]]
@@ -7017,11 +7030,6 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
-file = "mods/dashpanels.pw.toml"
-hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
-metafile = true
-
-[[files]]
 file = "mods/data-anchor.pw.toml"
 hash = "d025359648bc99d4eec57a159fe07ba3638c519a7b568b414041fe15fb196066"
 metafile = true
@@ -7039,6 +7047,11 @@ metafile = true
 [[files]]
 file = "mods/delight-lib.pw.toml"
 hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
+metafile = true
+
+[[files]]
+file = "mods/delightful-fares.pw.toml"
+hash = "32c123cce048c33a68e00f2861c19b620d1291c417efb286efae747f126a42a1"
 metafile = true
 
 [[files]]
@@ -7069,6 +7082,11 @@ metafile = true
 [[files]]
 file = "mods/distraction-free-recipes.pw.toml"
 hash = "925c4770b4707327808b70b4dad5de1e3aff6a5ef7bdc8dec91d6c1456ef79bc"
+metafile = true
+
+[[files]]
+file = "mods/dtbountiful-0-2-0.pw.toml"
+hash = "e081d9cb60639761ab69879e9cff2c1d63956536f4ae08b2b8a524f5df3e3a92"
 metafile = true
 
 [[files]]
@@ -7282,8 +7300,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-6-6-1-21-1.pw.toml"
-hash = "4f96e643fb085b1855910c16486bbe79a0bb3f4803a117dc2bf76fa7df5fe934"
+file = "mods/framedoctor-0-7-0-1-21-1.pw.toml"
+hash = "3c9a26ae00181bb4ece850ee8de5f6c1b9335d760acebf58095fba0ad21579db"
 metafile = true
 
 [[files]]
@@ -7474,11 +7492,6 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
-metafile = true
-
-[[files]]
-file = "mods/let-it-walk.pw.toml"
-hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
 metafile = true
 
 [[files]]
@@ -7712,6 +7725,11 @@ hash = "1a111c848bcc43d325943becb6f5a975240413da78469f7b5b09079d781b2bef"
 metafile = true
 
 [[files]]
+file = "mods/nexuslib.pw.toml"
+hash = "0a29f120d7f9b6789464da247d539252fd4c0a95abd8a1797f20b4608454128b"
+metafile = true
+
+[[files]]
 file = "mods/no-mob-farms.pw.toml"
 hash = "76e79a6e34f2ae55f447e470bbd290bc561e515c668115b7223b8d09228ca216"
 metafile = true
@@ -7802,8 +7820,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-4-13-2-1-21-1.pw.toml"
-hash = "90f185b597da83f139ddfacf014bcb79d06d9cad2bf71164e1d54732e2460201"
+file = "mods/plainolpatches-5-0-0-1-21-1.pw.toml"
+hash = "bc9a44019d01dbfcd844f949d2231308c23a09eb463d4ce9db3c4f7c5d3f0fe8"
 metafile = true
 
 [[files]]
@@ -8102,8 +8120,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-5-0-1-21-1.pw.toml"
-hash = "85f873468c30c9b70097346901a61231e0eaa39b9e7e8f263cb6952e39315829"
+file = "mods/structuresrestructured-0-5-1-1-21-1.pw.toml"
+hash = "bb266b94cc4cd519911b32071fff566ddbc41765665253aad682faa45940418e"
 metafile = true
 
 [[files]]

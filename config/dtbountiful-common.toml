@@ -1,0 +1,2 @@
+#Plant fruit-tree saplings in newly loaded chunks (once per chunk). Off until the pack admin turns it on.
+lazy_seeding = true

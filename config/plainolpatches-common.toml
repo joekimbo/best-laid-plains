@@ -234,7 +234,5 @@
 		printClasses = false
 
 [sableGuard]
-	#GEN-572: window trip off until POP 4.13.2 is verified (user, 2026-12-17)
-	windowBudgetMs = 0
-	#GEN-581: no automatic physics pause until POP 5.0.0's crash-only trigger (user, 2026-12-18)
-	enabled = false
+	#GEN-581 (POP 5.0.0): pause physics only when the server is halfway to the watchdog limit and Sable uses most of the tick (user, 2026-12-18)
+	enabled = true

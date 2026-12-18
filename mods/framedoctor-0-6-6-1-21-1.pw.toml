@@ -1,8 +1,0 @@
-name = "framedoctor-0.6.6+1.21.1"
-filename = "framedoctor-0.6.6+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/framedoctor-0.6.6%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "4f622841d28610cb93bd12988c569156d352e78a1ca89539dbf87bb2933726abf8c5766e8f4770aff1692e738f8ca8f3d5e32f43046323bca6e07ff7517a9d93"

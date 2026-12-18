@@ -1,5 +1,50 @@
 # Best Laid Plains: changelog
 
+## 0.129.0 (2026-12-18)
+
+**Update the pack before joining: amendments, appledog, arts_and_crafts, bountifulfares, dashpanels, delightful_fares, let_it_walk, nexuslib, trainers_delight changed what clients need (older packs are refused at join).**
+- Raids keep a full record of every battle, so raid bug reports can be checked exactly. [CRR-115]
+- Players who join a raid after the battle starts get the reward pouch but no catch. [CRR-111]
+- Each raider's Pokémon is now sent out in front of its own trainer. [CRR-112]
+- A raid boss that goes Dynamax now shows the Dynamax glow. [CRR-114]
+- New server option: phase effects can cost the raid boss its turn (off by default). [CRR-113]
+- Felling a large Dynamic Tree no longer drops the frame rate. [DR-80]
+- Cozy Home glass lamps of the same colour stack again. [GEN-574]
+- Sleeping in winter wakes you at the seasonal sunrise. [GEN-571]
+- Sable physics only pauses when the server is close to crashing. [GEN-581]
+- Effortless Building's ghost preview shows with shaders on. [SRS-18]
+- Let it Walk and Dashpanels are removed; walker parts disappear, the rest of a build stays. [PACK-20]
+- New: Bountiful Fares and Delightful Fares; their fruit trees grow as Dynamic Trees and are slowly planted into the existing world. [PACK-10]
+
+- added bountifulfares-neoforge-1.21.1-3.0.13.jar
+- added cobblemonraidrevolution-neoforge-0.36.5.jar
+- added CozyHome-NeoForge-1.21.1-v1.1.1.jar
+- added delightful_fares-1.1.3-neoforge-1.21.1.jar
+- added dtbountiful-0.2.0.jar
+- added framedoctor-0.7.0+1.21.1.jar
+- added nexuslib-neoforge-1.21.1-1.2.2.jar
+- added plainolpatches-5.0.0+1.21.1.jar
+- added structuresrestructured-0.5.1+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.35.3.jar
+- removed CozyHome-NeoForge-1.21.1-v1.1.1.jar
+- removed dashpanels-2.1+neoforge1.21.1.jar
+- removed framedoctor-0.6.6+1.21.1.jar
+- removed let_it_walk-1.0.0.jar
+- removed plainolpatches-4.13.2+1.21.1.jar
+- removed structuresrestructured-0.5.0+1.21.1.jar
+- 3 config, script or data files changed
+
+Tickets closed since the last release:
+- CRR-111: Spectators shouldn't be able to catch raid Pokémon, but Tsungi just did.
+- CRR-112: All the Pokémon in the raid are released at the first person who readied up r...
+- CRR-113: Roar phase effect shouldn't give the raid boss a free move.
+- CRR-114: Dynamax VFX should show up, but they didn't.
+- CRR-115: Log everything in a raid (one complete record per raid)
+- DR-80: RIDICULOUS lag when cutting down large trees.
+- GEN-574: These two types of glass lamps aren't stackable for some reason though they l...
+- GEN-581: POP's Sable guard pauses physics only to avert a server crash
+- SRS-18: Effortless Building sometimes shows previews of where and in what orientation...
+
 ## 0.128.0 (2026-12-18)
 
 - Battle Tower trainers no longer freeze a battle by choosing a Dynamax that isn't allowed. [GEN-578]
