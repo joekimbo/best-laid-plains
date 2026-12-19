@@ -1,0 +1,24 @@
+{
+  "category": "complex_dishes",
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "tag": "c:mushrooms"
+    },
+    {
+      "tag": "c:flour"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "cobblemon:poke_bait"
+  },
+  "seasoningProcessors": [
+    "spawn_bait",
+    "food_colour"
+  ],
+  "seasoningTag": "cobblemon:recipe_filters/bait_seasoning",
+  "type": "cobblemon:cooking_pot_shapeless"
+}

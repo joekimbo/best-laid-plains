@@ -1881,8 +1881,7 @@ hash = "ecf60dc23a9ed6f6a4b496450dee53c35687e2d79808af01dfec49d50f152d28"
 
 [[files]]
 file = "config/hoarfrost-client.toml"
-hash = "2d4a0b497cf5c41a4d65958eb90b8c3cafd857b7b8f260b176660d1a72eecd7d"
-preserve = true
+hash = "f7d653a396dfc294c00839d183d9d554e9f8be6e72b299a0cff620ecc3cd5844"
 
 [[files]]
 file = "config/hoarfrost-server.toml"
@@ -3565,12 +3564,48 @@ file = "kubejs/config/web_server.json"
 hash = "c13a8b046d3268fc24308bf069511ddeb374adde76e975c45776daf276e74f02"
 
 [[files]]
+file = "kubejs/data/bountifulfares/recipe/flour_from_maize_milling.json"
+hash = "123c5a56b9233d307da952131d577dcdce7f9bf85de8ed9a7f169b3abc01b681"
+
+[[files]]
+file = "kubejs/data/bountifulfares/recipe/flour_from_wheat_milling.json"
+hash = "f0d9b9bd338c6f4d74cb1eac109a167af0e5902cbbefe0557400607957cb6652"
+
+[[files]]
+file = "kubejs/data/brewinandchewin/recipe/pizza_from_wheat.json"
+hash = "6f6da827f642f8f0b81dc836a7ac10e42ce8c578cee72fcf2d12a5dcaed7c6d6"
+
+[[files]]
 file = "kubejs/data/burnt/tags/block/burnt_leaves_stick.json"
 hash = "9d72bbdff51dee90398f61d50be4ef35fb6dedf6d2dc3beb0f91209dc483cdd9"
 
 [[files]]
 file = "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
 hash = "d0933bbe69b72ed1597bc6913d15678a70fc33534161f2798ea77844bfed46e3"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/big_malasada.json"
+hash = "646183eaecb0d59324e1ca5f5026eff43619cf0ecbf20416325b55ce2dec7b95"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/cake_in_campfire_pot.json"
+hash = "2d05deda6404e074c6d359a81a07ac280b8b6f15576e12d4eb86e6c60ad7214e"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/casteliacone.json"
+hash = "e40fc6839ffacba7f1d461a5f5c58552a6a4437b081f633b52e42e10b6b4b975"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/lumiose_galette.json"
+hash = "73e667139b4f9a6849cf82057bdab1bbd730285559110a2c6c17d3ee75dff0ca"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/poke_bait.json"
+hash = "93f85dee345aa319e87229a5fef0161304d63855ff716f02fb050408bc75e1fe"
+
+[[files]]
+file = "kubejs/data/cobblemon/recipe/campfire_pot/rage_candy_bar.json"
+hash = "52854e6d6e1abc3068069b80a863fa5718c7ebf2170f863fe0e519a535ad4208"
 
 [[files]]
 file = "kubejs/data/cobblemon/spawn_detail_presets/flowers.json"
@@ -4067,6 +4102,10 @@ hash = "ddc3d0dd56b604d914bedbf2f985a2f0b5f7374eac79aad668a8a2cfd7cc154c"
 [[files]]
 file = "kubejs/data/culturaldelights/neoforge/biome_modifier/add_tree_lemon.json"
 hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
+
+[[files]]
+file = "kubejs/data/culturaldelights/recipe/cooking/raw_pasta.json"
+hash = "c0a3bf66cb679713d52ad55a1c6fb1fe647afd7203df41abcaaee8c83586dc7a"
 
 [[files]]
 file = "kubejs/data/deco_storage/recipe/barrel_with_raw_zinc_undo_recipe.json"
@@ -5053,6 +5092,30 @@ file = "kubejs/data/eyecrushing/recipe/eyes/blossom_eye.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "kubejs/data/farmersdelight/recipe/apple_pie.json"
+hash = "3c128d73018c84ce1b1cb0d4703e1b309854af82553c6c1e4d11908d7e1be83d"
+
+[[files]]
+file = "kubejs/data/farmersdelight/recipe/bread_from_wheat.json"
+hash = "72099a5ebc8bf74eba6c8d6ef0f242babed4d8a0a8921af9d856b56f68a67683"
+
+[[files]]
+file = "kubejs/data/farmersdelight/recipe/cake_from_wheat.json"
+hash = "d74f0e012df33219c08a68375d98330c00f12ea1329cae2e2dd98928cbba200f"
+
+[[files]]
+file = "kubejs/data/farmersdelight/recipe/cookies_from_wheat.json"
+hash = "5261f3eb167607ef5482ab8fb5ecd3c326820fe5e57dc925c52c6e191cfa71f0"
+
+[[files]]
+file = "kubejs/data/farmersdelight/recipe/honey_cookies_from_wheat.json"
+hash = "e60ae1252e8a17a90a38c6506ea6efed0bdb5ce29c0362a3fbe7ad14b519dd90"
+
+[[files]]
+file = "kubejs/data/farmersdelight/recipe/sweet_berry_cookies_from_wheat.json"
+hash = "ca85369a722965ae2535715672ea5d2ad4993619c891982fb183b350e3c6ebd6"
+
+[[files]]
 file = "kubejs/data/ic2/tags/item/spawn_wiki.json"
 hash = "d42c8b8f3af739bbcca756ec64c66a67940dc96c290094e5dfbb60780ab47d16"
 
@@ -5093,6 +5156,26 @@ file = "kubejs/data/minecraft/recipe/beetroot_soup.json"
 hash = "b3ce4c9e5163a189a5c9cde6a75c5102247525717d6352f8c2dbbbcce600f424"
 
 [[files]]
+file = "kubejs/data/minecraft/recipe/bone_meal_from_bone_milling.json"
+hash = "6418339d35a76bb3ae1f8285caee42f4d668593c5a8c8fe8d45e3785a109e3a6"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/coal_from_coal_ore_milling.json"
+hash = "3e9b96c8fc851daa71264144d569848a522d523ea4eb9307d31f7608447d9266"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/diamond_from_diamond_ore_milling.json"
+hash = "825c014bc5cec8a9d56b0ed155acc00f023fba0f3602b59cae39a736234997ee"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/emerald_from_deepslate_emerald_ore_milling.json"
+hash = "a66d87ff463cabee0bf692155d047dda686e493b9c5515baf76f5b640e5683f8"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/emerald_from_emerald_ore_milling.json"
+hash = "53e50a04a91a23566bcdc2ca256d265287068aac519b29ba21999b06924c4aeb"
+
+[[files]]
 file = "kubejs/data/minecraft/recipe/fermented_spider_eye.json"
 hash = "8f8d342df4c846a6036e3080973d6086414832bc82a667096411a9eadad329d7"
 
@@ -5101,12 +5184,32 @@ file = "kubejs/data/minecraft/recipe/mushroom_stew.json"
 hash = "da829ebcf559b29585c6185977b65d30a2e2dd299de788dbeb5b922223cfcfc1"
 
 [[files]]
+file = "kubejs/data/minecraft/recipe/quartz_from_nether_quartz_ore_milling.json"
+hash = "1e74af7433deb26b869bfaabd7063d62d3b44dd5094f9e6cdc17afac9b28e776"
+
+[[files]]
 file = "kubejs/data/minecraft/recipe/rabbit_stew_from_brown_mushroom.json"
 hash = "6dff2e3d12fc872eee28565daf85dff461eca372ce55006435d04579e04b38d9"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/rabbit_stew_from_red_mushroom.json"
 hash = "cff48b805e3dc78abef1b81db09082c9f500c6bae5631d0c3770f9900fe48efc"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/raw_copper_from_copper_ore_milling.json"
+hash = "1e0de903aa1c51772cfccd9b52ac0673de32311568a3e434655a79f7dff1b875"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/raw_gold_from_gold_ore_milling.json"
+hash = "6bb5d092647c56a2582b0a79b25fab07160b1cc97a9c00d5d2ed8fdf762dbc07"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/raw_iron_from_iron_ore_milling.json"
+hash = "467b432684ba05bdd631c3ecbb0b75c240430bae40df0d192a0c2045ea3bb772"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/redstone_from_redstone_ore_milling.json"
+hash = "272a2be445ecfff23163aca9719ca5660389db9bff9269dd89d90e4732ab6de2"
 
 [[files]]
 file = "kubejs/data/neoforge/data_maps/item/compostables.json"
@@ -6217,6 +6320,10 @@ file = "kubejs/data/railways/loot_table/blocks/track_twilightforest_twilight_oak
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/batter.json"
+hash = "5272e4759db30547483aea9d7125f3d74af523953a4f02bc166c6018158926c6"
+
+[[files]]
 file = "kubejs/data/spawnanimations/function/internal/entity/ehs/pehkui/check_installed.mcfunction"
 hash = "b0fdf3b3de4c1c7adbb251f6065074958c1ad1865ef5c5614f4347086a9ed1d3"
 
@@ -6249,6 +6356,30 @@ file = "kubejs/data/surfacesamples/loot_table/blocks/test_sample.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
+file = "kubejs/data/tomtaru/recipe/campfire_cooking/fried_hoglin_chop_in_campfire_pot.json"
+hash = "f55698ee6cf2c2b9569667e0988cd27a8adbe293b64a3c081d103902edc99209"
+
+[[files]]
+file = "kubejs/data/tomtaru/recipe/cooking_pot/big_malasada_in_cooking_pot.json"
+hash = "d0b6dd964cb8fed79b5b9e67b0d76315f0044c385678d42f0c3e9e2e1a4c19aa"
+
+[[files]]
+file = "kubejs/data/tomtaru/recipe/cooking_pot/casteliacone_in_cooking_pot.json"
+hash = "4199010221eb54da891c7f91bb6eed9b86f48dff6922d331cb1121a2fd19a876"
+
+[[files]]
+file = "kubejs/data/tomtaru/recipe/cooking_pot/lumiose_galette_in_cooking_pot.json"
+hash = "8c8205bee601cfcf3fa2736e881a3973bbd0f1b2b547b1245ea3589b9051ec41"
+
+[[files]]
+file = "kubejs/data/tomtaru/recipe/cooking_pot/medicine/carbos_in_cooking_pot.json"
+hash = "6ac44a31aed0fa31a95047e812afc83b3190e7d80b0f334e8e2a0814e9abb422"
+
+[[files]]
+file = "kubejs/data/tomtaru/recipe/cooking_pot/rage_candy_bar_in_cooking_pot.json"
+hash = "d822c01b21f5af7f82e1fed41e837c0e5f69466d7ce9c4ac55dde254b43e98de"
+
+[[files]]
 file = "kubejs/server_scripts/apricorn_replace.js"
 hash = "778d769b770f329c1fe6e7c0f526f08fa6c64f38755b9d7564b31accc1a0d35b"
 
@@ -6258,7 +6389,7 @@ hash = "66f0654ded790df908f35573077c456f74c0f67228c8f5af886c77d7e1584807"
 
 [[files]]
 file = "kubejs/server_scripts/flour_unify.js"
-hash = "0222726712f7164166d6582ddaf006d88cecaa62eeb6cb7cb2cd2570a9db6e62"
+hash = "473fb616373fb3fdf3ed6aab525ad9671b48588f301cdebff2d3677e4e5428b3"
 
 [[files]]
 file = "kubejs/startup_scripts/delights_hide.js"

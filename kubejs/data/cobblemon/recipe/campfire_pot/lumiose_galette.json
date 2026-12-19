@@ -1,0 +1,24 @@
+{
+  "category": "foods",
+  "ingredients": [
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "c:drinks/milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "cobblemon:lumiose_galette"
+  },
+  "seasoningProcessors": [],
+  "seasoningTag": "cobblemon:empty",
+  "type": "cobblemon:cooking_pot_shapeless"
+}

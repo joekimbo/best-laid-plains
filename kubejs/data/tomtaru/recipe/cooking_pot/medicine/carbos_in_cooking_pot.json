@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "c:flour"
+    },
+    {
+      "item": "cobblemon:tamato_berry"
+    },
+    {
+      "item": "cobblemon:tamato_berry"
+    },
+    {
+      "item": "cobblemon:green_mint_leaf"
+    },
+    {
+      "item": "cobblemon:green_mint_leaf"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "container": {
+    "id": "cobblemon:medicinal_brew"
+  },
+  "result": {
+    "id": "cobblemon:carbos",
+    "count": 3
+  }
+}

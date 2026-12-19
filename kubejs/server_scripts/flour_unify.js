@@ -38,10 +38,17 @@ ServerEvents.recipes(event => {
     event.replaceOutput({}, d, CANON)
     event.replaceInput({}, d, '#c:flour')
   })
+  // GEN-526/GEN-585: replaceInput only reaches recipe types KubeJS has a schema for (crafting, Create). The pot and oven types
+  // (cobblemon:cooking_pot*, farmersdelight:cooking, culturaldelights:baking) return false here and are overridden as data files in
+  // kubejs/data/<namespace>/recipe/ instead; the log names the ids this loop could not reach so the two lists can be compared.
+  let missed = []
+  // replaceInput returns nothing; a recipe it changed reports hasChanged(), so count those.
   FOOD.forEach(id => {
     event.replaceInput({ id: id }, 'minecraft:wheat', '#c:flour')
     event.replaceInput({ id: id }, '#c:crops/wheat', '#c:flour')
-    n++
+    let hit = false
+    event.forEachRecipe({ id: id }, r => { if (r.hasChanged()) hit = true })
+    if (hit) n++; else missed.push(id)
   })
-  console.info('flour_unify: strict flour applied to ' + n + ' recipe ids; duplicates ' + DUPES.join(', ') + ' -> ' + CANON)
+  console.info('flour_unify: strict flour replaced in ' + n + ' of ' + FOOD.length + ' listed recipes by script; ' + missed.length + ' left to data overrides or already flour: ' + missed.join(', ') + '; duplicates ' + DUPES.join(', ') + ' -> ' + CANON)
 })

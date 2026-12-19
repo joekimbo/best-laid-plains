@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.130.1 (2026-12-19)
+
+- Hoarfrost no longer draws snow cover meshes on blocks; snowstorms, drifts and winter ground stay. [GEN-233]
+- Campfire pot, cooking pot and oven recipes now use flour instead of raw wheat too. [GEN-585]
+- Bountiful's gristmill yields less than Create's mills now (flour, bone meal and ores). [GEN-593]
+
+- 35 config, script or data files changed
+
 ## 0.130.0 (2026-12-18)
 
 - The raid lobby's Leave button now reads Spectate, and Join line reads Join; the hints are gone. [CRR-110]
