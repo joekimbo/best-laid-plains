@@ -1,8 +1,0 @@
-name = "dynamicroots-0.67.1"
-filename = "dynamicroots-0.67.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/dynamicroots-0.67.1.jar"
-hash-format = "sha512"
-hash = "eebebc2ed23914375b8222f855e3524ce47f4ee3ad3f580781d7c83bcd602076a6989291dc5ed81685b3376f6d5f448f28788d625d98fd037f7ed652a18938a4"

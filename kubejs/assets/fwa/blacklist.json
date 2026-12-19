@@ -1,0 +1,29 @@
+{
+  "mods": [],
+  "blocks": [
+    "mcwdoors:acacia_japanese_door",
+    "mcwdoors:acacia_japanese2_door",
+    "mcwdoors:bamboo_japanese_door",
+    "mcwdoors:bamboo_japanese2_door",
+    "mcwdoors:birch_japanese_door",
+    "mcwdoors:birch_japanese2_door",
+    "mcwdoors:cherry_japanese_door",
+    "mcwdoors:cherry_japanese2_door",
+    "mcwdoors:crimson_japanese_door",
+    "mcwdoors:crimson_japanese2_door",
+    "mcwdoors:dark_oak_japanese_door",
+    "mcwdoors:dark_oak_japanese2_door",
+    "mcwdoors:jungle_japanese_door",
+    "mcwdoors:jungle_japanese2_door",
+    "mcwdoors:mangrove_japanese_door",
+    "mcwdoors:mangrove_japanese2_door",
+    "mcwdoors:oak_japanese_door",
+    "mcwdoors:oak_japanese2_door",
+    "mcwdoors:spruce_japanese_door",
+    "mcwdoors:spruce_japanese2_door",
+    "mcwdoors:warped_japanese_door",
+    "mcwdoors:warped_japanese2_door",
+    "mcwdoors:jail_door",
+    "mcwdoors:sliding_glass_door"
+  ]
+}

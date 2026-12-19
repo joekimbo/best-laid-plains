@@ -1,5 +1,33 @@
 # Best Laid Plains: changelog
 
+## 0.131.0 (2026-12-19)
+
+- Copycats and other blocks you place no longer stay invisible when their look arrives late. [GEN-517]
+- The Randomizer tells you when none of its blocks are in your inventory. [GEN-592]
+- Copper in copycats now oxidizes like copper blocks; honeycomb waxes it, an axe scrapes it. [GEN-595]
+- Floors under roofs no longer look snowy in winter. [GEN-584]
+- Shoji and other sliding doors open and close without the odd swing. [GEN-591]
+- Tall spruces keep their full crown, ending in a leafy point instead of a flat top. [DR-38]
+- Lodge Pokémon stuck at Dynamax size go back to normal. [CCV-173]
+- Riding a Pokémon past a wall no longer teleports it out of the way. [GEN-590]
+
+- added cobblemon-conveniences-0.54.2.jar
+- added dynamicroots-0.68.0.jar
+- added plainolpatches-5.2.0+1.21.1.jar
+- added structuresrestructured-0.6.0+1.21.1.jar
+- removed cobblemon-conveniences-0.54.0.jar
+- removed dynamicroots-0.67.1.jar
+- removed plainolpatches-5.1.0+1.21.1.jar
+- removed structuresrestructured-0.5.1+1.21.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCV-173: These Lodge Pokémon appear to have dynamaxed permanently for no reason. They'...
+- DR-38: Conifer tips: slab, needle thickness, weak caps (follow-up to DR-33/35)
+- GEN-584: Snow seems to accumulates under roofs made of slabs.
+- GEN-590: Got teleported outside while riding my magnezone.
+- GEN-595: Copper blocks in copycats should oxidize.
+
 ## 0.130.1 (2026-12-19)
 
 - Hoarfrost no longer draws snow cover meshes on blocks; snowstorms, drifts and winter ground stay. [GEN-233]
