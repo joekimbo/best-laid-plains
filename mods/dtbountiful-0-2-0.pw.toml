@@ -1,8 +1,0 @@
-name = "dtbountiful-0.2.0"
-filename = "dtbountiful-0.2.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/dtbountiful-0.2.0.jar"
-hash-format = "sha512"
-hash = "ad51c7399e2d58b88299e51714a3c4df575481540da40e01f5a227c8c08f9efb6c8a3a486f6a983d8b8970118f99e67d6e676faf0b2f036ec3850f00a51d111c"

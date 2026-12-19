@@ -1,5 +1,32 @@
 # Best Laid Plains: changelog
 
+## 0.130.0 (2026-12-18)
+
+- The raid lobby's Leave button now reads Spectate, and Join line reads Join; the hints are gone. [CRR-110]
+- A raid boss's Dynamax glow now goes out when its Dynamax phase ends. [CRR-116]
+- Bountiful palm trees grow their fronds again. [PACK-10]
+- Fruit trees are now planted in modded biomes too, and never inside MapFrontiers frontiers. [PACK-10]
+- Fruit-tree planting no longer adds saplings to freshly generated land, and can't stop the server. [PACK-10]
+- Distant Horizons uses 2 threads and a 256-chunk distance; the server caps what clients can request. [ENG-132]
+- One flour for the whole pack: Bountiful Fares flour; Create and IC2 make it, old flour converts. [GEN-526]
+- Crafted bread, cookies and cakes need flour instead of raw wheat; pot and oven recipes follow later. [GEN-526]
+
+- added cobblemonraidrevolution-neoforge-0.36.7.jar
+- added dtbountiful-0.2.2.jar
+- added plainolpatches-5.1.0+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.36.5.jar
+- removed dtbountiful-0.2.0.jar
+- removed plainolpatches-5.0.0+1.21.1.jar
+- 2 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CRR-110: No way to join the raid dimension and then indicate you just want to watch so...
+- CRR-116: A raid boss's Dynamax look should come off when its phase Dynamax ends
+- GEN-526: Wheat must become flour before recipes; adopt Bountiful's flour recipes
+- IC2-26: Warn when a machine update to the client is dropped
+- IC2-27: Replace coffee beans with roasted coffee beans when Rustic Delight is installed.
+
 ## 0.129.0 (2026-12-18)
 
 **Update the pack before joining: amendments, appledog, arts_and_crafts, bountifulfares, dashpanels, delightful_fares, let_it_walk, nexuslib, trainers_delight changed what clients need (older packs are refused at join).**
