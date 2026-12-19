@@ -1,5 +1,29 @@
 # Best Laid Plains: changelog
 
+## 0.132.0 (2026-12-19)
+
+- Butter and cooking oil now work in place of each other in every recipe. [GEN-594]
+- The Randomizer now paints copycats with blocks from your AE2 network, not just your inventory. [GEN-592]
+- The Factory panel no longer shows Pokémon from your PC, and its parts no longer overlap. [CICY-44, CICY-45]
+- Each Pokémon is listed only for jobs it can actually do. [CICY-46]
+- A worker's recall button works, and idle Pokémon leave the Factory Block. [CICY-48, CICY-49]
+
+- added cobblemon-conveniences-0.54.3.jar
+- added create_i_choose_you-0.14.0.jar
+- added structuresrestructured-0.6.1+1.21.1.jar
+- removed cobblemon-conveniences-0.54.2.jar
+- removed create_i_choose_you-0.13.1.jar
+- removed structuresrestructured-0.6.0+1.21.1.jar
+- 14 config, script or data files changed
+
+Tickets closed since the last release:
+- CICY-44: This panel is broken, and displays Pokémon from the PC.
+- CICY-45: This UI has overlapping elements. Also, the left panel should be repurposed t...
+- CICY-46: Tailow is listed as doing all different kinds of jobs, which doesn't make sen...
+- CICY-48: Cannot recall Tailow by clicking the individual recall button. Also, it shoul...
+- CICY-49: Tailow appears not to have been released by the Factory Block. Idle Pokémon s...
+- GEN-592: Can't place a random block in this copycat step even though we have a patch t...
+
 ## 0.131.0 (2026-12-19)
 
 - Copycats and other blocks you place no longer stay invisible when their look arrives late. [GEN-517]

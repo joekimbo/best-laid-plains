@@ -4109,6 +4109,14 @@ file = "kubejs/data/culturaldelights/neoforge/biome_modifier/add_tree_lemon.json
 hash = "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d"
 
 [[files]]
+file = "kubejs/data/culturaldelights/recipe/baking/butterscotch_cinnamon_pie.json"
+hash = "bb7b378204b2256d8c743a7a53e6a4b9d4f86e2110defde01588dde1172f4f28"
+
+[[files]]
+file = "kubejs/data/culturaldelights/recipe/cooking/corn_dog.json"
+hash = "ba9caff5c3f711b489fafb2b53338c31e917d74cca43aebabf9226750840556d"
+
+[[files]]
 file = "kubejs/data/culturaldelights/recipe/cooking/raw_pasta.json"
 hash = "c0a3bf66cb679713d52ad55a1c6fb1fe647afd7203df41abcaaee8c83586dc7a"
 
@@ -5113,6 +5121,10 @@ file = "kubejs/data/farmersdelight/recipe/cookies_from_wheat.json"
 hash = "5261f3eb167607ef5482ab8fb5ecd3c326820fe5e57dc925c52c6e191cfa71f0"
 
 [[files]]
+file = "kubejs/data/farmersdelight/recipe/cooking/fried_rice.json"
+hash = "e4ab164010bf2ddc66d481b7cd7d8013aca234e230d6198a7152b629d5301726"
+
+[[files]]
 file = "kubejs/data/farmersdelight/recipe/honey_cookies_from_wheat.json"
 hash = "e60ae1252e8a17a90a38c6506ea6efed0bdb5ce29c0362a3fbe7ad14b519dd90"
 
@@ -5219,6 +5231,10 @@ hash = "272a2be445ecfff23163aca9719ca5660389db9bff9269dd89d90e4732ab6de2"
 [[files]]
 file = "kubejs/data/neoforge/data_maps/item/compostables.json"
 hash = "185d953d08e052569ccabeea58970a19d99c12c42319c8a65e95fb1eaae5b7d8"
+
+[[files]]
+file = "kubejs/data/plainolpatches/tags/item/cooking_fats.json"
+hash = "455075aba0914d6ac27b303c418f5041a5f03ba5c22ba88eb8ec35d8800189aa"
 
 [[files]]
 file = "kubejs/data/railways/loot_table/blocks/track_biomesoplenty_dead.json"
@@ -6329,6 +6345,42 @@ file = "kubejs/data/rusticdelight/recipe/cooking/batter.json"
 hash = "5272e4759db30547483aea9d7125f3d74af523953a4f02bc166c6018158926c6"
 
 [[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_calamari.json"
+hash = "cd6bb34ff6350717efeb96ccd309f5eeb6bfcda953d2a04b803c62f215e6658e"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_chicken.json"
+hash = "dc7e531a01d29ba6e095b5fdf92a55c59910553fb42408c8a3ed245b587600e0"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_dough.json"
+hash = "96db0c3425cfebe6a0132294d23591f697e2d4f178d7532a60fc1fe9faeb62a0"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_dumplings.json"
+hash = "bc85f9b87b108eea97751efac5d83fee2df73ce2f38429cd1c35dd1100af40f7"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_egg_from_cooking_oil.json"
+hash = "0a3b410b573cb4b6cb6d708570fe3d9cf9c936757e2192a609f1c371c4ad02e0"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_fish.json"
+hash = "e9b392b0029922a9aa262fdb1805439822efcb4f6c9a1b13d77a19449c48f402"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fried_mushrooms.json"
+hash = "80a0cadf8f573a8760a36662f5ffb963e7b8256070a72170401032af189dad03"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/fruit_beignet.json"
+hash = "de987aa815b810d4546f1a6b230545d873025cfb0ebfa1f523fa9b9949983727"
+
+[[files]]
+file = "kubejs/data/rusticdelight/recipe/cooking/spring_rolls.json"
+hash = "71de8e04923b65cf9b020796b09c3b839d6826a434f79f51a3760e838fceedf8"
+
+[[files]]
 file = "kubejs/data/spawnanimations/function/internal/entity/ehs/pehkui/check_installed.mcfunction"
 hash = "b0fdf3b3de4c1c7adbb251f6065074958c1ad1865ef5c5614f4347086a9ed1d3"
 
@@ -6387,6 +6439,10 @@ hash = "d822c01b21f5af7f82e1fed41e837c0e5f69466d7ce9c4ac55dde254b43e98de"
 [[files]]
 file = "kubejs/server_scripts/apricorn_replace.js"
 hash = "778d769b770f329c1fe6e7c0f526f08fa6c64f38755b9d7564b31accc1a0d35b"
+
+[[files]]
+file = "kubejs/server_scripts/cooking_fats.js"
+hash = "43dd3423dace897dc5c295160dbaafeec6546a792918ae8266443144d05eec4a"
 
 [[files]]
 file = "kubejs/server_scripts/delights_unlist.js"
@@ -6685,8 +6741,8 @@ hash = "fcbfc7b7734085761b013ddc1f99d2bf540f1f4934062751fc25a99d88a05a97"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-54-2.pw.toml"
-hash = "dd4eda089a00b98e7d5776637dbc2718ebb195104473ecd61cfff646012365e2"
+file = "mods/cobblemon-conveniences-0-54-3.pw.toml"
+hash = "d758a653bb3395fd6f636ba90cdf90fc399f6f71b99b5ab3716f4466f4a1bb4d"
 metafile = true
 
 [[files]]
@@ -7010,8 +7066,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-13-1.pw.toml"
-hash = "397d60adb3f1d9bd98e2d5bf308effef42b0bca7fcaa2fa50a118b64ba4d1691"
+file = "mods/create-i-choose-you-0-14-0.pw.toml"
+hash = "7aa4b7a9d8129eb0031f593e2b288704c9995b4295086acc2682e62c06d2b025"
 metafile = true
 
 [[files]]
@@ -8260,8 +8316,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-6-0-1-21-1.pw.toml"
-hash = "3a82834603b7ee79516496c791921f8136bff408c9412e2d93a651ca094db56a"
+file = "mods/structuresrestructured-0-6-1-1-21-1.pw.toml"
+hash = "8787d48872c00992d69856ba19d2443c74dbf8c82659e594b4e9a4cf1ac0f9c1"
 metafile = true
 
 [[files]]
