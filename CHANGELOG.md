@@ -1,5 +1,26 @@
 # Best Laid Plains: changelog
 
+## 0.136.0 (2026-12-20)
+
+- Hired Water types fill the tank behind fluid hatches; item drains are no longer targets. [CICY-63]
+- Apricorn pickers now pick fruit on Dynamic Trees apricorn trees. [CICY-58]
+- Scry: a missing Create placement preview is now recorded, so a later bug report can show why. [GEN-182]
+- Factory workers heal while resting; below half health or with a status they rest until fit. [CICY-64]
+- Water-type workers stand off the vessel and use a water attack to fill it, a step at a time. [CICY-66]
+- Factory screens tidied: tabs no longer clip, two rows of potion slots, and labelled worker counts. [CICY-65]
+
+- added create_i_choose_you-0.18.0.jar
+- added scry-0.6.0.jar
+- removed create_i_choose_you-0.15.1.jar
+- removed scry-0.5.2.jar
+
+Tickets closed since the last release:
+- CICY-58: These Pokémon are idle despite there being an abundance of ripe Apricorns aro...
+- CICY-63: The fill-hatches job can never find a target
+- CICY-64: Factory workers heal while resting; poor condition stops work
+- CICY-65: Factory screens polish to Cobblemon UI conventions (tabs, overlaps, empty space, 2 potion rows)
+- CICY-66: Water jobs walk into position and use their special attack with water particles while filling
+
 ## 0.135.0 (2026-12-20)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
