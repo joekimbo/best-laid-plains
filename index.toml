@@ -7066,8 +7066,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-14-2.pw.toml"
-hash = "4293e072c55e354d3abab6c75f208effd764d7b6eb8b0806aad5ba59a0b00e8e"
+file = "mods/create-i-choose-you-0-14-5.pw.toml"
+hash = "d546fb230890e43301162ab87806071e27cd5e08485be0bfbffcad7cd3c069d9"
 metafile = true
 
 [[files]]
@@ -7116,8 +7116,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-17-2-mc1-21-1-neoforge.pw.toml"
-hash = "0d22d877f2562413d65004b30809cf4c885e9600a73be9c4638d054fe6ac115a"
+file = "mods/create-prospecting-0-17-4-mc1-21-1-neoforge.pw.toml"
+hash = "361469baff3c3bad38d1120f6e08caf92226d9de73cd833cf9f6b9639241bda8"
 metafile = true
 
 [[files]]
@@ -7311,8 +7311,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-68-1.pw.toml"
-hash = "9600811f8c25fedc0e3dfbd95d0f650c9d1a85e65b5c8f5c9e1f0006c2caf8ef"
+file = "mods/dynamicroots-0-68-2.pw.toml"
+hash = "bce9d21bfba8dc2d41552cb5e2a5b74c0f69ed6286636e0014b943677503599e"
 metafile = true
 
 [[files]]
@@ -8016,8 +8016,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-2-0-1-21-1.pw.toml"
-hash = "255d9bd836c9387f14675b1596950908bb4f2e9f5a77df9b67b224f7074916cd"
+file = "mods/plainolpatches-5-2-4-1-21-1.pw.toml"
+hash = "d98ea4ab8f331e2140723705f00871ecc6761eaec6b9809bd612e98ac228e2f4"
 metafile = true
 
 [[files]]

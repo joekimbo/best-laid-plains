@@ -1,5 +1,32 @@
 # Best Laid Plains: changelog
 
+## 0.134.0 (2026-12-20)
+
+- The anvil no longer climbs to Too Expensive! on repeated repairs. [GEN-550]
+- Pokémon no longer stay Dynamaxed after battles with non-player trainers. [GEN-568]
+- Felling a dead tree no longer crashes the game or keeps crashing it on rejoin. [DR-85]
+- A fainted Factory worker no longer loops the Poké Ball recall sound. [GEN-599]
+- The Sample Scanner shows up in the creative tab and EMI, and has a red light. [CP-26, CP-27]
+- Factory couriers are off by default until they're finished; parcels already flying still arrive. [CICY-47]
+- You can fill all 16 slots of your own Factory Block; guests can hire up to 8. [CICY-60]
+- Flying Pokémon that can't walk no longer work treadmills. [CICY-56]
+
+- added create_i_choose_you-0.14.5.jar
+- added create_prospecting-0.17.4-mc1.21.1-neoforge.jar
+- added dynamicroots-0.68.2.jar
+- added plainolpatches-5.2.4+1.21.1.jar
+- removed create_i_choose_you-0.14.2.jar
+- removed create_prospecting-0.17.2-mc1.21.1-neoforge.jar
+- removed dynamicroots-0.68.1.jar
+- removed plainolpatches-5.2.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CICY-56: Frosmoth can walk on a treadmill?
+- CICY-60: Factory block is reported as full depsite having 8 open slots.
+- CP-26: Sample Scanner item can't be found in game (the user)
+- CP-27: Sample Scanner: red light so it differs from a Display Link
+- DR-85: Dead oak falling tree: leaf part with no block, and a tree that falls again on rejoin
+
 ## 0.133.0 (2026-12-20)
 
 - Pokémon hired at a Factory now fill cauldrons and tanks and pick apricorns. [CICY-53]
