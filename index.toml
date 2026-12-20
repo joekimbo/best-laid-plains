@@ -7066,8 +7066,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-14-0.pw.toml"
-hash = "7aa4b7a9d8129eb0031f593e2b288704c9995b4295086acc2682e62c06d2b025"
+file = "mods/create-i-choose-you-0-14-2.pw.toml"
+hash = "4293e072c55e354d3abab6c75f208effd764d7b6eb8b0806aad5ba59a0b00e8e"
 metafile = true
 
 [[files]]
@@ -7311,8 +7311,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-68-0.pw.toml"
-hash = "b783e693256d46262fe8a03b44674de12fb933e58c771c2094a578a1461c5ec8"
+file = "mods/dynamicroots-0-68-1.pw.toml"
+hash = "9600811f8c25fedc0e3dfbd95d0f650c9d1a85e65b5c8f5c9e1f0006c2caf8ef"
 metafile = true
 
 [[files]]

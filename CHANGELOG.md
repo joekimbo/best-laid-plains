@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.133.0 (2026-12-20)
+
+- Pokémon hired at a Factory now fill cauldrons and tanks and pick apricorns. [CICY-53]
+- You can send out any Pokémon from the Factory Block, even ones with no job. [CICY-55]
+- Chopping a dead swamp oak (or any leafless tree) no longer crashes the game. [DR-84]
+
+- added create_i_choose_you-0.14.2.jar
+- added dynamicroots-0.68.1.jar
+- removed create_i_choose_you-0.14.0.jar
+- removed dynamicroots-0.68.0.jar
+
+Tickets closed since the last release:
+- CICY-53: A hired Water-type never fills a cauldron in reach (field scan finds 0 cauldrons)
+- CICY-55: I'm not USING GYRADOS FOR A TREADMILL!!!!!! COME ON MAN GET AHOLD OF YOURSELF...
+- DR-84: Client crash: falling tree model gets a null block state
+
 ## 0.132.0 (2026-12-19)
 
 - Butter and cooking oil now work in place of each other in every recipe. [GEN-594]
