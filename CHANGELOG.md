@@ -1,5 +1,26 @@
 # Best Laid Plains: changelog
 
+## 0.135.0 (2026-12-20)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+- The Factory screens use icons instead of words, with one worker list on every tab. [CICY-54]
+- Potions go into the Factory from your own inventory on the Potions tab. [CICY-57]
+- A worker too wide for every belt shows a greyed belt with the lanes it needs. [CICY-52]
+- Felling a dead tree no longer strips the leaves off trees next to it. [DR-85]
+- A newly hired Water type goes to a cauldron before taking a belt. [CICY-61]
+
+- added create_i_choose_you-0.15.1.jar
+- added dynamicroots-0.68.3.jar
+- added plainolpatches-5.2.6+1.21.1.jar
+- removed create_i_choose_you-0.14.5.jar
+- removed dynamicroots-0.68.2.jar
+- removed plainolpatches-5.2.4+1.21.1.jar
+
+Tickets closed since the last release:
+- CICY-52: Worker no reason when belt too narrow
+- CICY-54: Factory UI: audit and trim all strings; reuse the Hire tab worker list on every tab (the user's request)
+- CICY-57: Need to be able to place items using the normal inventory system.
+
 ## 0.134.0 (2026-12-20)
 
 - The anvil no longer climbs to Too Expensive! on repeated repairs. [GEN-550]

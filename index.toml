@@ -7066,8 +7066,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-14-5.pw.toml"
-hash = "d546fb230890e43301162ab87806071e27cd5e08485be0bfbffcad7cd3c069d9"
+file = "mods/create-i-choose-you-0-15-1.pw.toml"
+hash = "925738188069dfe3bc0a77a22aac68ff0c03f3909659b32e2b2f540575d91017"
 metafile = true
 
 [[files]]
@@ -7311,8 +7311,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-68-2.pw.toml"
-hash = "bce9d21bfba8dc2d41552cb5e2a5b74c0f69ed6286636e0014b943677503599e"
+file = "mods/dynamicroots-0-68-3.pw.toml"
+hash = "9fb8253045d0862a988c869b9563ce899bf2db22456ad359db216a70381d8d7a"
 metafile = true
 
 [[files]]
@@ -8016,8 +8016,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-2-4-1-21-1.pw.toml"
-hash = "d98ea4ab8f331e2140723705f00871ecc6761eaec6b9809bd612e98ac228e2f4"
+file = "mods/plainolpatches-5-2-6-1-21-1.pw.toml"
+hash = "069e7879fa55e2361e4d38e2d5a3d2664ca5a99aec7c72973bd922a60df31bc0"
 metafile = true
 
 [[files]]
