@@ -7066,8 +7066,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-20-0.pw.toml"
-hash = "6565d7eeb2bab20b448ce49acf96d64411b09ad4e3e15efdf48ae5cf5d2afe07"
+file = "mods/create-i-choose-you-0-20-1.pw.toml"
+hash = "c31432f2609e415da10ef3258c3555e3d3a95f2335b203c294036e28d8873445"
 metafile = true
 
 [[files]]
@@ -7141,8 +7141,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-7.pw.toml"
-hash = "d337223cf561a78e70a1ca602e42059c85a6fab5ecbb3343015e9606e94343e0"
+file = "mods/create-renewables-2-7-8.pw.toml"
+hash = "80b5daa0f5aeba01dcbcfd79c71a1d3b1bae67f853f53db283bcd7be018634d8"
 metafile = true
 
 [[files]]

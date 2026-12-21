@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.138.0 (2026-12-21)
+
+- Water workers show their water stream again while filling. [CICY-47]
+- Factories do less work while couriers are switched off. [CICY-47]
+- Windmill networks that report capacity none of their generators provide are rebuilt. [CR-19]
+
+- added create_i_choose_you-0.20.1.jar
+- added create_renewables-2.7.8.jar
+- removed create_i_choose_you-0.20.0.jar
+- removed create_renewables-2.7.7.jar
+
+Tickets closed since the last release:
+- CR-19: Kinetic stress capacity is actually 10x what's reported in the tooltip. Eithe...
+
 ## 0.137.0 (2026-12-21)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
