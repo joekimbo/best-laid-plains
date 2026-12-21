@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.140.0 (2026-12-21)
+
+- Other players' chat typing bubbles stay with them on moving Sable ships (open menus still drift; fix to follow). [GEN-580]
+
+- added sable_pathfinding_compat-1.7.2.jar
+- removed sable_pathfinding_compat-1.7.1.jar
+
+Tickets closed since the last release:
+- GEN-580: Sable compatibility patch / client prediction. The others' menus become disjo...
+
 ## 0.139.0 (2026-12-21)
 
 **Update the pack before joining: create changed what clients need (older packs are refused at join).**

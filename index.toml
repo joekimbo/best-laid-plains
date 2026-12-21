@@ -8166,8 +8166,8 @@ hash = "bb53384b726692f7c4227355fa0653cbb6aba5bd0bd3ea7c586d395aa4d2d135"
 metafile = true
 
 [[files]]
-file = "mods/sable-pathfinding-compat-1-7-1.pw.toml"
-hash = "4a91a9b74ec97adc41cdf3850bdafc6774c1c6bc394da24504a750e371d433fb"
+file = "mods/sable-pathfinding-compat-1-7-2.pw.toml"
+hash = "865046327b2437658ba0334ee3face718f2a5140946aeeeabe02ff77bb5ed15c"
 metafile = true
 
 [[files]]
