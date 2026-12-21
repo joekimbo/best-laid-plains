@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.137.0 (2026-12-21)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+- Factory screens: HP bar on the worker card, clearer worker counts, long names trimmed. [CICY-67]
+- Apricorn pickers peck the fruit and fire types spit flames into the burner while they work. [CICY-68]
+- Factory: new Ports tab and a Carry packages job, ready for couriers (couriers stay switched off for now). [CICY-47]
+
+- added create_i_choose_you-0.20.0.jar
+- removed create_i_choose_you-0.18.0.jar
+
+Tickets closed since the last release:
+- CICY-67: Factory polish followups
+- CICY-68: Job animations burner apricorn
+
 ## 0.136.0 (2026-12-20)
 
 - Hired Water types fill the tank behind fluid hatches; item drains are no longer targets. [CICY-63]
