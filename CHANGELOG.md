@@ -1,5 +1,21 @@
 # Best Laid Plains: changelog
 
+## 0.139.0 (2026-12-21)
+
+**Update the pack before joining: create changed what clients need (older packs are refused at join).**
+- Decorative blocks from Create, Create Deco and Design n Decor can be cut into microblocks. [GEN-589]
+- Microblocks are grouped in EMI, one entry per material. [GEN-589]
+- Windmill network checks wait for chunks to settle before rebuilding. [CR-20]
+
+- added create_renewables-2.7.9.jar
+- added plainolpatches-5.3.0+1.21.1.jar
+- removed create_renewables-2.7.8.jar
+- removed plainolpatches-5.2.6+1.21.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CR-20: CR-19 guard: wait for chunks to settle, relative threshold
+
 ## 0.138.0 (2026-12-21)
 
 - Water workers show their water stream again while filling. [CICY-47]

@@ -1393,7 +1393,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/custom-micromaterials.cfg"
-hash = "4d0caa199d91f8038c660f30e66dd92aafa353bb9d3693542ad5934254731a9d"
+hash = "3eb070fe282d064b4731a55e4f746abdda8baf3ff6616fa61766dc91a31b613f"
 
 [[files]]
 file = "config/cutthrough-client.toml"
@@ -7141,8 +7141,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-8.pw.toml"
-hash = "80b5daa0f5aeba01dcbcfd79c71a1d3b1bae67f853f53db283bcd7be018634d8"
+file = "mods/create-renewables-2-7-9.pw.toml"
+hash = "e04dce74bd4ba76e623bdff69c493dbbd34b3a57da38dd4be5951b2b7f3be172"
 metafile = true
 
 [[files]]
@@ -8016,8 +8016,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-2-6-1-21-1.pw.toml"
-hash = "069e7879fa55e2361e4d38e2d5a3d2664ca5a99aec7c72973bd922a60df31bc0"
+file = "mods/plainolpatches-5-3-0-1-21-1.pw.toml"
+hash = "38714d5f595af6502c6a8346619380472b8ce4661f9e657333c21d4892c6b3a0"
 metafile = true
 
 [[files]]
