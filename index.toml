@@ -6791,7 +6791,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-recobbled-advanced-trainer-ai.pw.toml"
-hash = "74393446845f20ab0a998288e7cf30c33e6297a7d70678082e755fd86ac6ee2c"
+hash = "694f71dc4ea8fbd7f8f7fe1d6182943320fa3dfbfcfa5af47983c0c3c47c452e"
 metafile = true
 
 [[files]]
@@ -6830,8 +6830,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-17-4-1-21-1.pw.toml"
-hash = "41adbffb97b632bbbc01a072cf4dfe2b69be3f8f9b18d4d73399d42ca6001300"
+file = "mods/cobblemoncorrections-0-17-5-1-21-1.pw.toml"
+hash = "22b644f87f28c5d97bffac39f81a40d9f9b9987fa47b26c810edd1423d1fd149"
 metafile = true
 
 [[files]]
@@ -8020,8 +8020,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-4-0-1-21-1.pw.toml"
-hash = "4a32f6249eff28c9b7fc35248d4a1988ce6ff69cb6c18cf6c23958792f435967"
+file = "mods/plainolpatches-5-4-1-1-21-1.pw.toml"
+hash = "cff0fec2ff1edae3d808c2ec8c8136f9a915f71b366f2d918e3af8898b585846"
 metafile = true
 
 [[files]]
@@ -8030,8 +8030,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-24-4.pw.toml"
-hash = "3da1f0ff6f5e518dd2287660891785f3eaa71b2a56cca9d69fb24e9e95e33d93"
+file = "mods/plainsandpeaks-1-24-5.pw.toml"
+hash = "95731e7df313995bd8741197f0ffc66f0483a5b8cae11cf6917dc5da659cabcd"
 metafile = true
 
 [[files]]
@@ -8077,6 +8077,11 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+metafile = true
+
+[[files]]
+file = "mods/project-1411987.pw.toml"
+hash = "b3fd558df379d16d4ba868b63bb0ecb68c37ce348805fd518d684dc22b759b5f"
 metafile = true
 
 [[files]]
@@ -8445,8 +8450,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-3-4-1-21-1.pw.toml"
-hash = "b40b2b5145d22dc4a3b6a230b6bc10d47f245fc12e59117a878f6b2bf04d9f42"
+file = "mods/whenitrains-0-4-2-1-21-1.pw.toml"
+hash = "b836d8854764884667ef7fcf791bed7adb5c189da2eb6e68916fe3e2181398fb"
 metafile = true
 
 [[files]]
@@ -8472,11 +8477,6 @@ metafile = true
 [[files]]
 file = "mods/yeetus-experimentus.pw.toml"
 hash = "73dd545f0bb1bc6af2e25884daa22a466361bd0e702ab7006153c5be5de33fd8"
-metafile = true
-
-[[files]]
-file = "mods/yeetus-narratus.pw.toml"
-hash = "8ca5215d61503e0ebe05f02a33cc456cce90480ac49c3a6cb267f86aa18afb52"
 metafile = true
 
 [[files]]

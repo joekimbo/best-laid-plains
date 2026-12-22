@@ -1,5 +1,38 @@
 # Best Laid Plains: changelog
 
+## 0.144.0 (2026-12-22)
+
+**Update the pack before joining: whenitrains changed what clients need (older packs are refused at join).**
+- Cobblemon Run & Bun AI updated: Battle Tower trainers fight smarter. [user approval 12-22]
+- Stonecutting no longer stops the server if one recipe fails to load. [GEN-603]
+- IC2 machines only accept settings from a player with the machine's screen open; item tubes draw items again. [IC2-33]
+- Snow now settles on slabs and stairs as a thin layer; shovel it off for a snowball. JourneyMap shows it too. [WIR-07]
+- Plains and Peaks: a failed landmass no longer breaks later chunks; teleports no longer leave players floating. [PNP-187, PNP-188, PNP-189]
+- Snow on slabs now melts in spring at the same pace as the snow on the ground around it. [WIR-11]
+- Double battles: the second Pokémon's tile no longer covers the move tooltip. [CCOR-43]
+
+- rbrctai-neoforge-1.21.1-0.17.0-beta.jar -> rbrctai-neoforge-1.21.1-0.17.1-beta.jar
+- added cobblemoncorrections-0.17.5+1.21.1.jar
+- added plainolpatches-5.4.1+1.21.1.jar
+- added plainsandpeaks-1.24.5.jar
+- added YeetusNarratus-1.21.1-21.1.217-1.5.8.jar
+- added whenitrains-0.4.2+1.21.1.jar
+- removed cobblemoncorrections-0.17.4+1.21.1.jar
+- removed plainolpatches-5.4.0+1.21.1.jar
+- removed plainsandpeaks-1.24.4.jar
+- removed whenitrains-0.3.4+1.21.1.jar
+- removed YeetusNarratus-1.21.1-21.1.217-1.5.8.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CCOR-43: Double-battle tile draws over the move tooltip (gallery)
+- GEN-603: RechiseledStonecutting: a recipe that throws would stop server start (guard it)
+- IC2-33: Tile packets need an open-menu check; Electric Enchanter XP-to-level loop must be bounded
+- PNP-187: A failed landmass solve stays failed until restart (fail_hard crashes later chunks)
+- PNP-188: Teleport hold can cancel the position step of a portal trip into the overworld
+- PNP-189: Teleport hold leaves NoGravity on after logout, dimension change or server stop
+- WIR-07: Snow settles on bottom slabs
+
 ## 0.143.0 (2026-12-22)
 
 - Forged IC2 machine packets can no longer crash or hang the server. [IC2-30, IC2-31]
