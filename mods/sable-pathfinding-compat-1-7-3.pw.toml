@@ -1,0 +1,8 @@
+name = "sable_pathfinding_compat-1.7.3"
+filename = "sable_pathfinding_compat-1.7.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/sable_pathfinding_compat-1.7.3.jar"
+hash-format = "sha512"
+hash = "4f95d06fa700663417e283869ad2ca940c0f455e859adc4ebd122bf4b664db86b5eda6455546e46b16a58780d29fab4c1c9d2220d525cbed15ea2efdb7f8a042"

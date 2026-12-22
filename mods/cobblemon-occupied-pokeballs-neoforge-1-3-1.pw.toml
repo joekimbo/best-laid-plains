@@ -1,0 +1,8 @@
+name = "cobblemon-occupied-pokeballs-neoforge-1.3.1"
+filename = "cobblemon-occupied-pokeballs-neoforge-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemon-occupied-pokeballs-neoforge-1.3.1.jar"
+hash-format = "sha512"
+hash = "32e0b2704218c9cfe96b1620948c685fbcc5ebd005914e43199765624ec10b294e376482b9b011f35d41afef43bd114ea5dd08841166540a203120e003f67058"

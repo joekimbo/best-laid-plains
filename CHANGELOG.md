@@ -1,5 +1,74 @@
 # Best Laid Plains: changelog
 
+## 0.143.0 (2026-12-22)
+
+- Forged IC2 machine packets can no longer crash or hang the server. [IC2-30, IC2-31]
+- IC2 nano saber, goggles and jetpack settings now save; teleporter names survive restarts. [IC2-29, IC2-32]
+- Villagers reading in a seat are no longer lost when the server stops. [KAR-86]
+- Placed occupied Poké Balls drop back when water or an explosion removes them. [COP-02]
+- Graves no longer lose items to Create belts or leave stray records. [CHA-05, CHA-06]
+- Gifting a Pokémon in its ball to a villager asks you to confirm first. [CCA-35]
+- Released treadmill workers no longer reappear as wild copies; breaking a belt can't duplicate one. [CICY-70, CICY-72]
+- Forest-fire snag clearing no longer removes parts of living trees. [DR-89]
+- Enchanted-book search in Sophisticated storage works again. [SCRY-04]
+- Bug-report structure captures no longer stall the server; spectators aren't listed. [BUG-47]
+- Relogging no longer resets the login damage grace. [GEN-601]
+- Raid pouches owed to offline players are kept; off-hand pouches roll their gem and TM. [CRR-121, CRR-123]
+- Star 4 and 5 raid pouches now roll their TM. [CRR-123]
+- The Factory Work tab no longer crashes when the worker list changes mid-drag. [CICY-74]
+- Factories save only when something changed, and duplicate checks cost less. [CICY-73]
+- Battle Tower trainers keep their Run & Bun AI on the first choice. [CCV-179]
+
+- added buggered-0.34.0.jar
+- added cobblemon-comes-alive-3.15.0.jar
+- added cobblemon-conveniences-0.55.1.jar
+- added cobblemon-occupied-pokeballs-neoforge-1.3.1.jar
+- added cobblemonraidrevolution-neoforge-0.36.9.jar
+- added create_charon-0.8.1.jar
+- added create_i_choose_you-0.21.2.jar
+- added dynamicroots-0.68.4.jar
+- added mca-karma-4.16.2.jar
+- added plainolpatches-5.4.0+1.21.1.jar
+- added sable_pathfinding_compat-1.7.3.jar
+- added scry-0.6.1.jar
+- removed buggered-0.33.0.jar
+- removed cobblemon-comes-alive-3.14.3.jar
+- removed cobblemon-conveniences-0.55.0.jar
+- removed cobblemon-occupied-pokeballs-neoforge-1.3.0.jar
+- removed cobblemonraidrevolution-neoforge-0.36.7.jar
+- removed create_charon-0.8.0.jar
+- removed create_i_choose_you-0.21.0.jar
+- removed dynamicroots-0.68.3.jar
+- removed mca-karma-4.16.1.jar
+- removed plainolpatches-5.3.1+1.21.1.jar
+- removed sable_pathfinding_compat-1.7.2.jar
+- removed scry-0.6.0.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- BUG-47: Captures list nearby players incl. spectators; structure capture on the server thread
+- CCA-35: Confirm before gifting an occupied Poké Ball to a villager
+- CCV-179: Battle Tower trainers fall back to the tower AI on their first Run and Bun choice (dynamaxTarget null)
+- CHA-05: Grave items spilled onto a belt can be bought back at a Toll (duplication)
+- CHA-06: Death with no grave placed is also recoverable at a Toll
+- CICY-70: Released treadmill worker reappears as a wild catchable copy
+- CICY-71: Ports tab: courier row with no way (why=6) shows no reason text
+- CICY-72: Belt break hands a worker's saved copy back to its old owner's party or PC
+- CICY-73: Factory housekeeping: static state survives server stop, eject scans every entity, chunk marked dirty every 5 ticks
+- CICY-74: Factory Work tab: client crash when the roster shrinks mid-drag (TreadmillMapWidget:182)
+- COP-02: Placed ball and its Pokemon are deleted by explosions, water, lava, /setblock, creative break
+- CRR-121: Owed pouches are removed before the hand-over and lost if the boss id is gone
+- CRR-122: Raid: refused merge rethrown on the tick (possible crash); /crd timer open to all; bag item locks raid
+- CRR-123: Raid pouch opened from the off hand loses its gem and TM rolls
+- DR-89: FireRegrowth.clearSnags removes parts of any touching tree, up to 6000 blocks, no loaded-chunk check
+- GEN-601: Login damage grace: add a cooldown so relogging can't cancel a death
+- GEN-602: MCA 7.8.4: parked villagers are dropped (POP spawn-defer finds no queue)
+- IC2-29: StackUtil.getTag copies item data, so writes are lost (nano saber, goggles, jetpack)
+- IC2-30: Bidirectional payload has no direction check (client can set block entity fields)
+- IC2-31: Client tile packets have no reach or open-menu check
+- IC2-32: Teleporter hub names and crop statistics are lost at every restart
+- SCRY-04: tooltips.trimFromLines = 1 crashes the client on one-line tooltips
+
 ## 0.142.0 (2026-12-22)
 
 **Update the pack before joining: cobblenav, colorfulpipes, create_flight_control, deployer, extra_gauges, fieldemitters, pipesnphysics, sophisticatedcore, sophisticatedstorage changed what clients need (older packs are refused at join).**
