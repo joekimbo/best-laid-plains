@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/whenitrains-0.3.4%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "31579c09fe23bb6f6b927c9a5a6ae3a2180c3b4152a8c19ed1dbe2e4002326ce8cadaddec4d2aad7b4f8dfa54dfad1714e8e55edf3743fe15a40ec719c420b1d"
+hash = "191790f14d94856ea7e2ceb1f202144b473467c84d301320658801cb143df3371a921ae99326eb123033ed96b2a04ca2fb49000432d5b6be88440b1403f52260"

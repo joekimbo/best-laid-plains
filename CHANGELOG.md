@@ -1,5 +1,99 @@
 # Best Laid Plains: changelog
 
+## 0.142.0 (2026-12-22)
+
+**Update the pack before joining: cobblenav, colorfulpipes, create_flight_control, deployer, extra_gauges, fieldemitters, pipesnphysics, sophisticatedcore, sophisticatedstorage changed what clients need (older packs are refused at join).**
+- Pokémon now earn XP for defeating hostile mobs outside battle; passive mobs give none. [ROD-05]
+- An empty bucket or a dispenser at a Trainer's Delight cooking pot no longer crashes the server. [TD-14]
+- Pokémon eggs can no longer be duplicated in a skillet. [TD-15]
+- Night, day and weather quests can be handed in at any time once accepted. [KQ-20]
+- When a mob steals from your death drop, the action bar says what it took. [PT-23]
+- Drowned only throw tridents when they hold one, and fight up close otherwise. [PT-24]
+- A bucket or dispenser at a Cobblemon campfire pot no longer crashes the server. [CCOR-41]
+- Merging a display case with a running auction lot no longer duplicates the item. [CMA-35]
+- Ore plans with more than about 575 deposits save correctly. [CP-28]
+- Villager speech bubbles sit above MCA's own name tags. [CHAT-02]
+- The challenged Pokémon in a herd is always first in line. [CCV-178]
+- Lodge hunters on short patrols find their way more often. [CCV-170]
+
+- almostunified-neoforge-1.21.1-1.4.2.jar -> almostunified-neoforge-1.21.1-1.5.0.jar
+- AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar -> AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar
+- amendments-1.21-2.3.6-neoforge.jar -> amendments-1.21-2.3.7-neoforge.jar
+- baguettelib-1.21.1-NeoForge-2.0.7.jar -> baguettelib-1.21.1-NeoForge-2.0.9.jar
+- fightorflight-neoforge-0.11.4.jar -> fightorflight-neoforge-0.12.0.jar
+- cobblenav-neoforge-2.4.4.jar -> cobblenav-neoforge-2.5.0.jar
+- timcore-neoforge-1.8.4-1.38.0.jar -> timcore-neoforge-1.8.4-1.38.1.jar
+- collective-1.21.1-8.99.jar -> collective-1.21.1-9.7.jar
+- colorful_depot-1.4.1-neoforge.jar -> colorful_depot-1.5.1.jar
+- colorfulpipes-2.4.4.jar -> colorfulpipes-2.4.5-fix1.jar
+- create_flight_control-neoforge-0.8.5.jar -> create_flight_control-neoforge-0.9.1.jar
+- pipesnphysics-3.3.0.jar -> pipesnphysics-3.4.0.jar
+- CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar -> CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar
+- culturaldelights-1.21.1-0.19.8.jar -> culturaldelights-1.21.1-0.19.9.jar
+- deployer-1.2.0.jar -> deployer-1.3.0.jar
+- dismountentity-1.21.1-3.8.jar -> dismountentity-1.21.1-3.9.jar
+- durabilitytooltip-1.2.0-neoforge-mc1.21.jar -> durabilitytooltip-1.3.0-neoforge-mc1.21.jar
+- entity_model_features-3.3.16-1.21-neoforge.jar -> entity_model_features-3.3.17-1.21-neoforge.jar
+- entity_texture_features-7.2.9-1.21-neoforge.jar -> entity_texture_features-7.2.11-1.21-neoforge.jar
+- extra_gauges-2.3.0.jar -> extra_gauges-2.4.0.jar
+- field-emitters-neoforge-1.21.1-1.4.0.jar -> field-emitters-neoforge-1.21.1-1.6.11.jar
+- fusion-1.3.17-neoforge-mc1.21.1.jar -> fusion-1.3.18-neoforge-mc1.21.1.jar
+- fwa+1.21.1-neoforge-1.3.10.jar -> fwa+1.21.1-neoforge-1.3.18.jar
+- irons_lib-1.21.1-2.4.0.jar -> irons_lib-1.21.1-2.5.0.jar
+- lootr-neoforge-1.21.1-1.11.38.127.jar -> lootr-neoforge-1.21.1-1.11.38.128.jar
+- MapFrontiers-1.21.1-neoforge-3.0.0-beta.14.jar -> MapFrontiers-1.21.1-neoforge-3.0.0-beta.15.jar
+- nexuslib-neoforge-1.21.1-1.2.2.jar -> nexuslib-neoforge-1.21.1-1.2.3.jar
+- remi-neoforge-1.21.1-4.9.0.jar -> remi-neoforge-1.21.1-4.10.0.jar
+- sophisticatedcore-1.21.1-1.5.49.2524.jar -> sophisticatedcore-1.21.1-1.5.52.2544.jar
+- sophisticatedstorage-1.21.1-1.6.28.2278.jar -> sophisticatedstorage-1.21.1-1.6.31.2284.jar
+- spawnanimations-v1.11.7-mc1.17-26.4.9-mod.jar -> spawnanimations-v1.11.7+bump-mc1.17-26.4.9-mod.jar
+- supermartijn642corelib-1.1.28-neoforge-mc1.21.jar -> supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar
+- supplementaries-1.21.1-4.1.6-neoforge.jar -> supplementaries-1.21.1-4.1.8-neoforge.jar
+- txnilib-neoforge-1.0.24-1.21.1.jar -> txnilib-2.1.0+1.21.1-neoforge.jar
+- whenitrains-0.3.4+1.21.1.jar -> whenitrains-0.3.4+1.21.1.jar
+- added cobblemon-conveniences-0.55.0.jar
+- added cobblemon-ride-or-die-0.8.1.jar
+- added cobblemoncorrections-0.17.4+1.21.1.jar
+- added create_mechanical_auctioneer-0.21.2.jar
+- added create_prospecting-0.17.5-mc1.21.1-neoforge.jar
+- added materially-mended-0.5.5.jar
+- added mca-chatter-0.2.0.jar
+- added mca-karmic-quests-0.10.4.jar
+- added packtactics-0.19.1.jar
+- added plainolpatches-5.3.1+1.21.1.jar
+- added plainsight-0.13.1.jar
+- added trainers-delight-0.14.2.jar
+- removed cobblemon-conveniences-0.54.3.jar
+- removed cobblemon-ride-or-die-0.8.0.jar
+- removed cobblemoncorrections-0.17.3+1.21.1.jar
+- removed create_mechanical_auctioneer-0.21.1.jar
+- removed create_prospecting-0.17.4-mc1.21.1-neoforge.jar
+- removed materially-mended-0.5.4.jar
+- removed mca-chatter-0.1.4.jar
+- removed mca-karmic-quests-0.10.3.jar
+- removed packtactics-0.18.1.jar
+- removed plainolpatches-5.3.0+1.21.1.jar
+- removed plainsight-0.13.0.jar
+- removed trainers-delight-0.14.0.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCOR-41: Dispenser with an empty bucket at a Cobblemon campfire pot can crash the server
+- CCV-170: Why short-goal patrol walks end in no path (per lodge)
+- CCV-178: The Pokémon in a herd that's challenged should always be first in line on the...
+- CHAT-02: Bubble overlaps the name tag; lines past six or out of range are lost
+- CMA-35: Merging a display case with a running lot duplicates the item
+- CP-28: The =plan run fails past about 575 deposits (writeUTF limit)
+- KQ-20: Accepted quests re-test their offer conditions at turn-in (time and weather)
+- KQ-21: A quest accepted by a player who stays offline freezes the giver's Prayer
+- MM-09: Hard-required mixins into third-party code with no version gate
+- PT-22: Remove fixed sleeps from pack-tactics's client scenarios (3)
+- PT-23: Thief takes a drop: action bar message; patrols only cancelled with hunts on
+- PT-24: Every Drowned throws tridents and never melees
+- ROD-05: Fight or Flight 0.12: Pokémon XP only from hostile mobs
+- TD-14: Empty bucket on a cooking pot can crash the server
+- TD-15: Skillet duplicates Pokémon eggs (16 copies of one egg)
+
 ## 0.141.0 (2026-12-21)
 
 - Pokémon couriers are on: a flying worker with the Courier job carries Create packages between Factory Postboxes. [CICY-47]

@@ -1,13 +1,13 @@
 name = "Field Emitters - Smart Forcefields"
-filename = "field-emitters-neoforge-1.21.1-1.4.0.jar"
+filename = "field-emitters-neoforge-1.21.1-1.6.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/C7knFbss/versions/M9K0mnDF/field-emitters-neoforge-1.21.1-1.4.0.jar"
+url = "https://cdn.modrinth.com/data/C7knFbss/versions/HfTsRndY/field-emitters-neoforge-1.21.1-1.6.11.jar"
 hash-format = "sha512"
-hash = "63bd766b4ddf76283163eac003b53f8a8486f1c5ec1b854e6f915ec7b87fa7182596e91406b7468c59722360e5b2ad06c6167eb6db00127980c4825de9857c73"
+hash = "7251cf50e2a90423980c17774401c26147e98a1931cc79d107b32bba12160efe15a99f9a97b9ebfcf0a656553175d0782a097e1661a63475a6caddffe5ab33ca"
 
 [update]
 [update.modrinth]
 mod-id = "C7knFbss"
-version = "M9K0mnDF"
+version = "HfTsRndY"

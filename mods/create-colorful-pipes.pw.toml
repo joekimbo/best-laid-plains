@@ -1,13 +1,13 @@
 name = "Create: Colorful Pipes"
-filename = "colorfulpipes-2.4.4.jar"
+filename = "colorfulpipes-2.4.5-fix1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Bug7e6Xo/versions/UfbDsBTb/colorfulpipes-2.4.4.jar"
+url = "https://cdn.modrinth.com/data/Bug7e6Xo/versions/eYgbemlq/colorfulpipes-2.4.5-fix1.jar"
 hash-format = "sha512"
-hash = "21aac4f370c2c32f061948c0725ca46a9426b415fd45d32fca2d593ca18ae1d34bb30f91115fd3501d942e405ee002e2a9a2173ff29bd54c226603356fb0c5d0"
+hash = "814bc7adbc36f9db677123a959f0849744b688a6844986946d8ab6d28fa17d41db5320a3e7e3c94d7abfc75e560bb536719557aa059a34dfdf047e5f7d6fd0bb"
 
 [update]
 [update.modrinth]
 mod-id = "Bug7e6Xo"
-version = "UfbDsBTb"
+version = "eYgbemlq"

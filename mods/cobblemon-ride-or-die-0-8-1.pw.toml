@@ -1,0 +1,8 @@
+name = "cobblemon-ride-or-die-0.8.1"
+filename = "cobblemon-ride-or-die-0.8.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/cobblemon-ride-or-die-0.8.1.jar"
+hash-format = "sha512"
+hash = "b3881d62b73eed65530e9bc5e3ea928e746a6f9fc52517f36171c1f91a3c49168cf40fa7fb6e53cc22d8c8cb92582376019c2d7dbff550ebab30f6e59a2e6cc9"

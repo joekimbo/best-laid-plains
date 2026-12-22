@@ -1,13 +1,13 @@
 name = "MapFrontiers"
-filename = "MapFrontiers-1.21.1-neoforge-3.0.0-beta.14.jar"
+filename = "MapFrontiers-1.21.1-neoforge-3.0.0-beta.15.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hWlsli6y/versions/K4pjIDJ6/MapFrontiers-1.21.1-neoforge-3.0.0-beta.14.jar"
+url = "https://cdn.modrinth.com/data/hWlsli6y/versions/Dc8epcl5/MapFrontiers-1.21.1-neoforge-3.0.0-beta.15.jar"
 hash-format = "sha512"
-hash = "54faabb5b2fb1bf2949cedaa32303360d60b3336eb8ab21372a598ead3a5983a354ccb80623f7069236aa1ce21077853a9190c76780892fc220d61b30124c1e2"
+hash = "a2986a30c46cb8c5351b071502a0afb9b951d78fa9c3fddb1fd98462c9bddc24598c4c6976ecbf1762ee74cff5cbdd0181da877ab7708499f1377833644a6742"
 
 [update]
 [update.modrinth]
 mod-id = "hWlsli6y"
-version = "K4pjIDJ6"
+version = "Dc8epcl5"

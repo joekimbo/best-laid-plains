@@ -1,0 +1,8 @@
+name = "materially-mended-0.5.5"
+filename = "materially-mended-0.5.5.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/materially-mended-0.5.5.jar"
+hash-format = "sha512"
+hash = "abe8f941bcc535d4633466d277724cedea512b74204e0c659cb4f8210a7740b4782db9750262d40fd533d23dadc65c350933ba56283576b88dd552d0390ba910"
