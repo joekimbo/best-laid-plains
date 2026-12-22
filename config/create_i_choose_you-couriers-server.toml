@@ -1,0 +1,6 @@
+#Lets a Postbox linked to a Factory Block send packages by Pokémon courier. Packages already in flight are still delivered when this is off.
+couriers_enabled = true
+#Multiplier on a courier's flying speed (its species' own horizontal fly speed, in blocks per tick).
+# Default: 1.0
+# Range: 0.1 ~ 10.0
+courier_speed_multiplier = 1.0

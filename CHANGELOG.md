@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.141.0 (2026-12-21)
+
+- Pokémon couriers are on: a flying worker with the Courier job carries Create packages between Factory Postboxes. [CICY-47]
+
+- added cobblemoncorrections-0.17.3+1.21.1.jar
+- added create_i_choose_you-0.21.0.jar
+- removed cobblemoncorrections-0.17.2+1.21.1.jar
+- removed create_i_choose_you-0.20.1.jar
+- 1 config, script or data files changed
+
 ## 0.140.0 (2026-12-21)
 
 - Other players' chat typing bubbles stay with them on moving Sable ships (open menus still drift; fix to follow). [GEN-580]

@@ -999,6 +999,10 @@ file = "config/create_high_seas-server.toml"
 hash = "7d64b2998042abab0dc1864b10e16198f4435c7a5ed8362f86872642b6d2e895"
 
 [[files]]
+file = "config/create_i_choose_you-couriers-server.toml"
+hash = "8fa80fac7ca5cff572357f6fe58f2f843d8c385946353b988662c0e9e45795c1"
+
+[[files]]
 file = "config/create_mechanical_auctioneer-server.toml"
 hash = "50d4b2e5d219ee13d29e68fc2b42354161bc1adb1a224269512d0ce9789a538f"
 
@@ -6826,8 +6830,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-17-2-1-21-1.pw.toml"
-hash = "4b89fba55f513bfc88963f2d7d271f534095731f6067db2a4fbbdda9cf4bcc7c"
+file = "mods/cobblemoncorrections-0-17-3-1-21-1.pw.toml"
+hash = "20c54ca80bfb54c847b62a02c9a19154be26363fae8e9282078d3deb13094cf1"
 metafile = true
 
 [[files]]
@@ -7066,8 +7070,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-20-1.pw.toml"
-hash = "c31432f2609e415da10ef3258c3555e3d3a95f2335b203c294036e28d8873445"
+file = "mods/create-i-choose-you-0-21-0.pw.toml"
+hash = "17e2dbe9ba3718489cc8a8af5cdc97ae9ac08a99bfb3e5ce3af809990c9b67bb"
 metafile = true
 
 [[files]]
