@@ -2243,10 +2243,6 @@ file = "config/mca_karmic_quests-common.toml"
 hash = "333a37b2bf12d661abb9309646d0c8db736a5a252776c83becd1e73355aa4eb1"
 
 [[files]]
-file = "config/mcacapitals-common.toml"
-hash = "bfe6a26073da0b9fa0e81b0d64e81d327c6a9a178c7e07772590a259ce1d1ffa"
-
-[[files]]
 file = "config/mcaconversations-client.toml"
 hash = "8765e57e3f6b7fbe80e9d77415a3098598450a0ca41b70bc85ea05b20ae31025"
 preserve = true
@@ -6655,11 +6651,6 @@ hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
 
 [[files]]
-file = "mods/capitals-a-monarchy-mod-for-mca-reborn.pw.toml"
-hash = "cd64f85abb8a0fd8eb1632721887d3cf4931c325082088f38a563dc66cd722f2"
-metafile = true
-
-[[files]]
 file = "mods/carbon-config.pw.toml"
 hash = "debbcd55bbe58680a9de11403e55d6f2eadc2061881727ad0f31fa405ba4f406"
 metafile = true
@@ -7820,13 +7811,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-conversations.pw.toml"
-hash = "02ba8e044a69d1113eadc58eca92f959ef77bed50cdccd558d9d2b79d54589cb"
-metafile = true
-
-[[files]]
-file = "mods/mca-karma-4-16-2.pw.toml"
-hash = "9cf5619f05740786d80e10d21c6d4bd40aab5416fcd8cc97d27556a43f1c745b"
+file = "mods/mca-karma-4-18-4.pw.toml"
+hash = "428e652b6e94bb69e69f0b0bf4728dbf2fcb61f5620f4110c941d956c555722c"
 metafile = true
 
 [[files]]
@@ -7837,6 +7823,11 @@ metafile = true
 [[files]]
 file = "mods/mca-quests.pw.toml"
 hash = "cae458542a0c66e37e0252a4907937693a9dd0ed188f867ed1039849a6365fa1"
+metafile = true
+
+[[files]]
+file = "mods/mcaconversations-neoforge-1-8-6-mca7-8-1-21-1.pw.toml"
+hash = "ed18f92c36c5c09d8309782565c2f11ca27de26a7be363e35c5fdb91fcad86a2"
 metafile = true
 
 [[files]]
@@ -7856,7 +7847,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "21fd5aa24c3dcd3da912d6f0fd37df905c108bf613a18bafe9bb97ee2576b42c"
+hash = "6290483f7f40f29f86fb5b88115e4e39bebd508228de3e0e30bdbd32f513dd01"
 metafile = true
 
 [[files]]

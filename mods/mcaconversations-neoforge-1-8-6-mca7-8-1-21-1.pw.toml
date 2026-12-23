@@ -1,0 +1,8 @@
+name = "mcaconversations-neoforge-1.8.6+mca7.8+1.21.1"
+filename = "mcaconversations-neoforge-1.8.6+mca7.8+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/mcaconversations-neoforge-1.8.6%2Bmca7.8%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "66f612eb0f78a5744f5b1c2252c907b2f5eaa69ac8464d58e9a57b4dd882b1fc9f36c327e3e4e133d9992e084dcdc54da4730fa9fa783946eb6d3bab925ed6e1"

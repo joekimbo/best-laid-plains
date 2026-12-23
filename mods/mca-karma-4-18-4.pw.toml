@@ -1,0 +1,8 @@
+name = "mca-karma-4.18.4"
+filename = "mca-karma-4.18.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/mca-karma-4.18.4.jar"
+hash-format = "sha512"
+hash = "e18a373f29fcc23364709f6c1d3c6175041f3ffe96c3256318a7c8ffaf26b9443c3435e2854c4342f599e69a86b95214e3b70f38c9950f1a3e6a8bbf8a54fe4e"

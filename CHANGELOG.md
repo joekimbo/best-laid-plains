@@ -1,5 +1,28 @@
 # Best Laid Plains: changelog
 
+## 0.145.0 (2026-12-23)
+
+**Update the pack before joining: mca, mcacapitals, mcaconversations changed what clients need (older packs are refused at join).**
+- MCA Reborn updated to 7.8.4: villagers walk better; MCA Capitals removed, titles and court words go. [PACK-15]
+- Chef's Delight Cooks and Chefs now cook for their village, pray for kitchen tools and keep their jobs. [KAR-76]
+- Villages keep cooking after a cook dies or changes jobs. [KAR-85]
+- Gifts that answer an item Prayer count towards it; altar Offerings no longer vanish from buyers. [KAR-87]
+- Villagers stop retrying farms, altars and chests they can't reach every minute. [KAR-84]
+- You can again move a villager who asks to live in another village. [KAR-51]
+
+- mca-neoforge-7.7.36-beta.3+1.21.1.jar -> mca-neoforge-7.8.4+1.21.1.jar
+- added mca-karma-4.18.4.jar
+- added mcaconversations-neoforge-1.8.6+mca7.8+1.21.1.jar
+- removed mcacapitals-1.3.5.jar
+- removed mcaconversations-neoforge-1.8.0+1.21.1.jar
+- removed mca-karma-4.16.2.jar
+
+Tickets closed since the last release:
+- KAR-81: Alpha client crashes on MCA 7.8.4: BlueprintScreenMixin playerCentered is static
+- KAR-84: Villagers re-try unreachable Karma trips over and over
+- KAR-85: Stale cook jobs stop a village cooking until restart
+- KAR-87: Altar offering claim leaks; gifts never credit their Prayer
+
 ## 0.144.0 (2026-12-22)
 
 **Update the pack before joining: whenitrains changed what clients need (older packs are refused at join).**
