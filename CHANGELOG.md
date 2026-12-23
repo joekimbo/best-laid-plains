@@ -1,5 +1,35 @@
 # Best Laid Plains: changelog
 
+## 0.147.0 (2026-12-23)
+
+**Conveniences: Lodges no longer all run their Dynamax check at the same moment. [CCV-181]**
+**Comes Alive: groundwork for villagers hunting food by battling wild Pokémon; nothing changes yet. [CCA-36]**
+**Raid Revolution: a cheer fails if you dropped its item before it took effect, instead of being free. [CRR-126]**
+**Plains and Peaks: teleporting between dimensions no longer makes the server work out land nobody needs. [PNP-194]**
+**Scry: Fight or Flight's move panel now sits below JourneyMap's minimap, not over it. [SCRY-06]**
+**Lemon trees now grow wild in shrubland and brushland instead of along rivers. [DR-92]**
+
+- added cobblemon-comes-alive-3.16.0.jar
+- added cobblemon-conveniences-0.55.3.jar
+- added cobblemonraidrevolution-neoforge-0.36.12.jar
+- added dtbountiful-0.2.4.jar
+- added plainsandpeaks-1.24.6.jar
+- added scry-0.7.0.jar
+- removed cobblemon-comes-alive-3.15.0.jar
+- removed cobblemon-conveniences-0.55.1.jar
+- removed cobblemonraidrevolution-neoforge-0.36.11.jar
+- removed dtbountiful-0.2.2.jar
+- removed plainsandpeaks-1.24.5.jar
+- removed scry-0.6.1.jar
+
+Tickets closed since the last release:
+- CCA-36: Trainer villagers battle wild Pokémon for food when asked (Karma asks, Comes Alive does the rest)
+- CCV-180: GameTest AI-vs-AI battle stalls at turn 1 (TowerRunBunRealGameTests)
+- CCV-181: Lodge hunting: all Lodges tick on the same ticks (0.70%): stagger
+- CRR-126: A raider can cheer for free by dropping the cheer item before the cheer takes effect
+- DR-92: Wild lemon trees generate in warm dry scrub instead of along rivers
+- SCRY-06: Fight or Flight panel overlaps the JourneyMap minimap (main settings)
+
 ## 0.146.0 (2026-12-23)
 
 - Raid Revolution: a cheer item is only used up when the cheer takes effect. [CRR-125]

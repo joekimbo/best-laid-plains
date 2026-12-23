@@ -1,8 +1,0 @@
-name = "plainsandpeaks-1.24.5"
-filename = "plainsandpeaks-1.24.5.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/plainsandpeaks-1.24.5.jar"
-hash-format = "sha512"
-hash = "b7b6a2f402ddaa99cec25eae7244bb94caee0951d857c7c177e02e1b61e784419df55ba636ab11185f47850fb678fb1c1d87f78f647a7ffbd21bba99012e605e"
