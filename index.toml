@@ -6616,8 +6616,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-34-0.pw.toml"
-hash = "790d919064e9b4e276b23de89bdfc5487a18c5b41aa388b286d17e37dfb1d7bf"
+file = "mods/buggered-0-35-1.pw.toml"
+hash = "dd7154b75dd95ce04df01f54f24403eda8000fa796adb7db62b40ce2fc095f74"
 metafile = true
 
 [[files]]
@@ -6826,8 +6826,8 @@ hash = "22b644f87f28c5d97bffac39f81a40d9f9b9987fa47b26c810edd1423d1fd149"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-36-9.pw.toml"
-hash = "a26da0da1c9e1837389b53277750b3a74ac81369e4fe09c6c068fa39d2bcf178"
+file = "mods/cobblemonraidrevolution-neoforge-0-36-11.pw.toml"
+hash = "f9d52cf8796df69e67cd54b82fb81b641acda0d3268a40000f7f85da189160d3"
 metafile = true
 
 [[files]]
@@ -7061,8 +7061,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-21-2.pw.toml"
-hash = "05a35d2798596f6cc522e575d9aa609852ede08f7f5383f42baf416ebde5448a"
+file = "mods/create-i-choose-you-0-21-3.pw.toml"
+hash = "c11ef855fd09b2667d42a104d6611f73d029af0defbd7015fa38376c80fd0b94"
 metafile = true
 
 [[files]]
@@ -7816,8 +7816,8 @@ hash = "428e652b6e94bb69e69f0b0bf4728dbf2fcb61f5620f4110c941d956c555722c"
 metafile = true
 
 [[files]]
-file = "mods/mca-karmic-quests-0-10-4.pw.toml"
-hash = "2ea23ac2c6fe755d7d34615a36ec5ed547c8d00d10c995ac17a54b67a79be3a4"
+file = "mods/mca-karmic-quests-0-10-5.pw.toml"
+hash = "dac18ab669c797af30bb1439e983e81f993296c46fbd8a27a11242200aa318cb"
 metafile = true
 
 [[files]]

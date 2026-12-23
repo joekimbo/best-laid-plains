@@ -1,5 +1,34 @@
 # Best Laid Plains: changelog
 
+## 0.146.0 (2026-12-23)
+
+- Raid Revolution: a cheer item is only used up when the cheer takes effect. [CRR-125]
+- Buggered: the report form's labels and small print are readable over sky and snow. [BUG-50]
+- A Factory worker no longer comes back as a swarm of copies after a reload; extra copies disappear. [GEN-609]
+- IC2 Teleporters no longer freeze the server when the target tank refuses the fluid. [IC2-56]
+- IC2 Teleporters no longer delete items the destination has no room for. [IC2-34]
+
+- added buggered-0.35.1.jar
+- added cobblemonraidrevolution-neoforge-0.36.11.jar
+- added create_i_choose_you-0.21.3.jar
+- added mca-karmic-quests-0.10.5.jar
+- removed buggered-0.34.0.jar
+- removed cobblemonraidrevolution-neoforge-0.36.9.jar
+- removed create_i_choose_you-0.21.2.jar
+- removed mca-karmic-quests-0.10.4.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- BUG-49: Design: per-mod ring of recent state changes attached to reports near the reporter; game state only, never chat (ORC-37)
+- BUG-50: Report form labels and fine print are unreadable over bright worlds (sky, snow)
+- CRR-124: RaidSegments.process walks and copies every region entry each second; grows with the world (0.97%): keep a dirty set
+- CRR-125: Cheer item consumed when chosen but counted only at merge: cheer then pick a move before the last raider answers and the item is lost (REPORT-3)
+- GEN-609: Swarms of pokemon appear in Nucipersica claiming to be trained by Nucipersica...
+- IC2-34: Teleporter in item mode deletes items when the destination takes fewer than offered (removes up to 64 regardless of 'added')
+- IC2-35: Fusion Reactor gainFuel NPEs every tick when slot 6 holds a non-fuel item
+- IC2-56: Teleporter in fluid mode hangs the server thread when the destination tank refuses the fluid (endless loop)
+- KQ-23: Ledger check does a synchronous save + read-back in the player tick per completed deed quest: move off the tick
+
 ## 0.145.0 (2026-12-23)
 
 **Update the pack before joining: mca, mcacapitals, mcaconversations changed what clients need (older packs are refused at join).**
