@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:gold_ore"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "minecraft:raw_gold"
-  },
-  "result_count": 1
+  }
 }

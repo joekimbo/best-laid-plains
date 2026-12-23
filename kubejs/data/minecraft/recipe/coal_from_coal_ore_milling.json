@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:coal_ore"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "minecraft:coal"
-  },
-  "result_count": 1
+  }
 }

@@ -1,5 +1,39 @@
 # Best Laid Plains: changelog
 
+## 0.148.0 (2026-12-23)
+
+**Update the pack before joining: bountifulfares, whenitrains changed what clients need (older packs are refused at join).**
+**Plain Ol' Patches: less work for New Age networks and the Fight or Flight log. [GEN-605] [GEN-607]**
+**IC2: Crop Libraries keep their seeds when broken; machines drop their contents however they are broken. [IC2-63] [IC2-58]**
+**IC2: Taking the drill out of a running Miner no longer crashes the server. [IC2-50]**
+**IC2: Pumps, Stone Canners, Charging Benches and Personal Tanks no longer lose or copy items. [IC2-49] [IC2-54] [IC2-59] [IC2-55]**
+**Bountiful Fares and Delightful Fares updated: old drink bottles and jars become cups, and cups restore the same thirst. [PACK-21]**
+**When it Rains: snow on slabs no longer causes a lag spike every five seconds in snowy areas. [WIR-12]**
+**Cobblecare: Ice types love a powder snow bucket; you get the empty bucket back. [CC-97]**
+
+- bountifulfares-neoforge-1.21.1-3.0.13.jar -> bountifulfares-neoforge-1.21.1-3.1.2.jar
+- delightful_fares-1.1.3-neoforge-1.21.1.jar -> delightful_fares-1.1.4-neoforge-1.21.1.jar
+- added Cobblecare-1.15.0.jar
+- added plainolpatches-5.4.4+1.21.1.jar
+- added whenitrains-0.5.2+1.21.1.jar
+- removed Cobblecare-1.14.2.jar
+- removed plainolpatches-5.4.1+1.21.1.jar
+- removed whenitrains-0.4.2+1.21.1.jar
+- 14 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CC-97: Add powder snow bucket to Ice type favorites
+- IC2-47: Rum Brew Recipe book refunds empty cells for cane: dupe in normal play
+- IC2-49: Pump destroys a bucket and 1,000 mB on each fill after the first: setOrGrow clamps and drops the rest silently
+- IC2-50: Miner: NPE about 10 s after the drill is removed with a claimed target, crashes the server (reader's finding, verify first)
+- IC2-54: Stone Canner replaces the whole input stack with one container after one can: 16 honey bottles in, 15 destroyed (same for fuel)
+- IC2-55: Personal Tank dupe: breaking it drops the items in its bucket slots and also saves a copy into the tank item
+- IC2-58: Breaking any machine by hand or with the wrong tool destroys its contents (same cause as the tube finding IC2-42)
+- IC2-59: Charging Bench Insert and Swap delete 15 of 16 stacked empty batteries (setStackInSlot truncates)
+- IC2-63: Breaking an HV or UU Crop Library destroys every seed stored in it
+- WIR-12: Snow-on-slab thaw sweep does every marked chunk in one tick every 100 ticks: spread it across ticks
+
 ## 0.147.0 (2026-12-23)
 
 **Conveniences: Lodges no longer all run their Dynamax check at the same moment. [CCV-181]**

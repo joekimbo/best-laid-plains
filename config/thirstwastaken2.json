@@ -32,20 +32,25 @@
   "enableRainCollection": true,
   "rainwaterQuality": 1,
   "dripstoneQuality": 1,
+  "waterFillTakesSource": "AUTO",
   "enableBoilingInHand": true,
   "enableFurnaceBoiling": true,
   "waterskinCapacity": 4,
-  "copperCanteenCapacity": 4,
-  "ironFlaskCapacity": 6,
+  "copperCanteenCapacity": 6,
+  "ironFlaskCapacity": 10,
+  "diamondFlaskCapacity": 10,
+  "netheriteFlaskCapacity": 15,
   "terracottaWaterBowlStackSize": 3,
   "copperCanteenBoilSeconds": 2,
   "ironFlaskBoilSeconds": 3,
+  "diamondFlaskBoilSeconds": 2,
+  "netheriteFlaskBoilSeconds": 2,
   "copperHangingPotBoilSeconds": 3,
   "ironHangingPotBoilSeconds": 4,
-  "copperHangingPotCapacity": 8,
-  "ironHangingPotCapacity": 12,
+  "copperHangingPotCapacity": 12,
+  "ironHangingPotCapacity": 18,
   "distillerServingSeconds": 8,
-  "distillerTankServings": 9,
+  "distillerTankServings": 36,
   "sicknessEffects": {
     "peaceful": {
       "dirty": [
@@ -1400,6 +1405,318 @@
     "kaleidoscope_tavern:glow_berries_bucket": [
       6,
       4
+    ],
+    "hearthandharvest:goat_milk_bucket": [
+      4,
+      0
+    ],
+    "hearthandharvest:beer": [
+      5,
+      2
+    ],
+    "extradelight:strawberry_juice": [
+      6,
+      4
+    ],
+    "extradelight:pink_lemonade": [
+      6,
+      4
+    ],
+    "extradelight:strawberry_milkshake": [
+      6,
+      4
+    ],
+    "extradelight:strawberry_milk": [
+      6,
+      4
+    ],
+    "bountifulfares:water_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:green_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:black_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:chamomile_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:honeysuckle_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:bellflower_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:torchflower_tea_bottle": [
+      6,
+      4
+    ],
+    "bountifulfares:apple_cider_jar": [
+      6,
+      4
+    ],
+    "bountifulfares:hoary_cider_jar": [
+      6,
+      4
+    ],
+    "bountifulfares:plum_cider_jar": [
+      6,
+      4
+    ],
+    "bountifulfares:mead_bottle": [
+      5,
+      2
+    ],
+    "nomansland:maple_mead_bottle": [
+      5,
+      2
+    ],
+    "bountifulfares:elderberry_wine_bottle": [
+      3,
+      1
+    ],
+    "bountifulfares:lapisberry_wine_bottle": [
+      3,
+      1
+    ],
+    "bountifulfares:coconut_milk_bottle": [
+      4,
+      0
+    ],
+    "meadow:wooden_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_sheep_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_buffalo_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_goat_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_warped_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_grain_milk_bucket": [
+      4,
+      0
+    ],
+    "meadow:wooden_amethyst_milk_bucket": [
+      4,
+      0
+    ],
+    "youkaisfeasts:green_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:white_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:black_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:oolong_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:dark_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:yellow_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:cornflower_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:tea_mocha": [
+      6,
+      4
+    ],
+    "youkaisfeasts:saidi_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:sakura_honey_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:genmai_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:green_water": [
+      6,
+      4
+    ],
+    "youkaisfeasts:lemon_black_tea": [
+      6,
+      4
+    ],
+    "youkaisfeasts:moon_rocket": [
+      6,
+      4
+    ],
+    "youkaisfeasts:black_grape_juice": [
+      6,
+      4
+    ],
+    "youkaisfeasts:red_grape_juice": [
+      6,
+      4
+    ],
+    "youkaisfeasts:white_grape_juice": [
+      6,
+      4
+    ],
+    "youkaisfeasts:mead": [
+      5,
+      2
+    ],
+    "youkaisfeasts:mio": [
+      5,
+      2
+    ],
+    "youkaisfeasts:kiku": [
+      3,
+      1
+    ],
+    "youkaisfeasts:hakutsuru": [
+      3,
+      1
+    ],
+    "youkaisfeasts:kappa_village": [
+      3,
+      1
+    ],
+    "youkaisfeasts:suigei": [
+      3,
+      1
+    ],
+    "youkaisfeasts:dassai": [
+      3,
+      1
+    ],
+    "youkaisfeasts:tengu_tango": [
+      3,
+      1
+    ],
+    "youkaisfeasts:full_moons_eve": [
+      3,
+      1
+    ],
+    "youkaisfeasts:red_wine": [
+      3,
+      1
+    ],
+    "youkaisfeasts:white_wine": [
+      3,
+      1
+    ],
+    "youkaisfeasts:burgundy": [
+      3,
+      1
+    ],
+    "youkaisfeasts:champagne": [
+      3,
+      1
+    ],
+    "youkaisfeasts:van_allen": [
+      3,
+      1
+    ],
+    "hexalia:brew_of_homestead": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_bloodlust": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_slimewalker": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_spikeskin": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_siphon": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_daybloom": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_gravebloom": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_arachnid_grace": [
+      6,
+      4
+    ],
+    "hexalia:brew_of_hollow_silence": [
+      6,
+      4
+    ],
+    "bountifulfares:green_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:black_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:chamomile_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:honeysuckle_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:bellflower_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:torchflower_tea_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:apple_cider_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:hoary_cider_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:plum_cider_cup": [
+      6,
+      4
+    ],
+    "bountifulfares:mistletoe_tea_cup": [
+      6,
+      4
     ]
   },
   "foods": {
@@ -2690,12 +3007,250 @@
     "kaleidoscope_tavern:green_grape": [
       2,
       0
+    ],
+    "culturaldelights:ice_cream": [
+      1,
+      0
+    ],
+    "extradelight:strawberry_popsicle": [
+      2,
+      0
+    ],
+    "extradelight:strawberry_ice_cream": [
+      1,
+      0
+    ],
+    "extradelight:strawberry_custard": [
+      1,
+      0
+    ],
+    "bountifulfares:apple_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:bountiful_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:coconut_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:fish_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:leek_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:stone_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:dirt_stew": [
+      6,
+      4
+    ],
+    "bountifulfares:arid_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:coastal_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:forest_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:meadow_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:mire_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:tropical_medley": [
+      2,
+      0
+    ],
+    "bountifulfares:sea_salad": [
+      2,
+      0
+    ],
+    "bountifulfares:apple_compote_jar": [
+      3,
+      2
+    ],
+    "bountifulfares:hoary_compote_jar": [
+      3,
+      2
+    ],
+    "bountifulfares:lemon_compote_jar": [
+      3,
+      2
+    ],
+    "bountifulfares:orange_compote_jar": [
+      3,
+      2
+    ],
+    "bountifulfares:plum_compote_jar": [
+      3,
+      2
+    ],
+    "bountifulfares:orange": [
+      2,
+      0
+    ],
+    "bountifulfares:lemon": [
+      2,
+      0
+    ],
+    "bountifulfares:plum": [
+      2,
+      0
+    ],
+    "bountifulfares:hoary_apple": [
+      2,
+      0
+    ],
+    "bountifulfares:passion_fruit": [
+      2,
+      0
+    ],
+    "bountifulfares:spongekin_slice": [
+      2,
+      0
+    ],
+    "bountifulfares:elderberries": [
+      1,
+      0
+    ],
+    "bountifulfares:lapisberries": [
+      1,
+      0
+    ],
+    "youkaisfeasts:miso_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:seafood_miso_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:poor_god_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:higan_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:mushroom_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:power_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:potato_soup": [
+      6,
+      4
+    ],
+    "youkaisfeasts:borscht": [
+      6,
+      4
+    ],
+    "youkaisfeasts:avgolemono": [
+      6,
+      4
+    ],
+    "youkaisfeasts:tofu_crab_stew": [
+      6,
+      4
+    ],
+    "youkaisfeasts:signature_mushroom_stew": [
+      6,
+      4
+    ],
+    "youkaisfeasts:hokkaido_salmon_hotpot": [
+      6,
+      4
+    ],
+    "youkaisfeasts:milk_popsicle": [
+      2,
+      0
+    ],
+    "youkaisfeasts:big_popsicle": [
+      2,
+      0
+    ],
+    "youkaisfeasts:shaved_ice_over_rice": [
+      2,
+      0
+    ],
+    "youkaisfeasts:shirayuki": [
+      2,
+      0
+    ],
+    "youkaisfeasts:peach_tapioca": [
+      2,
+      0
+    ],
+    "youkaisfeasts:tutu_congee": [
+      2,
+      0
+    ],
+    "youkaisfeasts:cucumber": [
+      2,
+      0
+    ],
+    "youkaisfeasts:cucumber_slice": [
+      1,
+      0
+    ],
+    "youkaisfeasts:black_grape": [
+      1,
+      0
+    ],
+    "youkaisfeasts:red_grape": [
+      1,
+      0
+    ],
+    "youkaisfeasts:white_grape": [
+      1,
+      0
+    ],
+    "bountifulfares:apple_compote_cup": [
+      3,
+      2
+    ],
+    "bountifulfares:hoary_compote_cup": [
+      3,
+      2
+    ],
+    "bountifulfares:lemon_compote_cup": [
+      3,
+      2
+    ],
+    "bountifulfares:orange_compote_cup": [
+      3,
+      2
+    ],
+    "bountifulfares:plum_compote_cup": [
+      3,
+      2
     ]
   },
   "enableBowls": true,
   "enableWaterskin": true,
   "enableCopperCanteen": true,
   "enableIronFlask": true,
+  "enableDiamondFlask": true,
+  "enableNetheriteFlask": true,
   "enableCopperHangingPot": true,
   "enableIronHangingPot": true,
   "enableCopperDistiller": true,

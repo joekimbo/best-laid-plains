@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:bone"
   },
-  "result": {
+  "primary": {
+    "count": 3,
     "id": "minecraft:bone_meal"
-  },
-  "result_count": 3
+  }
 }

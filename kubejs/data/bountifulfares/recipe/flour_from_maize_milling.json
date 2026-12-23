@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "bountifulfares:maize"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "bountifulfares:flour"
-  },
-  "result_count": 1
+  }
 }

@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:diamond_ore"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "minecraft:diamond"
-  },
-  "result_count": 1
+  }
 }

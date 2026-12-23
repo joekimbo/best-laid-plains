@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:wheat"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "bountifulfares:flour"
-  },
-  "result_count": 1
+  }
 }

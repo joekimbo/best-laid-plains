@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:emerald_ore"
   },
-  "result": {
+  "primary": {
+    "count": 1,
     "id": "minecraft:emerald"
-  },
-  "result_count": 1
+  }
 }

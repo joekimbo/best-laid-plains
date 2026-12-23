@@ -1,13 +1,13 @@
 name = "Bountiful Fares"
-filename = "bountifulfares-neoforge-1.21.1-3.0.13.jar"
+filename = "bountifulfares-neoforge-1.21.1-3.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YgrSDjlb/versions/w8uM2PS4/bountifulfares-neoforge-1.21.1-3.0.13.jar"
+url = "https://cdn.modrinth.com/data/YgrSDjlb/versions/S8WJQLG4/bountifulfares-neoforge-1.21.1-3.1.2.jar"
 hash-format = "sha512"
-hash = "3ac45025ced7a0636e2baf598d725d02efef3946497f72c3f78c12ad09295a42f18ee9fa0f7deeb7f000917348d93b826e8ef12b7aec2db6cf804eedbff761b4"
+hash = "250708aa253c076b950e0f832550e384dbfe7a9723b2b5ce348ade5b9e7cf540f853bd1936fa4c5b812c2ff596d5f1e487f7a3cf3e56eecca07ae8752db950bf"
 
 [update]
 [update.modrinth]
 mod-id = "YgrSDjlb"
-version = "w8uM2PS4"
+version = "S8WJQLG4"

@@ -3053,7 +3053,7 @@ hash = "ed601be65d7dab5b9e268ce659f551d3c6a31133f4d32058c2c99c862fecd821"
 
 [[files]]
 file = "config/thirstwastaken2.json"
-hash = "dced3609983c9174f41c24224e8aa720c52f690f1af93cd66256ecc43c2e7c72"
+hash = "d20173238cc68c2ba0e8b54e748de9dd397f33d5a5c26e37d81ff454e6e8fb63"
 
 [[files]]
 file = "config/tide.json"
@@ -3570,11 +3570,15 @@ hash = "c13a8b046d3268fc24308bf069511ddeb374adde76e975c45776daf276e74f02"
 
 [[files]]
 file = "kubejs/data/bountifulfares/recipe/flour_from_maize_milling.json"
-hash = "123c5a56b9233d307da952131d577dcdce7f9bf85de8ed9a7f169b3abc01b681"
+hash = "50ef043df724aa03b759225586768e683700b32390de2644d8763b18d41327bf"
 
 [[files]]
 file = "kubejs/data/bountifulfares/recipe/flour_from_wheat_milling.json"
-hash = "f0d9b9bd338c6f4d74cb1eac109a167af0e5902cbbefe0557400607957cb6652"
+hash = "0611559d3890ca642bca59e08994598f783cb4ff2a84f86f9cdc6abe897226f7"
+
+[[files]]
+file = "kubejs/data/bountifulfares/recipe/rice_from_rice_panicle_milling.json"
+hash = "e6662d4228757a2c93690f75ba37220dc9f90f374612839e7cb461c2ce3ec515"
 
 [[files]]
 file = "kubejs/data/brewinandchewin/recipe/pizza_from_wheat.json"
@@ -5174,23 +5178,23 @@ hash = "b3ce4c9e5163a189a5c9cde6a75c5102247525717d6352f8c2dbbbcce600f424"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/bone_meal_from_bone_milling.json"
-hash = "6418339d35a76bb3ae1f8285caee42f4d668593c5a8c8fe8d45e3785a109e3a6"
+hash = "97359f81ceb15871deb28c3db30a2539755f374fe6c6b779dd13b959e589b333"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/coal_from_coal_ore_milling.json"
-hash = "3e9b96c8fc851daa71264144d569848a522d523ea4eb9307d31f7608447d9266"
+hash = "f25ace05047cdaa9f3250c9e788be591c43ed6c6f86817dc473c5f1ac36a1892"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/diamond_from_diamond_ore_milling.json"
-hash = "825c014bc5cec8a9d56b0ed155acc00f023fba0f3602b59cae39a736234997ee"
+hash = "c6469703d76efb602689557ce4d9fc1e316fff1654cdf0e2162d930515f81aaa"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/emerald_from_deepslate_emerald_ore_milling.json"
-hash = "a66d87ff463cabee0bf692155d047dda686e493b9c5515baf76f5b640e5683f8"
+hash = "a49d54c09d8e589e80668e765c66ae6a8517b703b011bcfc24a2d05953b6179b"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/emerald_from_emerald_ore_milling.json"
-hash = "53e50a04a91a23566bcdc2ca256d265287068aac519b29ba21999b06924c4aeb"
+hash = "20626012312348c2bbf9d904377fc6f3999e16412bdce007d5d2ac2371b70700"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/fermented_spider_eye.json"
@@ -5202,7 +5206,7 @@ hash = "da829ebcf559b29585c6185977b65d30a2e2dd299de788dbeb5b922223cfcfc1"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/quartz_from_nether_quartz_ore_milling.json"
-hash = "1e74af7433deb26b869bfaabd7063d62d3b44dd5094f9e6cdc17afac9b28e776"
+hash = "6e0c78ca8b62f1a6bb144568e36c3184989b18e5170a6ed011c4ce56bb629eb4"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/rabbit_stew_from_brown_mushroom.json"
@@ -5214,19 +5218,19 @@ hash = "cff48b805e3dc78abef1b81db09082c9f500c6bae5631d0c3770f9900fe48efc"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/raw_copper_from_copper_ore_milling.json"
-hash = "1e0de903aa1c51772cfccd9b52ac0673de32311568a3e434655a79f7dff1b875"
+hash = "108f20be3a18f4b11bc27dbf5fcb643dffa184857fe446308a56f857a3724006"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/raw_gold_from_gold_ore_milling.json"
-hash = "6bb5d092647c56a2582b0a79b25fab07160b1cc97a9c00d5d2ed8fdf762dbc07"
+hash = "c0c4424df00f613e78ca0843e740d5737326c760c22372b7d23037b1853cb899"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/raw_iron_from_iron_ore_milling.json"
-hash = "467b432684ba05bdd631c3ecbb0b75c240430bae40df0d192a0c2045ea3bb772"
+hash = "dbfcc82ba9e4fc48ac8e4847b84e22ea34e033195cae025021f3d4633a57d4db"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/redstone_from_redstone_ore_milling.json"
-hash = "272a2be445ecfff23163aca9719ca5660389db9bff9269dd89d90e4732ab6de2"
+hash = "199db078e02346ab30013a92bedcb9a223316a7ebf42cbfb06cf31f4f59e130d"
 
 [[files]]
 file = "kubejs/data/neoforge/data_maps/item/compostables.json"
@@ -6607,7 +6611,7 @@ metafile = true
 
 [[files]]
 file = "mods/bountiful-fares.pw.toml"
-hash = "0d5d97c1094ee34741f345d597907af2f85b1a38bdb91836c1ea4d1f8a6bc303"
+hash = "27c8eef1410befa6346d47531884da9c1d2a2c3e8f549141d877619dc06435d6"
 metafile = true
 
 [[files]]
@@ -6706,8 +6710,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-14-2.pw.toml"
-hash = "9335eae6e2d52c105438ec859962b53c8ae8c9ce46a489e6eca5979d43686d42"
+file = "mods/cobblecare-1-15-0.pw.toml"
+hash = "d584d9fc9462407fa037fba58d5fad3925c095523017287b3e14f5c28e9f611b"
 metafile = true
 
 [[files]]
@@ -7242,7 +7246,7 @@ metafile = true
 
 [[files]]
 file = "mods/delightful-fares.pw.toml"
-hash = "32c123cce048c33a68e00f2861c19b620d1291c417efb286efae747f126a42a1"
+hash = "fbe64bbcde205489d7d06c6e2dfe63e5aebe68d2aafbdcccbd45157c55a2abea"
 metafile = true
 
 [[files]]
@@ -8011,8 +8015,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-4-1-1-21-1.pw.toml"
-hash = "cff0fec2ff1edae3d808c2ec8c8136f9a915f71b366f2d918e3af8898b585846"
+file = "mods/plainolpatches-5-4-4-1-21-1.pw.toml"
+hash = "047d4ba2bd68b3dcf9e466cf2f020e21590fb0994f75dee5c51889185407da1a"
 metafile = true
 
 [[files]]
@@ -8441,8 +8445,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-4-2-1-21-1.pw.toml"
-hash = "b836d8854764884667ef7fcf791bed7adb5c189da2eb6e68916fe3e2181398fb"
+file = "mods/whenitrains-0-5-2-1-21-1.pw.toml"
+hash = "4497072e7bf1191998d9fe397013f33c76bc9984ce2611f63b44ee0260660483"
 metafile = true
 
 [[files]]

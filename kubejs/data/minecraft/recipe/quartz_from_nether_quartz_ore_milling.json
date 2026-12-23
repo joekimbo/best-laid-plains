@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:nether_quartz_ore"
   },
-  "result": {
+  "primary": {
+    "count": 2,
     "id": "minecraft:quartz"
-  },
-  "result_count": 2
+  }
 }

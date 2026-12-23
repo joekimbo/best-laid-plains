@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:copper_ore"
   },
-  "result": {
+  "primary": {
+    "count": 4,
     "id": "minecraft:raw_copper"
-  },
-  "result_count": 4
+  }
 }

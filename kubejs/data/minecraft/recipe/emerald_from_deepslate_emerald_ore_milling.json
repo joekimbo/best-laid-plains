@@ -3,8 +3,8 @@
   "ingredient": {
     "item": "minecraft:deepslate_emerald_ore"
   },
-  "result": {
+  "primary": {
+    "count": 2,
     "id": "minecraft:emerald"
-  },
-  "result_count": 2
+  }
 }

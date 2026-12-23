@@ -1,13 +1,13 @@
 name = "Delightful Fares"
-filename = "delightful_fares-1.1.3-neoforge-1.21.1.jar"
+filename = "delightful_fares-1.1.4-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Eqa1BuMT/versions/MvrSPN3D/delightful_fares-1.1.3-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Eqa1BuMT/versions/zoo9bTGS/delightful_fares-1.1.4-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "5ab3ebbe92d5fd4f0efa08ef7e4c698a176e95fb78ffdd73c87501e4f1e7e68dc7c84133638b79a5c830109c99f844e5107ecd898de6732339a50c7ed4a055e4"
+hash = "bdc052ba9c7fee4e6feb3b5bc305e7d74d72f57a50794c7cbdff63a31476d3b836f6c3f673a9e2d84cc6e5827bb6381a009b64e2b2036d80cbc366639df3d9c0"
 
 [update]
 [update.modrinth]
 mod-id = "Eqa1BuMT"
-version = "MvrSPN3D"
+version = "zoo9bTGS"
