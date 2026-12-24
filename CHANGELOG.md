@@ -1,5 +1,49 @@
 # Best Laid Plains: changelog
 
+## 0.149.0 (2026-12-24)
+
+**Update the pack before joining: create_i_choose_you, mca_karma changed what clients need (older packs are refused at join).**
+**MCA Karma: villagers of a village now eat breakfast and supper together at a table, campfire or feast. [KAR-83]**
+**Rice panicles can be milled in the Bountiful Fares mill again. [PACK-21]**
+**When it Rains: the game launches a few seconds faster. [WIR-13]**
+**IC2: Lava Cells burn one at a time in furnaces; armour modules keep what they hold when taken out. [IC2-64] [IC2-65]**
+**IC2: Colossal machines no longer finish an old recipe on a new item; held boxes no longer copy items when split. [IC2-71] [IC2-68]**
+**Right-clicking right after getting off a Pokémon keeps working. [GEN-420]**
+**IC2: a partial shift-click from an open Tool Box no longer duplicates items. [IC2-68]**
+**Pokémon workers: Water-types fill Create's Item Drains again; "Fill cauldrons" and "Fill hatches" are now one job, "Fill vessels". [CICY-80] [CICY-54]**
+**Pokémon workers: the Factory screen is redone: a worker list on every tab, job counts, a tidy Potions tab, and job search when hiring. [CICY-54] [CICY-59]**
+**Plains and Peaks: block changes beside thick trees no longer freeze the server; creating a new world no longer hangs. [PNP-203] [PNP-197]**
+
+- CozyHome-NeoForge-1.21.1-v1.1.1.jar -> CozyHome-NeoForge-1.21.1-v1.1.1.jar
+- added cobblemoncorrections-0.17.6+1.21.1.jar
+- added create_i_choose_you-0.23.1.jar
+- added mca-karma-4.19.6.jar
+- added plainolpatches-5.4.5+1.21.1.jar
+- added plainsandpeaks-1.24.7.jar
+- added whenitrains-0.5.3+1.21.1.jar
+- removed cobblemoncorrections-0.17.5+1.21.1.jar
+- removed create_i_choose_you-0.21.3.jar
+- removed mca-karma-4.18.4.jar
+- removed plainolpatches-5.4.4+1.21.1.jar
+- removed plainsandpeaks-1.24.6.jar
+- removed whenitrains-0.5.2+1.21.1.jar
+- 1 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CICY-54: Factory UI: audit and trim all strings; reuse the Hire tab worker list on every tab (the user's request)
+- CICY-69: Water-type Pokémon workers water crops (seasonal irrigation)
+- GEN-420: Right-clicking with a berry makes the target berry bush's berries blink in an...
+- IC2-65: Taking a Food or Tank Storage module out of armour deletes what it holds
+- IC2-66: A nuclear jetpack melting down in a Curio slot deletes the chestplate instead of itself
+- IC2-67: The LV to MV charge pad kit is not used up on an LV pad with a Transformer upgrade
+- IC2-71: Colossal machines run the old recipe on a new item (dupe or loss)
+- KAR-83: Villagers with intent: daily routines (meals, helping, play, errands)
+- KAR-88: 4.19.0 meal planner: stagger per village, cap paths per tick; pantry/storehouse scans cached; village facts not setDirty each second; stranded cache compares the right count
+- KAR-89: No test of the Offering buy flow or a gift credited to a Prayer; 4 asserts cannot fail, 7 test a copy, 8 assert on source text (REPORT-3)
+- PNP-203: Our no-tree-in-a-channel rule runs during play: neighbour updates on thick trunks build terrain on the server thread
+- WIR-13: Snow model baking startup
+
 ## 0.148.0 (2026-12-23)
 
 **Update the pack before joining: bountifulfares, whenitrains changed what clients need (older packs are refused at join).**

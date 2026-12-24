@@ -3577,10 +3577,6 @@ file = "kubejs/data/bountifulfares/recipe/flour_from_wheat_milling.json"
 hash = "0611559d3890ca642bca59e08994598f783cb4ff2a84f86f9cdc6abe897226f7"
 
 [[files]]
-file = "kubejs/data/bountifulfares/recipe/rice_from_rice_panicle_milling.json"
-hash = "e6662d4228757a2c93690f75ba37220dc9f90f374612839e7cb461c2ce3ec515"
-
-[[files]]
 file = "kubejs/data/brewinandchewin/recipe/pizza_from_wheat.json"
 hash = "6f6da827f642f8f0b81dc836a7ac10e42ce8c578cee72fcf2d12a5dcaed7c6d6"
 
@@ -5171,6 +5167,10 @@ hash = "117fd68b536315b0f5d4b54a5c7cdce2ec93f27ac1245ec2e82f7b54d307d765"
 [[files]]
 file = "kubejs/data/kubejs/recipe/kjs/dtcobblemon_yellow_apricorn_seed.json"
 hash = "3f53ed848fb3f89ba60e9a2c791394001121413845412fe31e418b1c492208ee"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/rice_from_rice_panicle_milling.json"
+hash = "e6662d4228757a2c93690f75ba37220dc9f90f374612839e7cb461c2ce3ec515"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/beetroot_soup.json"
@@ -6825,8 +6825,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-17-5-1-21-1.pw.toml"
-hash = "22b644f87f28c5d97bffac39f81a40d9f9b9987fa47b26c810edd1423d1fd149"
+file = "mods/cobblemoncorrections-0-17-6-1-21-1.pw.toml"
+hash = "ccc0afa79dd148cf28e3c0bcad0138c8a06f0f1aa0f2f4b40fe8b7e8a3b7915a"
 metafile = true
 
 [[files]]
@@ -6921,7 +6921,7 @@ metafile = true
 
 [[files]]
 file = "mods/cozy-home-enhanced.pw.toml"
-hash = "6a057d423536f5d5d2befb71430164d8873da0c906e13fed02e37893adb6cfeb"
+hash = "6317989d8e3f38c162c9b77c8c7b7ee8c3d6a9d7292ab9f8fc37ce67622825c8"
 metafile = true
 
 [[files]]
@@ -7065,8 +7065,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-21-3.pw.toml"
-hash = "c11ef855fd09b2667d42a104d6611f73d029af0defbd7015fa38376c80fd0b94"
+file = "mods/create-i-choose-you-0-23-1.pw.toml"
+hash = "ab22e62d341ef3a80eca114fb254a764c5a9f1406891f9cb4e154f8598d4ca65"
 metafile = true
 
 [[files]]
@@ -7815,8 +7815,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-18-4.pw.toml"
-hash = "428e652b6e94bb69e69f0b0bf4728dbf2fcb61f5620f4110c941d956c555722c"
+file = "mods/mca-karma-4-19-6.pw.toml"
+hash = "3c3a979612f15bffae0fd04e9240132c19e162787c3a6ced6b906539464eccb5"
 metafile = true
 
 [[files]]
@@ -8015,8 +8015,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-4-4-1-21-1.pw.toml"
-hash = "047d4ba2bd68b3dcf9e466cf2f020e21590fb0994f75dee5c51889185407da1a"
+file = "mods/plainolpatches-5-4-5-1-21-1.pw.toml"
+hash = "8ebcc7b01cfdc74cb1285c06c2fd3caa0ff42a089a4ed12dc1ca65095ca41c2f"
 metafile = true
 
 [[files]]
@@ -8025,8 +8025,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-24-6.pw.toml"
-hash = "f5130db29fa64123ca08e0db2608ee42cc4aa4dec23bce2bd7885627be8f954c"
+file = "mods/plainsandpeaks-1-24-7.pw.toml"
+hash = "cc38e3422fc3b90fad429e1a6c4a71a9936282d75d1ee98c01bf35040397ea3a"
 metafile = true
 
 [[files]]
@@ -8445,8 +8445,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-5-2-1-21-1.pw.toml"
-hash = "4497072e7bf1191998d9fe397013f33c76bc9984ce2611f63b44ee0260660483"
+file = "mods/whenitrains-0-5-3-1-21-1.pw.toml"
+hash = "ed6a2fe2ffb202426dd11b7ee0bf7d2b07d7d3ece2cfc188f7a1861a38ccf23e"
 metafile = true
 
 [[files]]

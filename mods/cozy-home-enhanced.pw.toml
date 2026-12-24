@@ -3,11 +3,11 @@ filename = "CozyHome-NeoForge-1.21.1-v1.1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9cdc416c999589c462e559e1d8b5f487f15877a9"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/uxRByKE4/versions/bXHIgu2D/CozyHome-NeoForge-1.21.1-v1.1.1.jar"
+hash-format = "sha512"
+hash = "499ff8cf64b99ec3173995ad1b6a6fe864d5e5d30b8b0cf98215e77c2a4c47842d17d9ade6006bcef89bfe28f34d13ce96232e6caf6d6a5dbd149e21322a7c50"
 
 [update]
-[update.curseforge]
-file-id = 8858411
-project-id = 1565761
+[update.modrinth]
+mod-id = "uxRByKE4"
+version = "bXHIgu2D"
