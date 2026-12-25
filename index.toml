@@ -2134,7 +2134,7 @@ hash = "914e767b44a8e0504767fa60bd1e3779259f6363afb299ed4282b9001f7db61b"
 
 [[files]]
 file = "config/kaleidoscope_tavern-common.toml"
-hash = "975b4fc542f8d49e92c1dcd8152fdd33a9352f477c9179fbcc4cb2686cd23dc9"
+hash = "f216ad5fc701e7910307ffc47a9dd338e313f6b03543c87abae43f4c82a8ebe9"
 
 [[files]]
 file = "config/kiwi-client.yaml"
@@ -6601,7 +6601,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
+hash = "68c42209594723d559f853e7919bac7766db658af05779e5920b33dfcb0c1932"
 metafile = true
 
 [[files]]
@@ -6620,8 +6620,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-35-1.pw.toml"
-hash = "dd7154b75dd95ce04df01f54f24403eda8000fa796adb7db62b40ce2fc095f74"
+file = "mods/buggered-0-36-1.pw.toml"
+hash = "0f1ffb35898558c222913f18108747c5d045ade3c4c0e01e12a9c744f9ee145a"
 metafile = true
 
 [[files]]
@@ -7065,8 +7065,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-23-1.pw.toml"
-hash = "ab22e62d341ef3a80eca114fb254a764c5a9f1406891f9cb4e154f8598d4ca65"
+file = "mods/create-i-choose-you-0-24-0.pw.toml"
+hash = "5777d880ebdda218edde2187f2f41eba2a9d3c71ba3893ade490987192433bf8"
 metafile = true
 
 [[files]]
@@ -7075,8 +7075,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-21-2.pw.toml"
-hash = "a05c350088c7dd02b685738a7bceddb2f1d631aaaababf8bcae4e39a22b97610"
+file = "mods/create-mechanical-auctioneer-0-21-4.pw.toml"
+hash = "3d877bbf92d2ec2bebad9b5a1972afd176b8d505984827af1d59cf9239aaa84f"
 metafile = true
 
 [[files]]
@@ -7140,8 +7140,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-7-9.pw.toml"
-hash = "e04dce74bd4ba76e623bdff69c493dbbd34b3a57da38dd4be5951b2b7f3be172"
+file = "mods/create-renewables-2-9-1.pw.toml"
+hash = "3fd4cac66da0e4131b9b0427b2c19dc47faff4d6e4ff2dea809137c69c6ccd50"
 metafile = true
 
 [[files]]
@@ -7495,8 +7495,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-7-0-1-21-1.pw.toml"
-hash = "3c9a26ae00181bb4ece850ee8de5f6c1b9335d760acebf58095fba0ad21579db"
+file = "mods/framedoctor-0-7-1-1-21-1.pw.toml"
+hash = "2a6f0406fa56bb06a926da06754399319f85c1ede948545d5183eaf4a49ab92c"
 metafile = true
 
 [[files]]
@@ -7815,8 +7815,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-19-6.pw.toml"
-hash = "3c3a979612f15bffae0fd04e9240132c19e162787c3a6ced6b906539464eccb5"
+file = "mods/mca-karma-4-19-8.pw.toml"
+hash = "1d8a5c69595b5d1c04f3ec6491ba1c83b3574a948221e64cd0799bebb5db9d6e"
 metafile = true
 
 [[files]]
@@ -8015,8 +8015,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-4-5-1-21-1.pw.toml"
-hash = "8ebcc7b01cfdc74cb1285c06c2fd3caa0ff42a089a4ed12dc1ca65095ca41c2f"
+file = "mods/plainolpatches-5-4-8-1-21-1.pw.toml"
+hash = "981c7b87a1306aba315f012c6df3d963b4c595666cf4bb173f95afa6d4dde472"
 metafile = true
 
 [[files]]
@@ -8445,8 +8445,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-5-3-1-21-1.pw.toml"
-hash = "ed6a2fe2ffb202426dd11b7ee0bf7d2b07d7d3ece2cfc188f7a1861a38ccf23e"
+file = "mods/whenitrains-0-6-1-1-21-1.pw.toml"
+hash = "a66b46b9399aefdac828e8420d44efd3654f6ac8da24cf2509b6436eb0b995f8"
 metafile = true
 
 [[files]]

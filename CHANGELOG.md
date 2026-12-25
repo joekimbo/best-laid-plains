@@ -1,5 +1,64 @@
 # Best Laid Plains: changelog
 
+## 0.150.0 (2026-12-24)
+
+**From Saturday, December 26, water wheels give power by their fall and water, in 18 levels; full power needs a 36-block fall. Low wheels will give far less. [ORC-46]**
+**Create Submarine: an Electrolyzer no longer gives power back. [GEN-618]**
+**A tap on a lava cauldron no longer gives endless lava. [ORC-43]**
+**IC2: item tubes no longer need a pickaxe and drop their contents; about 15 more fixes. [IC2-42]**
+**IC2: the tube overlay no longer costs frames when you hold no Tube Lens. [IC2-43]**
+**Create: Renewables: windmills go up to level 18, like boilers. [ORC-46]**
+**MCA Karma: no more 3-second stall when the server starts or reloads. [KAR-93]**
+**When it Rains: the season line fits narrow windows. [WIR-10]**
+**Resource reloads finish about a second sooner. [ORC-53]**
+**Pokemon workers: treadmills have a rotation direction setting. [CICY-75]**
+**Bug reports can include facts from our mods, each explained behind a "?". [ORC-62]**
+
+- bits_n_tracks-3.1.0.jar -> bits_n_tracks-3.1.0.jar
+- added buggered-0.36.1.jar
+- added create_i_choose_you-0.24.0.jar
+- added create_mechanical_auctioneer-0.21.4.jar
+- added create_renewables-2.9.1.jar
+- added framedoctor-0.7.1+1.21.1.jar
+- added mca-karma-4.19.8.jar
+- added plainolpatches-5.4.8+1.21.1.jar
+- added whenitrains-0.6.1+1.21.1.jar
+- removed buggered-0.35.1.jar
+- removed create_i_choose_you-0.23.1.jar
+- removed create_mechanical_auctioneer-0.21.2.jar
+- removed create_renewables-2.7.9.jar
+- removed framedoctor-0.7.0+1.21.1.jar
+- removed mca-karma-4.19.6.jar
+- removed plainolpatches-5.4.5+1.21.1.jar
+- removed whenitrains-0.5.3+1.21.1.jar
+- 1 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- GEN-621: Split the Atom: brinelogged only on its own blocks (launch +16 s)
+- IC2-37: Tubes and ejecting machines keep a stale handle to non-IC2 inventories: items sent into a broken/replaced chest vanish
+- IC2-38: CacheRequestPacket has no cap on missingIds: a forged packet stalls the server thread
+- IC2-39: Industrial Workbench shift-click discards the part of a result that doesn't fit (REPORT-3)
+- IC2-41: TileDataBufferEventPacket calls getBlockEntity before the reach check: forged packets load chunks again (REPORT-3)
+- IC2-42: Request Tube waiting items not dropped on break; tube broken without a pickaxe drops nothing; tube item ids restart at 0 each boot (REPORT-3)
+- IC2-43: PipeOverlay.update scans 101^3 blocks a second on every client, lens held or not (REPORT-3)
+- IC2-44: Terraformer blueprint radius is stored unclamped from the packet: a forged value throws in every Terraformer tick and chunk load
+- IC2-45: Sonar module handler has no side check: a forged packet copies stack data onto the sender's armour (free charge, forged modules)
+- IC2-48: CFoam never hardens: randomTick is empty on 1.21.1
+- IC2-51: Electrolyzer returns over 100% at tier 5 and 6 storage: free-energy loop
+- IC2-52: Shift-clicking a filled bucket or cell in the Fluid Pipe, Tube, Scanner or Import/Export screen deletes it
+- IC2-53: Item Limiters in a machine's access-control slots are destroyed when it is mined or wrenched
+- IC2-60: Electric Enchanter checks stored XP only on the client
+- IC2-61: A friend with only personal_blocks_access can empty the owner's Personal Chest or Tank through their own Trade-O-Mat or Fluid-O-Mat
+- IC2-70: IC2 sends the whole friend table and all force-loaded chunks to every client
+- IC2-72: Oracle's seventh IC2 reading: recipe loops, Terraformer and screen bugs
+- IC2-73: Faster launch: reactor warm-up starts after the title screen
+- KAR-93: Karma builds its food discovery on the server thread: 3 s stall at start and after /reload
+- ORC-46: Water wheels: head levels and a boiler-style readout (Create: Renewables)
+- ORC-53: Resourceful Lib freezes the client 16 s or more at each resource load (block highlights)
+- ORC-58: One climate API in When it Rains, read by our other mods
+- ORC-62: Our mods give Buggered their state, inside its existing categories with '?' hints
+
 ## 0.149.0 (2026-12-24)
 
 **Update the pack before joining: create_i_choose_you, mca_karma changed what clients need (older packs are refused at join).**
