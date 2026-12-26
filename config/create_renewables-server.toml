@@ -43,19 +43,50 @@
 		# Range: 0.0 ~ 10000.0
 		suPerBlock = 8.0
 
-#Windmill bearings spin at a fixed 8 RPM. Their capacity is the smaller of two terms:
-#  sail term = altitude * S * C
-#  air term  = F * sqrt(C)
-#  altitude  = ln(1 + (e - 1) * max(0, Y - yThreshold) / 32)
-#S = sail blocks (sails and wool), C = suPerSail, Y = bearing height,
-#F = air blocks inside the smallest cube around the sails (sails themselves excluded).
+#Windmill bearings spin at a fixed 8 RPM. Their capacity works in levels, like a boiler's:
+#  height level = ceil((Y - yThreshold) / 12),  sails level = floor(sail blocks / 16),
+#  air level = how open the cube around the sails is, in sixteenths,
+#  and the windmill's level is the lowest of the three (0 to 16), worth 2048 su per level.
 [windmill]
-	#The 'C' factor: stress capacity per sail block at the reference height.
-	#It also scales the open-air term by sqrt(C).
-	# Default: 16
-	# Range: 1 ~ 10000
-	suPerSail = 16
 	#Sea level for windmills. A bearing at or below this Y produces nothing.
 	# Default: 63
 	# Range: -2048 ~ 2048
 	yThreshold = 63
+
+#Create: New Age heat blocks (pipes, pumps, Heaters, plates, Stirling engines) lose heat through every
+#face once a second, by what covers the face. One switch for all three rules: the loss, the plates' cap and
+#the heat pump that never lifts a line above its source. Needs Create: New Age. Values are heat per second.
+[heat_loss]
+	#Switch for the loss, the plate cap and the pump rule together. Off: New Age behaves as without us.
+	enabled = true
+	#Loss per second through a face covered by wool, terracotta or brick (tag create_renewables:insulators).
+	# Default: 0.4
+	# Range: 0.0 ~ 1000.0
+	insulator = 0.4
+	#Loss per second through a face covered by glass (tag create_renewables:glass_like).
+	# Default: 1.4
+	# Range: 0.0 ~ 1000.0
+	glass = 1.4
+	#Loss per second through a face covered by any other full block.
+	# Default: 2.4
+	# Range: 0.0 ~ 1000.0
+	solid = 2.4
+	#Loss per second through an open face (or one only partly covered), in mild weather.
+	#Hot weather multiplies it by 0.7, freezing by 1.6.
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	air = 5.0
+	#Loss per second through a face against water or metal (tag create_renewables:metal).
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	metal = 8.0
+	#A solar heating plate warms itself and its line only up to this heat.
+	#Steam boilers need more, so sunlight drives Stirling engines, not boilers.
+	# Default: 120.0
+	# Range: 1.0 ~ 100000.0
+	plateMaxHeat = 120.0
+	#A solar heating plate never loses more than this share of what it collects, so a bare plate still
+	#warms up. Pipes, pumps and heaters keep the full loss.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	plateLossShare = 0.75

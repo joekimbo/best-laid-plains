@@ -1,5 +1,83 @@
 # Best Laid Plains: changelog
 
+## 0.153.0 (2026-12-26)
+
+**Update the pack before joining: create_conveyed, create_i_choose_you, create_prospecting changed what clients need (older packs are refused at join).**
+**Create: New Age heat now leaks. Pipes, pumps and plates lose heat through every open face; wool, brick or glass on a face keeps it in. Solar plates stop at 120 °T. Goggles show what a block loses. [PACK-25]**
+**Wrapped in wool, 4 basic solar plates run 1 Stirling engine; 11 advanced ones run 10. [PACK-25]**
+**Lava under heat pipes is used up and turns into obsidian, after about 40 minutes per pipe; magma, campfires and fire sooner. [ORC-43]**
+**Hose pulleys no longer treat big lava lakes as endless. [ORC-43]**
+**Only lava, magma, campfires, fire and fuelled Blaze Burners heat a New Age heat pipe; stoves and lit empty burners no longer do. [ORC-43]**
+**Hunting packs adapt: players who keep beating them meet tougher ones with better loot; it fades if you stop. [PT-19]**
+**Watered fields in dry places grow at full speed; watering makes up for dry air. [WIR-08]**
+**Industrial Craft 2: broken machines drop everything queued in them, monitors return all their cards, and rocket jetpacks charge again. [IC2-75]**
+**Industrial Craft 2: the Electric Wrench now uses power, solar helmet modules need sun, and the Nano Saber no longer destroys empty armour. [IC2-75]**
+**Pokémon that can't fly now carry packages too: they walk Via Romana roads between Factory Blocks. Link a Factory Block to a road in its Ports tab. [CICY-79]**
+**Fluorite and uranium get uses: crushed fluorite in about 180 light recipes and in steel, orange dye from yellowcake, and Uranium Glass that gives a faint light. [CP-30]**
+**Depleted uranium from a Split the Atom tamper makes ingots, and with them a full set of new weapons. [CP-30]**
+**Power lines take less time to draw, and copper wires look copper again instead of near-black. [FD-15]**
+**Electroenergetics: alternators with 16 or more rotors between two brushes no longer give up to twice the power put in. [GEN-612]**
+**Crafts & Additions: slow Electric Motors cost a little more, so they can't power themselves. [GEN-612]**
+**Create: Conveyed is new: Brass Belts that curve and climb. Two clicks between shafts; casings cover the whole belt. [CVY-01]**
+**Uranium Glass comes tiled and framed too, with panes, a door and a trapdoor, like Create's glass. [CP-31]**
+**Uranium-Tipped Arrow: hits harder, sets the target alight and goes through more armour; dispensers fire it too. [CP-30]**
+**Lodge Pokémon no longer stay giant after a Dynamax; ones that are stuck shrink at your next login. [CCV-185]**
+**Effortless Building can break filled timber frames, and undo puts the filling back. [GEN-624]**
+**The shift bar in the pasture worker list is on the left and no longer hides the level. [CICY-81]**
+**The party list on the left costs fewer frames, with shaders too. [ORC-50]**
+
+- mca-neoforge-7.8.4+1.21.1.jar -> mca-neoforge-7.8.5+1.21.1.jar
+- added cobblemon-comes-alive-3.16.4.jar
+- added cobblemon-conveniences-0.56.2.jar
+- added cobblemonraidrevolution-neoforge-0.36.14.jar
+- added create_conveyed-1.0.3-mc1.21.1-neoforge.jar
+- added create_i_choose_you-0.26.2.jar
+- added create_mechanical_auctioneer-0.22.0.jar
+- added create_prospecting-0.20.2-mc1.21.1-neoforge.jar
+- added create_renewables-2.9.3.jar
+- added framedoctor-0.8.2+1.21.1.jar
+- added mca-karma-4.19.9.jar
+- added plainolpatches-5.5.3+1.21.1.jar
+- added plainsandpeaks-1.25.1.jar
+- added silverformonsters-0.3.0+1.21.1.jar
+- added structuresrestructured-0.6.2+1.21.1.jar
+- added whenitrains-0.7.3+1.21.1.jar
+- removed cobblemon-comes-alive-3.16.0.jar
+- removed cobblemon-conveniences-0.55.3.jar
+- removed cobblemonraidrevolution-neoforge-0.36.12.jar
+- removed create_i_choose_you-0.24.0.jar
+- removed create_mechanical_auctioneer-0.21.4.jar
+- removed create_prospecting-0.18.0-mc1.21.1-neoforge.jar
+- removed create_renewables-2.9.2.jar
+- removed framedoctor-0.7.1+1.21.1.jar
+- removed mca-karma-4.19.8.jar
+- removed plainolpatches-5.4.9+1.21.1.jar
+- removed plainsandpeaks-1.24.7.jar
+- removed silverformonsters-0.2.0+1.21.1.jar
+- removed structuresrestructured-0.6.1+1.21.1.jar
+- removed whenitrains-0.6.1+1.21.1.jar
+- 4 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CCV-184: Public Roads API for Create: I Choose You!
+- CCV-185: Lodge Pokémon stay giant after Dynamax: their original size was overwritten
+- CICY-75: Pilot: acceptance lines for shipped CICY features, invariants with one structured breach event (ORC-37)
+- CICY-78: Rideable couriers carry extra packages, shown as passengers on their backs
+- CICY-79: Ground couriers: Pokémon that can't fly follow Via Romana roads between Factory Blocks
+- CICY-81: Put the shift bar on the left of the cards instead of hte right so they don't...
+- CMA-37: Packages on Brass Belts: track and recover them
+- CP-30: Peaceful and other uses for uranium, fluorite and zircon
+- CP-32: Dispenser drops the Uranium-Tipped Arrow instead of shooting it
+- GEN-604: growth inspector says a plant isn't in a greenhosue but the inline documentat...
+- GEN-612: Electroenergetics: two possible free-energy loops (16+ rotors; slow motors)
+- GEN-617: Linear Bearing: Torsional Anchor, Magnetic Port and Gyroscopic Gearbox make rotation from nothing
+- GEN-620: Create Submarine stalls the server up to 7 s when the first player joins (HullStrengthConfig)
+- GEN-624: I can't break filled frame blocks using Effortless Building
+- IC2-75: Remaining REPORT-5 MEDIUMs (sixth IC2 reading): verify each, split or fix
+- ORC-50: Cobblemon's party overlay poses every portrait each frame: 8% of the render thread
+- ORC-54: MCA's crib renderer writes PNG files on the render thread (4 s freezes)
+
 ## 0.152.0 (2026-12-26)
 
 **Update the pack before joining: older versions are refused with "Incompatible client! Please use NeoForge 21.1.267". NeoForge itself is fine. [CP-23]**
