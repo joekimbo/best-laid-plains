@@ -2517,14 +2517,6 @@ file = "config/paxi/datapack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
 [[files]]
-file = "config/paxi/datapacks/renewables-tuning/data/create_renewables/tuning/water_wheels.json"
-hash = "90d26b119cf27197e91376d98139afda25f12a544a4a203131c8b088679259e9"
-
-[[files]]
-file = "config/paxi/datapacks/renewables-tuning/pack.mcmeta"
-hash = "b228e0b62f497193667e11b3301c6de9c4c68e316d83ca4e923c112cfffe9ee6"
-
-[[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
@@ -6465,10 +6457,6 @@ file = "kubejs/server_scripts/flour_unify.js"
 hash = "473fb616373fb3fdf3ed6aab525ad9671b48588f301cdebff2d3677e4e5428b3"
 
 [[files]]
-file = "kubejs/server_scripts/uranium_ic2_cut.js"
-hash = "0e9c0e8a5a96222dd7a3832a19b0327614e3cfd0f67fe3d6ebc5eed55e52be26"
-
-[[files]]
 file = "kubejs/startup_scripts/delights_hide.js"
 hash = "b9d37d9a4cb8805f161aeb012f1ec2338ad907bb8950a4243da3edeeb8e144af"
 
@@ -6722,8 +6710,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-16-1.pw.toml"
-hash = "7ef085bb6f74675d4e04a27e58ea734f0a2c15d63206729da2a6b9f680a41c70"
+file = "mods/cobblecare-1-15-0.pw.toml"
+hash = "d584d9fc9462407fa037fba58d5fad3925c095523017287b3e14f5c28e9f611b"
 metafile = true
 
 [[files]]
@@ -7127,8 +7115,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-18-0-mc1-21-1-neoforge.pw.toml"
-hash = "2ed0953946f74f9da3856c2794033a7505b5d7201683219ca4ec8aca39e66dc1"
+file = "mods/create-prospecting-0-17-5-mc1-21-1-neoforge.pw.toml"
+hash = "e3b6fef9508340fc2032b75973763f3dfd40b5c752f49625f76bd4be56ccf9de"
 metafile = true
 
 [[files]]
@@ -7152,8 +7140,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-9-2.pw.toml"
-hash = "1382e8dfb9a1006f675d62547fd28783450403002843229573f0b67e264e9b4f"
+file = "mods/create-renewables-2-9-1.pw.toml"
+hash = "3fd4cac66da0e4131b9b0427b2c19dc47faff4d6e4ff2dea809137c69c6ccd50"
 metafile = true
 
 [[files]]
@@ -7164,11 +7152,6 @@ metafile = true
 [[files]]
 file = "mods/create-solar-powered.pw.toml"
 hash = "112eb61c456234b26d106a28e9080f5e9276c99245edd009d87de85ab0f2e1af"
-metafile = true
-
-[[files]]
-file = "mods/create-split-the-atom.pw.toml"
-hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
 metafile = true
 
 [[files]]
@@ -8032,8 +8015,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-4-9-1-21-1.pw.toml"
-hash = "a0ce0fa53b2eb3515c4ea889a00fcae5a956c34d83aad0ea62f3d98553b474f6"
+file = "mods/plainolpatches-5-4-8-1-21-1.pw.toml"
+hash = "981c7b87a1306aba315f012c6df3d963b4c595666cf4bb173f95afa6d4dde472"
 metafile = true
 
 [[files]]
@@ -8164,11 +8147,6 @@ metafile = true
 [[files]]
 file = "mods/rsls.pw.toml"
 hash = "a6f17c970c3410b067f47d2c057bf7a484b7584e9f6f61fda2f78286c1f672c9"
-metafile = true
-
-[[files]]
-file = "mods/ruminate.pw.toml"
-hash = "4225b2b7f4b7866b0cd7ab8a8e5a666155a349e79aaf6166c6fd352b0bcfd4e0"
 metafile = true
 
 [[files]]
