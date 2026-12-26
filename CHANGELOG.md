@@ -1,5 +1,27 @@
 # Best Laid Plains: changelog
 
+## 0.152.0 (2026-12-26)
+
+**Update the pack before joining: older versions are refused with "Incompatible client! Please use NeoForge 21.1.267". NeoForge itself is fine. [CP-23]**
+**Create: Split the Atom is in the pack: nuclear power, new ores, and bombs. Its ores are already in the ground on Stickbun. [CP-23]**
+**IC2's uranium is now called plutonium; Split the Atom's uranium is a separate fuel. [PACK-23]**
+**Electric heaters and Create: New Age heaters don't heat Split the Atom's reinforced tank yet. [GEN-622]**
+**Water wheels: power now follows the fall and the water, 18 levels; goggles show what is missing. [ORC-46]**
+**Poison types eat radioactive materials now, nuclear waste included. [CC-98]**
+
+- added Cobblecare-1.16.1.jar
+- added create_prospecting-0.18.0-mc1.21.1-neoforge.jar
+- added create_renewables-2.9.2.jar
+- added sta-0.7.1.jar
+- added plainolpatches-5.4.9+1.21.1.jar
+- added ruminate-0.7.1.jar
+- removed Cobblecare-1.15.0.jar
+- removed create_prospecting-0.17.5-mc1.21.1-neoforge.jar
+- removed create_renewables-2.9.1.jar
+- removed plainolpatches-5.4.8+1.21.1.jar
+- 3 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
 ## 0.150.0 (2026-12-24)
 
 **From Saturday, December 26, water wheels give power by their fall and water, in 18 levels; full power needs a 36-block fall. Low wheels will give far less. [ORC-46]**
