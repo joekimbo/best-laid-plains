@@ -1,5 +1,43 @@
 # Best Laid Plains: changelog
 
+## 0.155.0 (2026-12-27)
+
+**Update the pack before joining: create_fantastic_plastic changed what clients need (older packs are refused at join).**
+**Refineries need a third tower level: crude oil now gives heavy oil, diesel and naphtha. Two-level towers stop until it is added. [PACK-24]**
+**New: plastic, made from naphtha, as blocks, stairs and slabs in 32 colours; all shapes swap in the stonecutter and the chisel. [PACK-24]**
+**Gasoline is mixed from naphtha and ethanol. Biodiesel needs ash, made by smelting dried kelp. [PACK-24]**
+**Biodiesel engines start at a quarter of their power and warm up in about 5 minutes, longer in the cold; Goggles show how warm. [PACK-24]**
+**Engines on biodiesel, ethanol and plant oil give a fifth to a third less; turbochargers burn three times the fuel. [PACK-24]**
+**Every oil deposit can run dry. [PACK-24]**
+**Diesel and gasoline superheat the Blaze Burner with Straw; biodiesel and plant oil only heat burners. [PACK-24]**
+**Belts run diagonally: connect two shafts that are offset to the side. Bare, andesite or brass casing. [CVY-02]**
+**Pokemon find their way over microblocks instead of getting stuck on half-high steps. Other mobs do too. [GEN-632, CCOR-44]**
+**Correction to 0.154.0: Split the Atom's accumulators still take two zinc ingots besides redstone and a golden sheet. [PACK-26]**
+**Stickbun needs far less memory right after a start. [PNP-208]**
+**Distant terrain is rebuilt less often while you play. [ORC-48]**
+**The first see-through Create part no longer freezes the game under shaders. [GEN-630]**
+
+- added cobblemoncorrections-0.17.9+1.21.1.jar
+- added create_conveyed-1.2.0-mc1.21.1-neoforge.jar
+- added create_fantastic_plastic-0.3.0-mc1.21.1-neoforge.jar
+- added framedoctor-0.9.2+1.21.1.jar
+- added plainsandpeaks-1.25.4.jar
+- added structuresrestructured-0.6.4+1.21.1.jar
+- removed cobblemoncorrections-0.17.6+1.21.1.jar
+- removed create_conveyed-1.1.0-mc1.21.1-neoforge.jar
+- removed framedoctor-0.8.3+1.21.1.jar
+- removed plainsandpeaks-1.25.3.jar
+- removed structuresrestructured-0.6.2+1.21.1.jar
+- 1 config, script or data files changed
+
+Tickets closed since the last release:
+- CCOR-44: Vanilla mobs plan through microblock cells (GEN-632 follow-up)
+- CVY-02: Diagonal belts between shafts that only convey: no shafts or tunnels along the diagonal (release 2)
+- GEN-630: Lag spike when I placed this headlamp.
+- GEN-632: Combee pathfinding appears to be stuck.
+- ORC-48: Distant Horizons uses 86% of a core all session: find what keeps its LODs rebuilding
+- PNP-208: The plate-world solve after a server start allocates 28 GB in 42 s and stops the server up to 1.2 s
+
 ## 0.154.0 (2026-12-26)
 
 **Hoppers, chutes and pipes can feed a Brass Belt from above anywhere along its length. [CVY-07]**

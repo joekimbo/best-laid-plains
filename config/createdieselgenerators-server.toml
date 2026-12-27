@@ -14,7 +14,7 @@
 		#Turbocharged Diesel Engine Speed Multiplier
 		"Turbocharged Diesel Engine Speed Multiplier" = 2.0
 		#Turbocharged Diesel Engine Burn Rate Multiplier
-		"Turbocharged Diesel Engine Burn Rate Multiplier" = 1.0
+		"Turbocharged Diesel Engine Burn Rate Multiplier" = 3.0
 		#Whenever Normal Diesel Engines are enabled
 		"Normal Diesel Engines" = true
 		#Whenever Modular Diesel Engines are enabled
@@ -29,7 +29,7 @@
 		"Engines controlled by analog lever" = true
 
 	["Server Configs"."Oil Config"]
-		"Infinite oil chunk threshold" = 10000000
+		"Infinite oil chunk threshold" = 2147483647
 		"Oil chunk threshold" = 4000000
 		"Disable normal oil chunks" = false
 		"Disable high oil chunks" = false
