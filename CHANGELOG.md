@@ -1,5 +1,25 @@
 # Best Laid Plains: changelog
 
+## 0.156.0 (2026-12-27)
+
+**Update the pack before joining: whenitrains changed what clients need (older packs are refused at join).**
+**Distant Horizons 3.5.0: distant land uses less of your processor. [ORC-47]**
+**The game starts about 2 seconds faster. [IC2-76]**
+**The backpack swaps to the right tool on microblocks too. [GEN-631]**
+**Arrows on one-way valves show only on the valve you look at. [GEN-633]**
+
+- DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar -> DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar
+- added plainolpatches-5.7.0+1.21.1.jar
+- added whenitrains-0.10.0+1.21.1.jar
+- removed plainolpatches-5.6.0+1.21.1.jar
+- removed whenitrains-0.7.3+1.21.1.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- GEN-631: The backpack isn't auto-swapping me to the axe when I hit this block.
+- GEN-633: This constant pattern of green arrows is annowing. Is there a way to make it...
+- WIR-14: Greenhouses: judge the whole room, any size; farms underground
+
 ## 0.155.0 (2026-12-27)
 
 **Update the pack before joining: create_fantastic_plastic changed what clients need (older packs are refused at join).**
