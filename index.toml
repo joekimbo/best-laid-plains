@@ -6858,8 +6858,8 @@ hash = "411793d5f5c6d06334b95fea786240931e0591094674fb1fc93474a5e88a3f00"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-36-15.pw.toml"
-hash = "1f468211382b63f5887ebe0a25c65ce0e448b29bc713354b703ed5db13720c4a"
+file = "mods/cobblemonraidrevolution-neoforge-0-36-16.pw.toml"
+hash = "835327c69724c7f97122f487e292a900d9c95395f3f9201bc462360e87d0d44f"
 metafile = true
 
 [[files]]
@@ -7023,8 +7023,8 @@ hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
 
 [[files]]
-file = "mods/create-conveyed-1-2-0-mc1-21-1-neoforge.pw.toml"
-hash = "b02e806038cab48caa7ec92380380e604390342885cc47a7bd2585d90fd9f7f0"
+file = "mods/create-conveyed-1-2-2-mc1-21-1-neoforge.pw.toml"
+hash = "e72bf874d17a2dea197a1614dbdf02b2166b6472a48da4d14840b918cc097b18"
 metafile = true
 
 [[files]]

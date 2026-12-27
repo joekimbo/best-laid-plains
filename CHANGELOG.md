@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.157.0 (2026-12-27)
+
+**The preview dots of a diagonal belt follow the path the belt will take. [CVY-09]**
+**Stickbun does less work for raids in the first minute after a start. [ORC-67]**
+
+- added cobblemonraidrevolution-neoforge-0.36.16.jar
+- added create_conveyed-1.2.2-mc1.21.1-neoforge.jar
+- removed cobblemonraidrevolution-neoforge-0.36.15.jar
+- removed create_conveyed-1.2.0-mc1.21.1-neoforge.jar
+
+Tickets closed since the last release:
+- CVY-09: Diagonal belt preview dots should follow the belt's path
+- ORC-67: Raid Revolution's segment restore takes 5.6% of the idle server thread
+
 ## 0.156.0 (2026-12-27)
 
 **Update the pack before joining: whenitrains changed what clients need (older packs are refused at join).**
