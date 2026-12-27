@@ -30,7 +30,7 @@ batteryDischargeRPM = 64
 #Max capacity of a Kinetic Battery in su-hours
 # Default: 512.0
 # Range: 0.0 ~ 8192.0
-batteryCapacity = 512.0
+batteryCapacity = 128.0
 #.
 #Allow Redstone Links to have wildcards in both slots [restart required]
 allowDualWildcardLink = false

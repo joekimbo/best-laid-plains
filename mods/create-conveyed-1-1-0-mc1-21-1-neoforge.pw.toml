@@ -1,0 +1,8 @@
+name = "create_conveyed-1.1.0-mc1.21.1-neoforge"
+filename = "create_conveyed-1.1.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_conveyed-1.1.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "dbaa8b9efa990a2531a0f4fa501d66ed498eb417c89bcff40df105f2cf8b43c71a312910a1fa16729efc6b59d40318e4e8b2d70d2a97b62280edc408bdc07a5c"

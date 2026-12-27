@@ -1,5 +1,50 @@
 # Best Laid Plains: changelog
 
+## 0.154.0 (2026-12-26)
+
+**Hoppers, chutes and pipes can feed a Brass Belt from above anywhere along its length. [CVY-07]**
+**Nether portals over deep ocean open on a platform above the water, no longer in a cave far below. [PNP-194]**
+**Travelling to another dimension no longer freezes the server in unexplored land. [PNP-194]**
+**Glass, framed glass, ice and leaves fit in timber frames, and filled frames mine at full speed. [GEN-626]**
+**Create's wrench also turns braces, stairs, logs, chests and armour stands, like Supplementaries' wrench. [GEN-625]**
+**Copycats made of concrete or metal get the shader pack's shine again. [GEN-533]**
+**Raid clouds fade into the distance like the landscape; their beam stays as a landmark. [CRR-127]**
+**Split the Atom's accumulators need redstone and a golden sheet instead of zinc, hold at most 100 blocks and pass 8,192 FE a tick. [PACK-26]**
+**Kinetic Batteries hold a quarter as much (128 SU-hours); fuller ones keep their charge until it is used. [PACK-26]**
+**Industrial Craft 2's ESU is built around an MFSU. [PACK-26]**
+**Create: New Age's motor no longer makes a little more power than it is fed. [GEN-623]**
+**Villagers stop walking to dining spots nobody can reach. [KAR-92]**
+**The game starts a little faster, and the server does less work right after a start. [GEN-610, CRR-128]**
+
+- added cobblemonraidrevolution-neoforge-0.36.15.jar
+- added create_conveyed-1.1.0-mc1.21.1-neoforge.jar
+- added create_prospecting-0.20.3-mc1.21.1-neoforge.jar
+- added framedoctor-0.8.3+1.21.1.jar
+- added mca-karma-4.20.1.jar
+- added plainolpatches-5.6.0+1.21.1.jar
+- added plainsandpeaks-1.25.3.jar
+- removed cobblemonraidrevolution-neoforge-0.36.14.jar
+- removed create_conveyed-1.0.3-mc1.21.1-neoforge.jar
+- removed create_prospecting-0.20.2-mc1.21.1-neoforge.jar
+- removed framedoctor-0.8.2+1.21.1.jar
+- removed mca-karma-4.19.9.jar
+- removed plainolpatches-5.5.3+1.21.1.jar
+- removed plainsandpeaks-1.25.1.jar
+- 2 config, script or data files changed
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CP-33: Surface Samples: 8 ore-sample loot tables fail to load (missing IE/Mekanism items)
+- CP-34: Deposit list edge warning counts Sable ship-storage regions as explored land
+- CRR-127: The raid clouds don't fade with distance like the rest of the terrain.
+- CRR-128: The saved chunk check builds the whole boss pool to answer yes or no: 15.7 GB of garbage in a minute after a start
+- CVY-07: Brass Belts take items only at their ends: say so, and reconsider input from above
+- GEN-533: Copycat concrete isn't shaded properly.
+- GEN-623: New Age motor on 1 to 2 FE/t gives back more than it takes
+- KAR-90: Villagers only plant crops that suit the place and season (goes with When it Rains' crop rules)
+- KAR-92: A village keeps choosing an unreachable meal spot
+- PNP-194: Nether portal exit into unsolved land stalls the server thread for minutes
+
 ## 0.153.0 (2026-12-26)
 
 **Update the pack before joining: create_conveyed, create_i_choose_you, create_prospecting changed what clients need (older packs are refused at join).**

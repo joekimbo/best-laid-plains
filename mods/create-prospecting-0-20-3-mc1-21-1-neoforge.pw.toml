@@ -1,0 +1,8 @@
+name = "create_prospecting-0.20.3-mc1.21.1-neoforge"
+filename = "create_prospecting-0.20.3-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_prospecting-0.20.3-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "bed20620943250257eb14ee60e99a25d0a0ffe1756559d27ac0add0192927dbe0b02c57f11e14439114309f8883c0f408dbefbd1513b6b666ca1c86eae86fccb"
