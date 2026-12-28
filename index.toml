@@ -6648,11 +6648,6 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-37-1.pw.toml"
-hash = "8d7d50f27a32d383ba74a0de0610aca2716a0de2d44cf86dcb890b2e4b426195"
-metafile = true
-
-[[files]]
 file = "mods/buried-wrecks.pw.toml"
 hash = "bf46febfa0c07726923887537aa103ae380ad70385f76d995d3227b1d3a8239c"
 metafile = true
@@ -8063,8 +8058,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-8-1-1-21-1.pw.toml"
-hash = "570ac0f5b2c41c283ced78f947ab09839e621d235c9d99239af5acf3ba4f9d23"
+file = "mods/plainolpatches-5-9-0-1-21-1.pw.toml"
+hash = "257c4293ce091de6d09b20d7be2dee1b5fd347e091afee4e50ce59c963d1b084"
 metafile = true
 
 [[files]]
@@ -8125,6 +8120,11 @@ metafile = true
 [[files]]
 file = "mods/project-1411987.pw.toml"
 hash = "b3fd558df379d16d4ba868b63bb0ecb68c37ce348805fd518d684dc22b759b5f"
+metafile = true
+
+[[files]]
+file = "mods/project-1743609.pw.toml"
+hash = "38107dab901acb79ab0eef7fd0c4dfee76c540b7a4983a7ffd3d10219b494d7b"
 metafile = true
 
 [[files]]

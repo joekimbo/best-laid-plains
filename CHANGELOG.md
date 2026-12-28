@@ -1,5 +1,18 @@
 # Best Laid Plains: changelog
 
+## 0.161.0 (2026-12-28)
+
+**JourneyMap no longer saves map areas that haven't changed: much less memory churn, fewer stutters. [GEN-642]**
+**Attachments you unticked in the report window stay unticked when you reuse your last choice. [BUG-53]**
+
+- added plainolpatches-5.9.0+1.21.1.jar
+- added buggered-0.37.2.jar
+- removed buggered-0.37.1.jar
+- removed plainolpatches-5.8.1+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-642: Client memory full: freezes up to 2.5 s after two hours
+
 ## 0.160.0 (2026-12-28)
 
 **In double and triple battles the alpha's boost now goes to the alpha itself, not to the first Pokemon. [GEN-639]**
