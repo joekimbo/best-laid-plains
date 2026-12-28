@@ -6648,8 +6648,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-36-1.pw.toml"
-hash = "0f1ffb35898558c222913f18108747c5d045ade3c4c0e01e12a9c744f9ee145a"
+file = "mods/buggered-0-36-2.pw.toml"
+hash = "79a7f10cbc1d71ec0681cde7e3edf04e225581d7c7a481100aacd9638f38e302"
 metafile = true
 
 [[files]]
@@ -6738,8 +6738,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-16-1.pw.toml"
-hash = "7ef085bb6f74675d4e04a27e58ea734f0a2c15d63206729da2a6b9f680a41c70"
+file = "mods/cobblecare-1-17-0.pw.toml"
+hash = "71170c715598fe10d162e231c12630aeb325db193b3a4c3dfeedfcc6803cfb8b"
 metafile = true
 
 [[files]]
@@ -7023,8 +7023,8 @@ hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
 
 [[files]]
-file = "mods/create-conveyed-1-2-2-mc1-21-1-neoforge.pw.toml"
-hash = "e72bf874d17a2dea197a1614dbdf02b2166b6472a48da4d14840b918cc097b18"
+file = "mods/create-conveyed-1-4-0-mc1-21-1-neoforge.pw.toml"
+hash = "29640dd0a880e796cc864183fb1ef020b2482a0b4bfb1131c802f5b30229010c"
 metafile = true
 
 [[files]]
@@ -7078,8 +7078,8 @@ hash = "e5467045036d4d8b0bb82b1ac72f49856c00b70c6ada012019f1639abf9bfd75"
 metafile = true
 
 [[files]]
-file = "mods/create-fantastic-plastic-0-3-0-mc1-21-1-neoforge.pw.toml"
-hash = "1b452d496f941e34affdd9bbec59a13bf01a43c915811c7f832daedd992d7e5c"
+file = "mods/create-fantastic-plastic-0-4-1-mc1-21-1-neoforge.pw.toml"
+hash = "769abbdf54118b5a58d59e88036d706991e8f83fcdb7d4e8976b64c4c747978a"
 metafile = true
 
 [[files]]
@@ -7858,8 +7858,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-20-1.pw.toml"
-hash = "47af798e56645af165979074fcb9b75385612b3d793eea3fb5bec52b2d019857"
+file = "mods/mca-karma-4-20-3.pw.toml"
+hash = "60fc25a559a5615a348ef0785186aef2cc8eb2a76b29f0872433015863bd8b3b"
 metafile = true
 
 [[files]]
@@ -8028,6 +8028,11 @@ hash = "3e11e8bad0f4359c8acd148fce8ae10ded2249e92b28d5ae0aaf9c9bb7756726"
 metafile = true
 
 [[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "633a38ddad96c055cf8ef5b8843fe6831059da414de743d5ac3ccb952da0cb30"
+metafile = true
+
+[[files]]
 file = "mods/paxi.pw.toml"
 hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
 metafile = true
@@ -8058,8 +8063,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-7-0-1-21-1.pw.toml"
-hash = "3c4b87d0b8e83d3b846d528417b1b834ef922377e5c41ece6289a299ed0cc531"
+file = "mods/plainolpatches-5-8-1-1-21-1.pw.toml"
+hash = "570ac0f5b2c41c283ced78f947ab09839e621d235c9d99239af5acf3ba4f9d23"
 metafile = true
 
 [[files]]
@@ -8378,11 +8383,6 @@ hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
-metafile = true
-
-[[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "5c98e0e94eeb4867266a1d3cfabafa3f31922e8022b2228b80a250cf13b81a10"
 metafile = true
@@ -8448,8 +8448,8 @@ hash = "28748229b2ef0c7a69c1f52aa8b1581d8d444ca6e6a30955064775da7dc81390"
 metafile = true
 
 [[files]]
-file = "mods/trainers-delight-0-14-2.pw.toml"
-hash = "1ebc2a00c64399361fc392d61cf87bbdc3a26351e650d29215301a3061c088b5"
+file = "mods/trainers-delight-0-14-3.pw.toml"
+hash = "5987c8f4764c679663b55bebc9fbede39dd898d0fbbfbfeee509dfc7b444b303"
 metafile = true
 
 [[files]]
@@ -8479,7 +8479,7 @@ metafile = true
 
 [[files]]
 file = "mods/via-romana.pw.toml"
-hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
+hash = "84ee5161f2e8c3a50c976ee94f900025de6f0b7bcb88999462f44ff2f9bb5d79"
 metafile = true
 
 [[files]]

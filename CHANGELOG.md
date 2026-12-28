@@ -1,5 +1,47 @@
 # Best Laid Plains: changelog
 
+## 0.158.0 (2026-12-28)
+
+**Create schematics print Brass Belts and diagonal belts whole. [CVY-05]**
+**Plastic bricks, large bricks, tiles and small tiles in every colour, with stairs and slabs. [PACK-29]**
+**Corner stairs made of plastic no longer show the purple missing-texture cube. [PACK-31]**
+**The unlit soul campfire pot no longer shows the missing-texture cube. [TD-16]**
+**A Display Link can read the items on a Brass Belt. [CVY-04]**
+**The game starts about 4 seconds sooner. [GEN-634]**
+**Pokemon that benefit from a status (Guts, Poison Heal, Sleep Talk...) no longer shake it off. [CC-99]**
+**Fixes a memory leak that made long sessions freeze (block faces of copper were never freed). [GEN-643]**
+**Villagers only work fields that belong to their village and no longer touch players' crops, logs, ponds or lawns. [KAR-98]**
+**On their own they now fish, in every village, but no longer hunt or fell trees. [KAR-96]**
+
+- via_romana-2.2.3+1.21.1-neoforge.jar -> via_romana-2.2.3+1.21.1-neoforge.jar
+- added buggered-0.36.2.jar
+- added Cobblecare-1.17.0.jar
+- added create_conveyed-1.4.0-mc1.21.1-neoforge.jar
+- added create_fantastic_plastic-0.4.1-mc1.21.1-neoforge.jar
+- added mca-karma-4.20.3.jar
+- added supermartijn642configlib-1.1.8-neoforge-mc1.21.jar
+- added plainolpatches-5.8.1+1.21.1.jar
+- added trainers-delight-0.14.3.jar
+- removed buggered-0.36.1.jar
+- removed Cobblecare-1.16.1.jar
+- removed create_conveyed-1.2.2-mc1.21.1-neoforge.jar
+- removed create_fantastic_plastic-0.3.0-mc1.21.1-neoforge.jar
+- removed mca-karma-4.20.1.jar
+- removed plainolpatches-5.7.0+1.21.1.jar
+- removed supermartijn642configlib-1.1.8-neoforge-mc1.21.jar
+- removed trainers-delight-0.14.2.jar
+
+Tickets closed since the last release:
+- BUG-52: Privacy check drops the whole recording instead of the one event
+- CC-99: Pokémon that benefit from a status don't shake it off
+- CVY-04: Display Link reads a Brass Belt's items
+- CVY-05: Create schematics print Brass Belts whole
+- GEN-634: Faster launch: build Puzzles Lib's top-level model location set once, ahead
+- GEN-643: Create: Oxidized never frees block faces: client memory fills until it freezes
+- KAR-96: No chore starts for 10 minutes in a bare village
+- PACK-29: Plastic bricks and tiles in all 32 colours
+- TD-16: Unlit soul campfire pot shows the missing-texture cube
+
 ## 0.157.0 (2026-12-27)
 
 **The preview dots of a diagonal belt follow the path the belt will take. [CVY-09]**
