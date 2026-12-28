@@ -1,5 +1,36 @@
 # Best Laid Plains: changelog
 
+## 0.163.0 (2026-12-28)
+
+**Update the pack before joining: whenitrains changed or added blocks or items (older packs show wrong blocks or cannot join).**
+**Wild flowers bloom by season and rest in winter; what you plant returns each spring on its own spot. [WIR-15]**
+**Water wheels: water sets the power, fall adds up to it (+10% a block); goggles show both. [CR-22]**
+**Heated devices feel the seasons outdoors: more loss in winter, less in summer; walls protect. [CR-23]**
+**Biodiesel engines warm up by the local air temperature. [CFP-01]**
+**Lodge screens: faint texts are readable now. [CCV-187, CICY-82]**
+**Farming villagers harvest plant by plant while they work, without server spikes. [KAR-97]**
+
+- added cobblemon-conveniences-0.56.5.jar
+- added create_charon-0.8.3.jar
+- added create_fantastic_plastic-0.5.1-mc1.21.1-neoforge.jar
+- added create_i_choose_you-0.26.3.jar
+- added create_renewables-2.11.3.jar
+- added mca-karma-4.20.4.jar
+- added whenitrains-0.11.1+1.21.1.jar
+- removed cobblemon-conveniences-0.56.4.jar
+- removed create_charon-0.8.2.jar
+- removed create_fantastic_plastic-0.5.0-mc1.21.1-neoforge.jar
+- removed create_i_choose_you-0.26.2.jar
+- removed create_renewables-2.9.3.jar
+- removed mca-karma-4.20.3.jar
+- removed whenitrains-0.10.2+1.21.1.jar
+
+Tickets closed since the last release:
+- CCV-187: Lodge battle list: "6 turns" and "Lost, fainted" are almost invisible
+- CFP-01: Engine heating ignores winter outside always-cold biomes
+- CICY-82: Lodge screens: text too faint to read (grey on grey)
+- CR-22: The highlighted water doesn't seem accurate, and it overlaps with itself.
+
 ## 0.162.0 (2026-12-28)
 
 **Fluid pipes take half the server time: networks where nothing changes are no longer recalculated. [GEN-636]**
