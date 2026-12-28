@@ -1,5 +1,24 @@
 # Best Laid Plains: changelog
 
+## 0.160.0 (2026-12-28)
+
+**In double and triple battles the alpha's boost now goes to the alpha itself, not to the first Pokemon. [GEN-639]**
+**The game now records why it froze and what fills its memory, in small local files without names or places. [FD-17]**
+**Bees and Combee in a hive stay tied to their pasture and come back to it. [CCV-186]**
+**Reports can include that memory record: its own row in the report window, with an explanation, can be unticked. [BUG-53]**
+
+- added buggered-0.37.1.jar
+- added cobblemon-conveniences-0.56.4.jar
+- added framedoctor-0.10.0+1.21.1.jar
+- removed buggered-0.36.2.jar
+- removed cobblemon-conveniences-0.56.2.jar
+- removed framedoctor-0.9.2+1.21.1.jar
+
+Tickets closed since the last release:
+- BUG-53: Every client report carries Frame Doctor's memory record
+- CCV-186: I've been releasing a bunch of combee to man the beehives here and they're ju...
+- GEN-639: "Alpha Geodude" in the text box despite the fact that the alpha is clearly Go...
+
 ## 0.159.0 (2026-12-28)
 
 **Update the pack before joining: create_fantastic_plastic changed what clients need (older packs are refused at join).**

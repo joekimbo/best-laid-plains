@@ -6648,8 +6648,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-36-2.pw.toml"
-hash = "79a7f10cbc1d71ec0681cde7e3edf04e225581d7c7a481100aacd9638f38e302"
+file = "mods/buggered-0-37-1.pw.toml"
+hash = "8d7d50f27a32d383ba74a0de0610aca2716a0de2d44cf86dcb890b2e4b426195"
 metafile = true
 
 [[files]]
@@ -6768,8 +6768,8 @@ hash = "3cbe0201f6b54321fdceab076119c97613586d75216a8db5289d2f18604cbe51"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-56-2.pw.toml"
-hash = "9a2830a3ebf77690c1dcec29d7340fcb6b3ed3dfbcb9f8477f2744e0c280326d"
+file = "mods/cobblemon-conveniences-0-56-4.pw.toml"
+hash = "d960bfae826d78a8a3532071919b1ed9ed20489a2470039d555eadf23025b95f"
 metafile = true
 
 [[files]]
@@ -7538,8 +7538,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-9-2-1-21-1.pw.toml"
-hash = "265e3955eb05a63b1e9c0e8819b6bda6a06376cd5f59a451d15d0810211f319a"
+file = "mods/framedoctor-0-10-0-1-21-1.pw.toml"
+hash = "0bb8abf237dbffad7d7c1d8f2f9704c1ea2afddf2747ae1ff95b526e64a055d6"
 metafile = true
 
 [[files]]
