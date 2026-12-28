@@ -6818,8 +6818,8 @@ hash = "694f71dc4ea8fbd7f8f7fe1d6182943320fa3dfbfcfa5af47983c0c3c47c452e"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-ride-or-die-0-8-1.pw.toml"
-hash = "56a3770606afcc48d9d0d80e236cf8a686088014b968464f7c024eb693a3a3f3"
+file = "mods/cobblemon-ride-or-die-0-8-2.pw.toml"
+hash = "98b7d0040061f50066cf9766db2d6bd5adb27021b9518d39a2b2f0ed5bac4c59"
 metafile = true
 
 [[files]]
@@ -7078,8 +7078,8 @@ hash = "e5467045036d4d8b0bb82b1ac72f49856c00b70c6ada012019f1639abf9bfd75"
 metafile = true
 
 [[files]]
-file = "mods/create-fantastic-plastic-0-4-1-mc1-21-1-neoforge.pw.toml"
-hash = "769abbdf54118b5a58d59e88036d706991e8f83fcdb7d4e8976b64c4c747978a"
+file = "mods/create-fantastic-plastic-0-5-0-mc1-21-1-neoforge.pw.toml"
+hash = "9ff167281d1ef308b1b12eb3731e14b922528eeb8ad68a7b03ae4454d59716f1"
 metafile = true
 
 [[files]]
@@ -8493,8 +8493,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-10-0-1-21-1.pw.toml"
-hash = "067171fbc1435495197594b92dff944ae7e7d77140631ce5e9c27178e5abbd71"
+file = "mods/whenitrains-0-10-2-1-21-1.pw.toml"
+hash = "4b68201f3fe885dc8cc5435d5a37d8d5a2740d2f03447ea16e747b08ad2effe6"
 metafile = true
 
 [[files]]

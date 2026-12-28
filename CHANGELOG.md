@@ -1,5 +1,20 @@
 # Best Laid Plains: changelog
 
+## 0.159.0 (2026-12-28)
+
+**Update the pack before joining: create_fantastic_plastic changed what clients need (older packs are refused at join).**
+**Seasons matter for crops now: each grows only when it's warm enough for it. In winter most rest outdoors; nothing dies. [WIR-18]**
+**Closed greenhouses with a Season Core keep growing all year. [WIR-18]**
+**Riding up steps, your Pokemon's head no longer pops up in front of you. [GEN-577]**
+**Connecting plastic: blocks, slabs and stairs without lines between them (the connecting button in Rechiseled's chisel). [PACK-30]**
+
+- added cobblemon-ride-or-die-0.8.2.jar
+- added create_fantastic_plastic-0.5.0-mc1.21.1-neoforge.jar
+- added whenitrains-0.10.2+1.21.1.jar
+- removed cobblemon-ride-or-die-0.8.1.jar
+- removed create_fantastic_plastic-0.4.1-mc1.21.1-neoforge.jar
+- removed whenitrains-0.10.0+1.21.1.jar
+
 ## 0.158.0 (2026-12-28)
 
 **Update the pack before joining: it adds new blocks, and the server refuses older packs.**

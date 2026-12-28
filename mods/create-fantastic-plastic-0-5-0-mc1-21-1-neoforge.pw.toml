@@ -1,0 +1,8 @@
+name = "create_fantastic_plastic-0.5.0-mc1.21.1-neoforge"
+filename = "create_fantastic_plastic-0.5.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_fantastic_plastic-0.5.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "0bf40e95ee0e30bbcb018cb9b5330b4f9763185e355f23e197ce404766d8728d86d2d27e7896a9b1990fb28c5b5554605725256cfaa71bcd765284e068a57889"

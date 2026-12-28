@@ -1,0 +1,8 @@
+name = "whenitrains-0.10.2+1.21.1"
+filename = "whenitrains-0.10.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/whenitrains-0.10.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d47d7e5c140ad6e74a60b34ae6b46e9333d4e2f48320b20b3445880e1090da326d3b8cbb293d8c7192760e86b4edfbd8cbf05bd571f4d8e7ad7933e1550d134b"
