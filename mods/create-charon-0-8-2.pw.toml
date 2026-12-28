@@ -1,0 +1,8 @@
+name = "create_charon-0.8.2"
+filename = "create_charon-0.8.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_charon-0.8.2.jar"
+hash-format = "sha512"
+hash = "0d5375f1e1bb36391fc456a0e1cbf44be031e46743d09aca975343bb2c0d379cc8ee9d3de0e819b7ee7ab3fe5661bb82485cb0eb1c28f7f41da5c1755903d2e8"

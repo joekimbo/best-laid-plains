@@ -1,5 +1,18 @@
 # Best Laid Plains: changelog
 
+## 0.162.0 (2026-12-28)
+
+**Fluid pipes take half the server time: networks where nothing changes are no longer recalculated. [GEN-636]**
+**Charon's recovery fee can be paid from coins and bank account together. [CHA-07]**
+
+- added create_charon-0.8.2.jar
+- added plainolpatches-5.10.0+1.21.1.jar
+- removed create_charon-0.8.1.jar
+- removed plainolpatches-5.9.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CHA-07: Recovery fee can be paid partly from the bank account and partly in coins
+
 ## 0.161.0 (2026-12-28)
 
 **JourneyMap no longer saves map areas that haven't changed: much less memory churn, fewer stutters. [GEN-642]**

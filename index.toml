@@ -7003,8 +7003,8 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
-file = "mods/create-charon-0-8-1.pw.toml"
-hash = "cd37d4c9b03edd06919d9deb0de4fc985f885820ad325e85134d96615b2b24d9"
+file = "mods/create-charon-0-8-2.pw.toml"
+hash = "793adb30a2578955a1897bcc6c9ab39d87bb7fd3169b1b2ba8596abd0111d8df"
 metafile = true
 
 [[files]]
@@ -8058,8 +8058,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-9-0-1-21-1.pw.toml"
-hash = "257c4293ce091de6d09b20d7be2dee1b5fd347e091afee4e50ce59c963d1b084"
+file = "mods/plainolpatches-5-10-0-1-21-1.pw.toml"
+hash = "24283357a97ece20937c5621137a40d8ce7e2f6d6e6f806be49ca7b98a7f0891"
 metafile = true
 
 [[files]]
