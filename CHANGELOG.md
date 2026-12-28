@@ -2,6 +2,7 @@
 
 ## 0.158.0 (2026-12-28)
 
+**Update the pack before joining: it adds new blocks, and the server refuses older packs.**
 **Create schematics print Brass Belts and diagonal belts whole. [CVY-05]**
 **Plastic bricks, large bricks, tiles and small tiles in every colour, with stairs and slabs. [PACK-29]**
 **Corner stairs made of plastic no longer show the purple missing-texture cube. [PACK-31]**
