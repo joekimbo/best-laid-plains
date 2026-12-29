@@ -6760,8 +6760,8 @@ hash = "3cbe0201f6b54321fdceab076119c97613586d75216a8db5289d2f18604cbe51"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-56-5.pw.toml"
-hash = "aa8d0ec5fff1dade4c3443dd0be46b005df85fffe8a243830a733e9ea6fc976d"
+file = "mods/cobblemon-conveniences-0-56-6.pw.toml"
+hash = "cf6ea8ac6b92512a45c21ee4bf40e1b6e5bb267d247fba2bef01f6845edbd7f1"
 metafile = true
 
 [[files]]
@@ -6850,8 +6850,8 @@ hash = "411793d5f5c6d06334b95fea786240931e0591094674fb1fc93474a5e88a3f00"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-36-16.pw.toml"
-hash = "835327c69724c7f97122f487e292a900d9c95395f3f9201bc462360e87d0d44f"
+file = "mods/cobblemonraidrevolution-neoforge-0-37-0.pw.toml"
+hash = "0611ca3cdd5737e8216519940614c0b5a1feb839fdcedf495729a7ad290b1415"
 metafile = true
 
 [[files]]
@@ -7530,8 +7530,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-11-1-1-21-1.pw.toml"
-hash = "c0f2fd9d2904f6d805f42a7242b6ec4b15d4aac5d10a0cf2e58f6113a209f3fe"
+file = "mods/framedoctor-0-12-0-1-21-1.pw.toml"
+hash = "f915863c7ca9ce1a6973ff173f38a4fe2cde7e5b24d581183c1cc44f0a9191fa"
 metafile = true
 
 [[files]]
@@ -7850,8 +7850,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-21-1.pw.toml"
-hash = "e01f0399d2f5315a92329387bee131d878843989735d8be7367ac3538088aea8"
+file = "mods/mca-karma-4-21-2.pw.toml"
+hash = "115117d95eb88abbe16b6611dc1a4827cd64da977a3949760b60f0dce849d818"
 metafile = true
 
 [[files]]

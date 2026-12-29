@@ -1,5 +1,25 @@
 # Best Laid Plains: changelog
 
+## 0.167.0 (2026-12-29)
+
+**Lodge battles no longer hang and get called off when a move hits several targets. [CCV-188]**
+**Distant raid beacons fade into the air, so you can see which raid is near and which is far. [CRR-129]**
+**Village shops never sell for less than the Banker pays. [KAR-99]**
+
+- added cobblemon-conveniences-0.56.6.jar
+- added cobblemonraidrevolution-neoforge-0.37.0.jar
+- added framedoctor-0.12.0+1.21.1.jar
+- added mca-karma-4.21.2.jar
+- removed cobblemon-conveniences-0.56.5.jar
+- removed cobblemonraidrevolution-neoforge-0.36.16.jar
+- removed framedoctor-0.11.1+1.21.1.jar
+- removed mca-karma-4.21.1.jar
+
+Tickets closed since the last release:
+- CCV-188: Lodge battles hang on spread moves and are called off after 30 seconds
+- CRR-129: Distant raid beams and clouds should look as if there were air in front of them
+- KAR-99: Shop prices never below what the Banker pays (keeps coins from being minted if the emerald rate is lowered)
+
 ## 0.166.0 (2026-12-29)
 
 **Hungry villages in the cold melt a fishing hole with a lantern and keep it open all winter. [KAR-91]**
