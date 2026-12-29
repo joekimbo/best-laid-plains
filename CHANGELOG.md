@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.168.0 (2026-12-29)
+
+**Buggered can attach a memory breakdown by mod; the game stands still for up to half a minute while it counts. [FD-17]**
+**The game starts a little faster. [GEN-611]**
+
+- added buggered-0.38.0.jar
+- added plainolpatches-5.13.0+1.21.1.jar
+- removed buggered-0.37.2.jar
+- removed plainolpatches-5.12.0+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-606: POP Spawn Animations: log the pending-mob set size on Stickbun, then per-level lists (1.05% of tick)
+- GEN-611: Faster launch: Pickup Notifier and CTM handle models when first used
+
 ## 0.167.0 (2026-12-29)
 
 **Lodge battles no longer hang and get called off when a move hits several targets. [CCV-188]**

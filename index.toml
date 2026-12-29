@@ -6640,8 +6640,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-37-2.pw.toml"
-hash = "2633dcad06540c98c35c7af1d0b9a483cae402c6c842d95be845ef126b6027aa"
+file = "mods/buggered-0-38-0.pw.toml"
+hash = "694d735e2aca63deca59bd82c70517c6856e576058240e94a6448efb07e95ee1"
 metafile = true
 
 [[files]]
@@ -8055,8 +8055,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-12-0-1-21-1.pw.toml"
-hash = "19e9922c3fb35c79f0a43032993e31b39c99ef75297b4559537627b6eaaa3f54"
+file = "mods/plainolpatches-5-13-0-1-21-1.pw.toml"
+hash = "c14369b6ef9c783d69fbd36c681f29a1eb75c11ae00ca896a65cffc6a4b9ce16"
 metafile = true
 
 [[files]]
