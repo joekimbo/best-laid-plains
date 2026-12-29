@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.164.0 (2026-12-28)
+
+**Small vector thrusters are no longer drawn far away or behind you, for better frame rates. [GEN-645]**
+**AE2 networks with level emitters or monitors cause less server lag. [GEN-637]**
+**Trees in newly generated land no longer line up in a faint grid. [PNP-220]**
+
+- added plainolpatches-5.12.0+1.21.1.jar
+- added plainsandpeaks-1.25.5.jar
+- removed plainolpatches-5.10.0+1.21.1.jar
+- removed plainsandpeaks-1.25.4.jar
+
+Tickets closed since the last release:
+- GEN-637: AE2's stock list takes 4 to 15% of Stickbun's tick
+- GEN-645: Small vector thrusters are drawn 512 blocks away and behind your back (9% of the render thread at the airfield)
+- PNP-196: ConfiguredFeature.place hook can block in TileCache.provideAtChunk on the server thread (saplings): make it non-blocking
+- PNP-220: Trees stand in a 32-block grid (our fixed packing order)
+- PNP-221: Terrain settings of the first world opened stick for every later world in the same session
+
 ## 0.163.0 (2026-12-28)
 
 **Update the pack before joining: whenitrains changed or added blocks or items (older packs show wrong blocks or cannot join).**

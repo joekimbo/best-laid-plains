@@ -2517,10 +2517,6 @@ file = "config/paxi/datapack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
 [[files]]
-file = "config/paxi/datapacks/renewables-tuning/pack.mcmeta"
-hash = "b228e0b62f497193667e11b3301c6de9c4c68e316d83ca4e923c112cfffe9ee6"
-
-[[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
@@ -8054,8 +8050,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-10-0-1-21-1.pw.toml"
-hash = "24283357a97ece20937c5621137a40d8ce7e2f6d6e6f806be49ca7b98a7f0891"
+file = "mods/plainolpatches-5-12-0-1-21-1.pw.toml"
+hash = "19e9922c3fb35c79f0a43032993e31b39c99ef75297b4559537627b6eaaa3f54"
 metafile = true
 
 [[files]]
@@ -8064,8 +8060,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-25-4.pw.toml"
-hash = "6fc35eb9070ffd21bf8702d6c05f2441b542196730e6628fa7ab26b34779f9ad"
+file = "mods/plainsandpeaks-1-25-5.pw.toml"
+hash = "cb43e4075eebca7c48063967ef47215d509e7ef230a573692b738acb1fd28399"
 metafile = true
 
 [[files]]
