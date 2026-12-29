@@ -6640,6 +6640,11 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
+file = "mods/buggered-0-37-2.pw.toml"
+hash = "2633dcad06540c98c35c7af1d0b9a483cae402c6c842d95be845ef126b6027aa"
+metafile = true
+
+[[files]]
 file = "mods/buried-wrecks.pw.toml"
 hash = "bf46febfa0c07726923887537aa103ae380ad70385f76d995d3227b1d3a8239c"
 metafile = true
@@ -8112,11 +8117,6 @@ metafile = true
 [[files]]
 file = "mods/project-1411987.pw.toml"
 hash = "b3fd558df379d16d4ba868b63bb0ecb68c37ce348805fd518d684dc22b759b5f"
-metafile = true
-
-[[files]]
-file = "mods/project-1743609.pw.toml"
-hash = "38107dab901acb79ab0eef7fd0c4dfee76c540b7a4983a7ffd3d10219b494d7b"
 metafile = true
 
 [[files]]

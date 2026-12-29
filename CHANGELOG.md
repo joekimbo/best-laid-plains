@@ -1,5 +1,10 @@
 # Best Laid Plains: changelog
 
+## 0.165.1 (2026-12-28)
+
+- Fixes the update error "Invalid hash" for Buggered [ENG-196]
+- fixed the download of buggered-0.37.2.jar (same file)
+
 ## 0.165.0 (2026-12-28)
 
 **The game makes much less memory garbage while building the blocks you see. [GEN-644]**
