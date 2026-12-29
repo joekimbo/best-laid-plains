@@ -1,5 +1,20 @@
 # Best Laid Plains: changelog
 
+## 0.166.0 (2026-12-29)
+
+**Hungry villages in the cold melt a fishing hole with a lantern and keep it open all winter. [KAR-91]**
+**Oil lies in real fields now, beside mountain ranges and in shallow sea; the world's total is unchanged. [CP-35]**
+**The oil scanner tells you how much oil is below you. [CP-35]**
+
+- added create_prospecting-0.22.1-mc1.21.1-neoforge.jar
+- added mca-karma-4.21.1.jar
+- removed create_prospecting-0.20.3-mc1.21.1-neoforge.jar
+- removed mca-karma-4.20.4.jar
+
+Tickets closed since the last release:
+- CP-35: Oil fields and a new oil scanner (PACK-33)
+- PACK-33: Oil in real fields instead of specks everywhere
+
 ## 0.165.1 (2026-12-28)
 
 - Fixes the update error "Invalid hash" for Buggered [ENG-196]

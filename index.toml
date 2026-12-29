@@ -7145,8 +7145,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-20-3-mc1-21-1-neoforge.pw.toml"
-hash = "a4e67e9d6a5771fb1bd435e5d4b2c6ae3a57f505181c96a1a23f87df2fee7c97"
+file = "mods/create-prospecting-0-22-1-mc1-21-1-neoforge.pw.toml"
+hash = "d5fe6a83714f4578d323985e192bc840aa05582ceb9f31fafc9f4c3151350d31"
 metafile = true
 
 [[files]]
@@ -7850,8 +7850,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-20-4.pw.toml"
-hash = "bc8ebdedc7e76642eac74e28a28384e2ef6a4e49dced67b7bbc4704c7487614c"
+file = "mods/mca-karma-4-21-1.pw.toml"
+hash = "e01f0399d2f5315a92329387bee131d878843989735d8be7367ac3538088aea8"
 metafile = true
 
 [[files]]
