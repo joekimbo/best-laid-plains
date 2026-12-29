@@ -1,5 +1,10 @@
 # Best Laid Plains: changelog
 
+## 0.169.0 (2026-12-29)
+
+- added mca-karma-4.22.1.jar
+- removed mca-karma-4.21.2.jar
+
 ## 0.168.0 (2026-12-29)
 
 **Buggered can attach a memory breakdown by mod; the game stands still for up to half a minute while it counts. [FD-17]**

@@ -7850,8 +7850,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-21-2.pw.toml"
-hash = "115117d95eb88abbe16b6611dc1a4827cd64da977a3949760b60f0dce849d818"
+file = "mods/mca-karma-4-22-1.pw.toml"
+hash = "0e1ac3781f109d365bbdee11cf3d8013e938daccaf8e64428a9de7e2af15030c"
 metafile = true
 
 [[files]]
