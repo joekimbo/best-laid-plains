@@ -1,5 +1,16 @@
 # Best Laid Plains: changelog
 
+## 0.165.0 (2026-12-28)
+
+**The game makes much less memory garbage while building the blocks you see. [GEN-644]**
+**Buggered reports show more precisely which mods are using memory. [FD-17]**
+
+- added framedoctor-0.11.1+1.21.1.jar
+- removed framedoctor-0.10.0+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-644: Face culling makes 20% of the client's memory garbage (mods' hooks on every face)
+
 ## 0.164.0 (2026-12-28)
 
 **Small vector thrusters are no longer drawn far away or behind you, for better frame rates. [GEN-645]**

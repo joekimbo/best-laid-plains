@@ -7525,8 +7525,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-10-0-1-21-1.pw.toml"
-hash = "0bb8abf237dbffad7d7c1d8f2f9704c1ea2afddf2747ae1ff95b526e64a055d6"
+file = "mods/framedoctor-0-11-1-1-21-1.pw.toml"
+hash = "c0f2fd9d2904f6d805f42a7242b6ec4b15d4aac5d10a0cf2e58f6113a209f3fe"
 metafile = true
 
 [[files]]
