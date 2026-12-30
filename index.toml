@@ -7530,8 +7530,8 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
-file = "mods/framedoctor-0-12-0-1-21-1.pw.toml"
-hash = "f915863c7ca9ce1a6973ff173f38a4fe2cde7e5b24d581183c1cc44f0a9191fa"
+file = "mods/framedoctor-0-13-1-1-21-1.pw.toml"
+hash = "98f676ae441e53f5b264403c7f0a63ea18173d76ab042067f789f2c482cc1e4d"
 metafile = true
 
 [[files]]
@@ -8485,8 +8485,8 @@ hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
 
 [[files]]
-file = "mods/whenitrains-0-11-1-1-21-1.pw.toml"
-hash = "87c64c48c7a0e38040279d93b85298f5e2886f8a1849401cd04dbfa6dda1e5d1"
+file = "mods/whenitrains-0-12-0-1-21-1.pw.toml"
+hash = "a230e8e61b728bfff0027183f27b87b1fd0a87ca576a513bde5f3da7047a8bc8"
 metafile = true
 
 [[files]]

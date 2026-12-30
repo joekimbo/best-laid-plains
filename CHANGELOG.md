@@ -1,5 +1,12 @@
 # Best Laid Plains: changelog
 
+## 0.171.0 (2026-12-30)
+
+- added framedoctor-0.13.1+1.21.1.jar
+- added whenitrains-0.12.0+1.21.1.jar
+- removed framedoctor-0.12.0+1.21.1.jar
+- removed whenitrains-0.11.1+1.21.1.jar
+
 ## 0.170.0 (2026-12-29)
 
 - added create_flight_control_ponders-0.14.1-mc1.21.1-neoforge.jar
