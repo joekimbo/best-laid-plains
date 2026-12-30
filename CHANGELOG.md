@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.173.0 (2026-12-30)
+
+- added cobblemoncorrections-0.18.1+1.21.1.jar
+- added cobblemonraidrevolution-neoforge-0.37.1.jar
+- removed cobblemoncorrections-0.18.0+1.21.1.jar
+- removed cobblemonraidrevolution-neoforge-0.37.0.jar
+
+Tickets closed since the last release:
+- CRR-130: Raid regions: the once-a-second pass runs every tick while the empty server is frozen
+
 ## 0.172.0 (2026-12-30)
 
 - added cobblemoncorrections-0.18.0+1.21.1.jar
