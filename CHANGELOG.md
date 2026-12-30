@@ -1,5 +1,17 @@
 # Best Laid Plains: changelog
 
+## 0.170.0 (2026-12-29)
+
+- added create_flight_control_ponders-0.14.1-mc1.21.1-neoforge.jar
+- added create_prospecting-0.24.1-mc1.21.1-neoforge.jar
+- added redstonequill-1.0.2.jar
+- removed create_flight_control_ponders-0.14.0-mc1.21.1-neoforge.jar
+- removed create_prospecting-0.22.1-mc1.21.1-neoforge.jar
+- removed redstonequill-1.0.2.jar
+
+Tickets closed since the last release:
+- CP-37: Pumpjack drills its own well, opens the oil with explosives and pumps real crude oil
+
 ## 0.169.0 (2026-12-29)
 
 - added mca-karma-4.22.1.jar

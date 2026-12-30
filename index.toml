@@ -7080,8 +7080,8 @@ hash = "4c6f2232e99ddc3361bbd19fe7ec73a67c3650f732cb7c300ffc354dc672f893"
 metafile = true
 
 [[files]]
-file = "mods/create-flight-control-ponders-0-14-0-mc1-21-1-neoforge.pw.toml"
-hash = "2affd075988e4661ee99628663cfd09e4db9f955cdda94ed091e60718f01ab93"
+file = "mods/create-flight-control-ponders-0-14-1-mc1-21-1-neoforge.pw.toml"
+hash = "93eed62b77a2366ab731144f3e6c1759acefd458095bc7d01c95e99433bbb454"
 metafile = true
 
 [[files]]
@@ -7145,8 +7145,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-22-1-mc1-21-1-neoforge.pw.toml"
-hash = "d5fe6a83714f4578d323985e192bc840aa05582ceb9f31fafc9f4c3151350d31"
+file = "mods/create-prospecting-0-24-1-mc1-21-1-neoforge.pw.toml"
+hash = "79d5674dfe34dc6ad5896bc44e22a8e9bc21c504d3aa24c32f463365f0cf3ead"
 metafile = true
 
 [[files]]
@@ -8150,8 +8150,8 @@ hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
 metafile = true
 
 [[files]]
-file = "mods/redstone-quill.pw.toml"
-hash = "030f157af25654f2f4f05b2fb27d13ce4e2922c1e4c86e3112d936f648eacce3"
+file = "mods/redstone-brush.pw.toml"
+hash = "5a2df5a4e7ed7fe22704a74520f29f062b3d14a966588981c2cfdaa67c00e2d0"
 metafile = true
 
 [[files]]
