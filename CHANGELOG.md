@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.174.0 (2026-12-30)
+
+- added cobblemonraidrevolution-neoforge-0.37.2.jar
+- added create_i_choose_you-0.26.4.jar
+- added create_mechanical_auctioneer-0.22.1.jar
+- removed cobblemonraidrevolution-neoforge-0.37.1.jar
+- removed create_i_choose_you-0.26.3.jar
+- removed create_mechanical_auctioneer-0.22.0.jar
+
+Tickets closed since the last release:
+- CICY-83: Courier mailboxes: packages doubled or lost when a Postbox is moved or partly loaded
+- CMA-38: Ledger: the "Settle" label is light grey on light grey
+- CRR-132: A Revive used during a forced switch in a raid is lost if the raid ends first
+
 ## 0.173.0 (2026-12-30)
 
 - added cobblemoncorrections-0.18.1+1.21.1.jar

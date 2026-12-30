@@ -6850,8 +6850,8 @@ hash = "c258a0ad9757659435d13079f2a819061eb75b85afbbbe083cb6092c5c84554d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemonraidrevolution-neoforge-0-37-1.pw.toml"
-hash = "8c7e8570cb474deed64f4d68f9a8be468981c46aab96090f4e4345dfb0ce2699"
+file = "mods/cobblemonraidrevolution-neoforge-0-37-2.pw.toml"
+hash = "496b22a01ae04acf86c463b55163ac43528f31ef90f05975c2a8721a981080a3"
 metafile = true
 
 [[files]]
@@ -7095,8 +7095,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-26-3.pw.toml"
-hash = "5fd893f7453a9ebbc61de5f0de39633262a1dd1ab795725fe2db2ed6cc51bcfa"
+file = "mods/create-i-choose-you-0-26-4.pw.toml"
+hash = "ceed34a4fe035be02529cba3ac7f81ce1136467745eb3b8d858ac412fcbee3af"
 metafile = true
 
 [[files]]
@@ -7105,8 +7105,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-22-0.pw.toml"
-hash = "78031cee54ffe1b72b4ceeb468dfba1edd8e117aa67a53d44eeb05ba4853338d"
+file = "mods/create-mechanical-auctioneer-0-22-1.pw.toml"
+hash = "99f95b404c169837fdf9b4c5ba48c6a0f627e4e385fcec5e0b04487e8cecac68"
 metafile = true
 
 [[files]]
