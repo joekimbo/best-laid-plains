@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.175.0 (2026-12-30)
+
+- added create_prospecting-0.25.0-mc1.21.1-neoforge.jar
+- removed create_prospecting-0.24.1-mc1.21.1-neoforge.jar
+
+Tickets closed since the last release:
+- CP-40: Well tooltip: shorter last lines
+
 ## 0.174.0 (2026-12-30)
 
 - added cobblemonraidrevolution-neoforge-0.37.2.jar
