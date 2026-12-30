@@ -1,5 +1,16 @@
 # Best Laid Plains: changelog
 
+## 0.172.0 (2026-12-30)
+
+- added cobblemoncorrections-0.18.0+1.21.1.jar
+- added framedoctor-0.13.2+1.21.1.jar
+- removed cobblemoncorrections-0.17.9+1.21.1.jar
+- removed framedoctor-0.13.1+1.21.1.jar
+
+Tickets closed since the last release:
+- GEN-647: Combee stuck on inverted Macaw's roof block
+- ORC-49: Iris shadow pass is a quarter of the render thread: shadow distance 32 chunks
+
 ## 0.171.0 (2026-12-30)
 
 - added framedoctor-0.13.1+1.21.1.jar
