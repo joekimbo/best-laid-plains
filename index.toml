@@ -8065,8 +8065,8 @@ hash = "21f258f05a34fdaef73f0909cf3af73b71ed726dc5d66fa4761eb77b5aa469c7"
 metafile = true
 
 [[files]]
-file = "mods/plainsandpeaks-1-25-5.pw.toml"
-hash = "cb43e4075eebca7c48063967ef47215d509e7ef230a573692b738acb1fd28399"
+file = "mods/plainsandpeaks-1-25-6.pw.toml"
+hash = "2622511f7b642e228d2b5255086574d7a23477f025b6b91f4497ccb4151b59e3"
 metafile = true
 
 [[files]]

@@ -1,5 +1,10 @@
 # Best Laid Plains: changelog
 
+## 0.179.0 (2026-12-31)
+
+- added plainsandpeaks-1.25.6.jar
+- removed plainsandpeaks-1.25.5.jar
+
 ## 0.178.0 (2026-12-31)
 
 - added create_prospecting-0.25.1-mc1.21.1-neoforge.jar
