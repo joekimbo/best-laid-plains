@@ -7095,8 +7095,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-27-0.pw.toml"
-hash = "797b851ef7ff211dbee266c2f733f75350a0041c75346b8695d23ede60702880"
+file = "mods/create-i-choose-you-0-30-0.pw.toml"
+hash = "f2d7ab13507cdfabd93f2f5eb822dda239e881faecb3907def1357bb98fcf08c"
 metafile = true
 
 [[files]]
@@ -7320,8 +7320,8 @@ hash = "6e44ec956e8c2e3ef89bc43518f36374d378bbb57a3d043e83fde19be254ea77"
 metafile = true
 
 [[files]]
-file = "mods/dtcobblemon-1-3-1.pw.toml"
-hash = "f890950fb909ecf5bc4119739e8f7d0c49b0204ad24e5e12d450d1ceb0ef0ca0"
+file = "mods/dtcobblemon-1-3-2.pw.toml"
+hash = "636aab20a976dfb547e829fdefd12767db66f362ec7ca5ae30b816f54a79640d"
 metafile = true
 
 [[files]]
@@ -7345,8 +7345,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-68-4.pw.toml"
-hash = "58a5a86628eb008fc1f83026fc68894d3204f864e30e86ea41f8e5332727c8f7"
+file = "mods/dynamicroots-0-73-0.pw.toml"
+hash = "27fea8a3e72b08c8cf03ad4040e2787adef6d65edac5259ce773eb2e5965cc89"
 metafile = true
 
 [[files]]

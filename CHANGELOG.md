@@ -1,5 +1,25 @@
 # Best Laid Plains: changelog
 
+## 0.182.0 (2026-12-31)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+
+- added create_i_choose_you-0.30.0.jar
+- added dtcobblemon-1.3.2.jar
+- added dynamicroots-0.73.0.jar
+- removed create_i_choose_you-0.27.0.jar
+- removed dtcobblemon-1.3.1.jar
+- removed dynamicroots-0.68.4.jar
+
+Tickets closed since the last release:
+- CICY-85: Factory job: Ice types in Poké Freezers, fed ethers
+- CICY-88: Factory job: grasping Pokémon gather dropped items to a hung Magnet, Electric types much faster
+- DR-86: Seasonal plants: deciduous trees shed and leaf out
+- DR-91: 0.69.0: crown search runs outside the shed budget (~25x per tree per autumn); budget is wall clock, not thread CPU as claimed: fix before release
+- DR-94: Young trees keep their leaves in winter (no season shed for radius under 2)
+- DR-95: Trees and crops use the same temperature (trees grow through the plains winter while crops rest)
+- DR-97: Client crashes on start without Distant Horizons
+
 ## 0.181.0 (2026-12-31)
 
 - sta-0.7.1.jar -> sta-0.7.1.jar

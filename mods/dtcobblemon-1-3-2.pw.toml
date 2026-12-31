@@ -1,0 +1,8 @@
+name = "dtcobblemon-1.3.2"
+filename = "dtcobblemon-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/dtcobblemon-1.3.2.jar"
+hash-format = "sha512"
+hash = "65b02c337377ae13ca1a51b877a522d979ba9e26d4c977bb14b0997e51639ee4816fd7f4cbec22c2151299e959044a2f7c0ebaf70e97d22abd163bb37cdfb158"
