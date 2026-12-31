@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.178.0 (2026-12-31)
+
+- added create_prospecting-0.25.1-mc1.21.1-neoforge.jar
+- added structuresrestructured-0.7.1+1.21.1.jar
+- removed create_prospecting-0.25.0-mc1.21.1-neoforge.jar
+- removed structuresrestructured-0.7.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CP-41: Pool outpaces pump
+
 ## 0.177.0 (2026-12-31)
 
 - added Cobblecare-1.17.1.jar

@@ -7145,8 +7145,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-25-0-mc1-21-1-neoforge.pw.toml"
-hash = "9684075865438a3ef99dc063377b9b52a30d749f85f9e4896d643ec5db70f26c"
+file = "mods/create-prospecting-0-25-1-mc1-21-1-neoforge.pw.toml"
+hash = "08ec0e045091c0e55c166dadded0ab78f57c199c1ccbb65d16e5d2775f93f5c0"
 metafile = true
 
 [[files]]
@@ -8365,8 +8365,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-7-0-1-21-1.pw.toml"
-hash = "044eb93cb56e764a43a53624539145572a7641908c7a4e5688fd98e78ad46b9f"
+file = "mods/structuresrestructured-0-7-1-1-21-1.pw.toml"
+hash = "bf2e553a8364525bf0ce010d3c557b180ae6126150053040e49dcb943be69a4e"
 metafile = true
 
 [[files]]
