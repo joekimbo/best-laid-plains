@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.177.0 (2026-12-31)
+
+- added Cobblecare-1.17.1.jar
+- added plainolpatches-5.13.1+1.21.1.jar
+- removed Cobblecare-1.17.0.jar
+- removed plainolpatches-5.13.0+1.21.1.jar
+
+Tickets closed since the last release:
+- CC-100: Berries fed to another trainer's Pokémon change its effort values
+
 ## 0.176.0 (2026-12-30)
 
 - added create_i_choose_you-0.27.0.jar

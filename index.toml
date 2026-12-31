@@ -6730,8 +6730,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-17-0.pw.toml"
-hash = "71170c715598fe10d162e231c12630aeb325db193b3a4c3dfeedfcc6803cfb8b"
+file = "mods/cobblecare-1-17-1.pw.toml"
+hash = "0f7e20b793c55f1b63f69bbb52f2f1cb007387cdea927ac99297c0b0aa1f3391"
 metafile = true
 
 [[files]]
@@ -8055,8 +8055,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-13-0-1-21-1.pw.toml"
-hash = "c14369b6ef9c783d69fbd36c681f29a1eb75c11ae00ca896a65cffc6a4b9ce16"
+file = "mods/plainolpatches-5-13-1-1-21-1.pw.toml"
+hash = "576c98b71c9fdfc7a8feaee1cb6ad491198e322b0a4c93f1070951590d83554f"
 metafile = true
 
 [[files]]
