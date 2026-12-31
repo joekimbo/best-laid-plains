@@ -1,5 +1,23 @@
 # Best Laid Plains: changelog
 
+## 0.180.0 (2026-12-31)
+
+- added Cobblecare-1.18.0.jar
+- removed Cobblecare-1.17.1.jar
+
+Tickets closed since the last release:
+- CC-103: Cobblecare switches AI back on for Pokemon that something else froze
+- CC-104: Mochi can swallow effort values when the buffed stat is full
+- CC-105: Storage-block food is left over against the wrong ceiling
+- CC-106: Stop here stays on a Pokemon that is traded or stored
+- CC-107: Villager battles are never recognised (old mod id)
+- CC-108: An error in a battle hunger hook can break a battle
+- CC-109: Remembered summary page can exceed the shown Pokemon (latent crash)
+- CC-110: Rescue water can be scooped into a bucket
+- CC-111: The refusal sound cooldown map is never cleared
+- CC-112: Optional hooks that fail to apply say nothing
+- CC-113: Feeding from the wheel out of reach does nothing and says nothing
+
 ## 0.179.0 (2026-12-31)
 
 - added plainsandpeaks-1.25.6.jar

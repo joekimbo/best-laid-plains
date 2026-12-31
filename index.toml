@@ -6730,8 +6730,8 @@ hash = "fd3cf502094e8e33136397d3141c93d8732f6d3a306bb7cbc1a7c720832206e1"
 metafile = true
 
 [[files]]
-file = "mods/cobblecare-1-17-1.pw.toml"
-hash = "0f7e20b793c55f1b63f69bbb52f2f1cb007387cdea927ac99297c0b0aa1f3391"
+file = "mods/cobblecare-1-18-0.pw.toml"
+hash = "e7e2df4b6bba4264bbb2ab08b8e61fb595e9620d3a5236465b667c1e5871da3e"
 metafile = true
 
 [[files]]
