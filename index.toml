@@ -7095,8 +7095,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-26-4.pw.toml"
-hash = "ceed34a4fe035be02529cba3ac7f81ce1136467745eb3b8d858ac412fcbee3af"
+file = "mods/create-i-choose-you-0-27-0.pw.toml"
+hash = "797b851ef7ff211dbee266c2f733f75350a0041c75346b8695d23ede60702880"
 metafile = true
 
 [[files]]
@@ -7105,8 +7105,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-22-1.pw.toml"
-hash = "99f95b404c169837fdf9b4c5ba48c6a0f627e4e385fcec5e0b04487e8cecac68"
+file = "mods/create-mechanical-auctioneer-0-22-2.pw.toml"
+hash = "ee90ee28117ae9b3478a9409a8ab741e92e9c4d9daab935c0d0497b93f504393"
 metafile = true
 
 [[files]]
@@ -8365,8 +8365,8 @@ hash = "70cd30931bd186fd3f9770062dd998774ac9e1c0cf478938a62d5815ffdcfe5b"
 metafile = true
 
 [[files]]
-file = "mods/structuresrestructured-0-6-4-1-21-1.pw.toml"
-hash = "a2a2fe3cbd1bee742d462f1316ad8bf620711270d1f26ba32930ff058bd16e05"
+file = "mods/structuresrestructured-0-7-0-1-21-1.pw.toml"
+hash = "044eb93cb56e764a43a53624539145572a7641908c7a4e5688fd98e78ad46b9f"
 metafile = true
 
 [[files]]

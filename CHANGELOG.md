@@ -1,5 +1,19 @@
 # Best Laid Plains: changelog
 
+## 0.176.0 (2026-12-30)
+
+- added create_i_choose_you-0.27.0.jar
+- added create_mechanical_auctioneer-0.22.2.jar
+- added structuresrestructured-0.7.0+1.21.1.jar
+- removed create_i_choose_you-0.26.4.jar
+- removed create_mechanical_auctioneer-0.22.1.jar
+- removed structuresrestructured-0.6.4+1.21.1.jar
+
+Tickets closed since the last release:
+- CICY-84: Factory job: Klink, Klang and Klinklang attach to cogwheels and add stress capacity
+- CMA-39: Client crashes at startup when Cobblemon is not installed
+- SRS-20: Effortless Building: half circles and half spheres, upright or inverted
+
 ## 0.175.0 (2026-12-30)
 
 - added create_prospecting-0.25.0-mc1.21.1-neoforge.jar
