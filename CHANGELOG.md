@@ -1,5 +1,11 @@
 # Best Laid Plains: changelog
 
+## 0.181.0 (2026-12-31)
+
+- sta-0.7.1.jar -> sta-0.7.1.jar
+- added framedoctor-0.14.0+1.21.1.jar
+- removed framedoctor-0.13.2+1.21.1.jar
+
 ## 0.180.0 (2026-12-31)
 
 - added Cobblecare-1.18.0.jar

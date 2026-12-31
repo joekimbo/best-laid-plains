@@ -3,11 +3,11 @@ filename = "sta-0.7.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "06f9c298b34c38c1b6d8c2efe9427d4a77ca3b1b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/YwoCm4mI/versions/Yan8RH4J/sta-0.7.1.jar"
+hash-format = "sha512"
+hash = "9deb0efcbe566fc73b561ba79c36ea02d7db236451945dba2122374260fadd023ab3daf32a89e00297417afe65c70851be26d61ee0142a5ceff36900e562d387"
 
 [update]
-[update.curseforge]
-file-id = 10309927
-project-id = 1858816
+[update.modrinth]
+mod-id = "YwoCm4mI"
+version = "Yan8RH4J"
