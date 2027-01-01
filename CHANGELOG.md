@@ -1,5 +1,18 @@
 # Best Laid Plains: changelog
 
+## 0.188.0 (2027-01-01)
+
+- added cobblemoncorrections-0.18.2+1.21.1.jar
+- added create_prospecting-0.25.2-mc1.21.1-neoforge.jar
+- added plainolpatches-5.13.2+1.21.1.jar
+- removed cobblemoncorrections-0.18.1+1.21.1.jar
+- removed create_prospecting-0.25.1-mc1.21.1-neoforge.jar
+- removed plainolpatches-5.13.1+1.21.1.jar
+
+Tickets closed since the last release:
+- CCOR-46: Legendary relics: two players can get two legendaries from one relic
+- GEN-648: Diesel engine upgrades: endless silencers by wrench, and one lost on long engines
+
 ## 0.187.0 (2027-01-01)
 
 - added cobblemon-conveniences-0.56.9.jar

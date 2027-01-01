@@ -6845,8 +6845,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-18-1-1-21-1.pw.toml"
-hash = "c258a0ad9757659435d13079f2a819061eb75b85afbbbe083cb6092c5c84554d"
+file = "mods/cobblemoncorrections-0-18-2-1-21-1.pw.toml"
+hash = "955603481486707c4984f41196add47d733873c69bf324455addebfd1045ed9d"
 metafile = true
 
 [[files]]
@@ -7145,8 +7145,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-25-1-mc1-21-1-neoforge.pw.toml"
-hash = "08ec0e045091c0e55c166dadded0ab78f57c199c1ccbb65d16e5d2775f93f5c0"
+file = "mods/create-prospecting-0-25-2-mc1-21-1-neoforge.pw.toml"
+hash = "47cdcebd6f837d851851e6dc80f7388eecf480c94ab0f08c47b5e132c0cd2194"
 metafile = true
 
 [[files]]
@@ -8055,8 +8055,8 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/plainolpatches-5-13-1-1-21-1.pw.toml"
-hash = "576c98b71c9fdfc7a8feaee1cb6ad491198e322b0a4c93f1070951590d83554f"
+file = "mods/plainolpatches-5-13-2-1-21-1.pw.toml"
+hash = "fa5a7420c20dfe582e0edbb89b6f4faab0a8a89f42ecd67e3bdfaa1828755442"
 metafile = true
 
 [[files]]
