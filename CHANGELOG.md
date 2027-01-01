@@ -1,5 +1,15 @@
 # Best Laid Plains: changelog
 
+## 0.183.0 (2026-12-31)
+
+**Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
+
+- added create_i_choose_you-0.31.0.jar
+- removed create_i_choose_you-0.30.0.jar
+
+Tickets closed since the last release:
+- CICY-87: Factory job: Psychic Stage, a Pokémon that works like a Mechanical Arm
+
 ## 0.182.0 (2026-12-31)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**

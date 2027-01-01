@@ -7095,8 +7095,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-30-0.pw.toml"
-hash = "f2d7ab13507cdfabd93f2f5eb822dda239e881faecb3907def1357bb98fcf08c"
+file = "mods/create-i-choose-you-0-31-0.pw.toml"
+hash = "ff945eda1e6ad967ac946f1af4d00e8bf949054bb0f7be0627706e95198c5718"
 metafile = true
 
 [[files]]
