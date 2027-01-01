@@ -1,5 +1,17 @@
 # Best Laid Plains: changelog
 
+## 0.186.0 (2027-01-01)
+
+**Update the pack before joining: whenitrains changed or added blocks or items (older packs show wrong blocks or cannot join).**
+
+- added buggered-0.39.0.jar
+- added whenitrains-0.14.0+1.21.1.jar
+- removed buggered-0.38.0.jar
+- removed whenitrains-0.12.0+1.21.1.jar
+
+Tickets closed since the last release:
+- BUG-54: Long frames shouldn't be automatically captured. Merge long frame data in wit...
+
 ## 0.185.0 (2026-12-31)
 
 - added cobblemon-conveniences-0.56.8.jar
