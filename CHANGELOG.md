@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.184.0 (2026-12-31)
+
+- added cobblemon-conveniences-0.56.7.jar
+- removed cobblemon-conveniences-0.56.6.jar
+
+Tickets closed since the last release:
+- CCV-191: All the bees emerge at once, causing a loud and unpleasant popping sound. It...
+
 ## 0.183.0 (2026-12-31)
 
 **Update the pack before joining: create_i_choose_you changed what clients need (older packs are refused at join).**
