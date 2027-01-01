@@ -1,8 +1,0 @@
-name = "create_mechanical_auctioneer-0.22.4"
-filename = "create_mechanical_auctioneer-0.22.4.jar"
-side = "both"
-
-[download]
-url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/create_mechanical_auctioneer-0.22.4.jar"
-hash-format = "sha512"
-hash = "366068fea2e31d58c345b433d16b5049d0ac880f7f726e4f236a18b0091550cf70225e5cb7cc496d2f18a2cd08bf8477844cd62237ffc8812018823647d4b7e3"

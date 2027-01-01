@@ -1,5 +1,17 @@
 # Best Laid Plains: changelog
 
+## 0.190.0 (2027-01-01)
+
+**Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
+
+- added create_mechanical_auctioneer-0.22.6.jar
+- removed create_mechanical_auctioneer-0.22.4.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CMA-41: Move the Auctioneer's last two chat messages onto the Ledger
+- IC2-79: IC2: the LOW findings of the 01-01 review (F14, F2, F3, F5, F6, F16)
+
 ## 0.189.0 (2027-01-01)
 
 **Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**

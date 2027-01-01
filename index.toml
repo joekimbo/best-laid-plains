@@ -7105,8 +7105,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-22-4.pw.toml"
-hash = "f189385a5506584420e5ef5f450d5cbea4ee61aae41e0b28237a8d6e8a57e128"
+file = "mods/create-mechanical-auctioneer-0-22-6.pw.toml"
+hash = "38e93271b6780ad47b00ad24f17d825d8d7948faaf4616c15ce2e569cd748491"
 metafile = true
 
 [[files]]
