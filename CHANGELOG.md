@@ -1,5 +1,32 @@
 # Best Laid Plains: changelog
 
+## 0.189.0 (2027-01-01)
+
+**Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
+
+- added buggered-0.39.1.jar
+- added create_i_choose_you-0.31.1.jar
+- added create_mechanical_auctioneer-0.22.4.jar
+- added create_prospecting-0.25.3-mc1.21.1-neoforge.jar
+- added dynamicroots-0.73.2.jar
+- added mca-karma-4.22.2.jar
+- removed buggered-0.39.0.jar
+- removed create_i_choose_you-0.31.0.jar
+- removed create_mechanical_auctioneer-0.22.2.jar
+- removed create_prospecting-0.25.2-mc1.21.1-neoforge.jar
+- removed dynamicroots-0.73.0.jar
+- removed mca-karma-4.22.1.jar
+- The private zip has an update (IndustrialCraft 2 Classic). Your current zip still works.
+
+Tickets closed since the last release:
+- CICY-90: Gear Pokémon's stress units outlive it while the cog's chunk is unloaded
+- CICY-91: Search bar tooltip reaches into another panel.
+- CICY-92: Selecting "ports" rebuilds the panel, meaning it's invisible for a frame, and...
+- CMA-40: Small faults from the Oracle's read of the Auctioneer vault
+- CP-43: Mining a placed Sample Scanner gives nothing back; maps full of finds stutter
+- DR-99: Trees around a lived-in base jump in growth; a replanted tree can vanish
+- IC2-78: IC2: light crash after a contraption move, fluid lost at chunk borders, tubes on the wrong chest
+
 ## 0.188.0 (2027-01-01)
 
 - added cobblemoncorrections-0.18.2+1.21.1.jar

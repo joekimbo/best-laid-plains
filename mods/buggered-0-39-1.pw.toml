@@ -1,0 +1,8 @@
+name = "buggered-0.39.1"
+filename = "buggered-0.39.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/joekimbo/best-laid-plains/releases/download/jars/buggered-0.39.1.jar"
+hash-format = "sha512"
+hash = "9fee510e0fdf85b63e7ad6e83faac928b26b7c8da415f876625349e649f3c67f1f217f36ea6bdddcb0d8c06b036d421abee247b012832fc1c30a1df54e8e95cb"

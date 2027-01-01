@@ -6640,8 +6640,8 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
-file = "mods/buggered-0-39-0.pw.toml"
-hash = "392053bcf41382ce8bd60e5a0f088423c67e1d8dc5d194df6ff0c9d546c3af58"
+file = "mods/buggered-0-39-1.pw.toml"
+hash = "1afa4c068740756f185b1d5943b40e58c401f8ea99b301ba472d706d88138df6"
 metafile = true
 
 [[files]]
@@ -7095,8 +7095,8 @@ hash = "bbdf6fb17a819288d4063a6c668135dd49684426ddf66a5e0b02d144c96eba7c"
 metafile = true
 
 [[files]]
-file = "mods/create-i-choose-you-0-31-0.pw.toml"
-hash = "ff945eda1e6ad967ac946f1af4d00e8bf949054bb0f7be0627706e95198c5718"
+file = "mods/create-i-choose-you-0-31-1.pw.toml"
+hash = "979c24129f9a6ab89bdbc5e842cdd512138c40b2985189d6eafd765f675b184b"
 metafile = true
 
 [[files]]
@@ -7105,8 +7105,8 @@ hash = "6b4c8da8574d795f59a1602d243abfbb540867fd27ad51abaae4a5c26c291cc8"
 metafile = true
 
 [[files]]
-file = "mods/create-mechanical-auctioneer-0-22-2.pw.toml"
-hash = "ee90ee28117ae9b3478a9409a8ab741e92e9c4d9daab935c0d0497b93f504393"
+file = "mods/create-mechanical-auctioneer-0-22-4.pw.toml"
+hash = "f189385a5506584420e5ef5f450d5cbea4ee61aae41e0b28237a8d6e8a57e128"
 metafile = true
 
 [[files]]
@@ -7145,8 +7145,8 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
-file = "mods/create-prospecting-0-25-2-mc1-21-1-neoforge.pw.toml"
-hash = "47cdcebd6f837d851851e6dc80f7388eecf480c94ab0f08c47b5e132c0cd2194"
+file = "mods/create-prospecting-0-25-3-mc1-21-1-neoforge.pw.toml"
+hash = "f8f226c6e79cfd3bcf4ec16b7b7f50aafc9abd63cfb9408d86d2e52c3e280ec3"
 metafile = true
 
 [[files]]
@@ -7345,8 +7345,8 @@ hash = "46b7d908b379ba6bafa386dd1f4794fee673390d675f73d4b2b159780fcfc0d1"
 metafile = true
 
 [[files]]
-file = "mods/dynamicroots-0-73-0.pw.toml"
-hash = "27fea8a3e72b08c8cf03ad4040e2787adef6d65edac5259ce773eb2e5965cc89"
+file = "mods/dynamicroots-0-73-2.pw.toml"
+hash = "55640ac01105c056ba0f514b1702441ae90b089450beae0ee2d70c78b04b5c78"
 metafile = true
 
 [[files]]
@@ -7850,8 +7850,8 @@ hash = "33a0e55b9d45212f825cd97a3d34457ead476b9736ae9487847423bf10217016"
 metafile = true
 
 [[files]]
-file = "mods/mca-karma-4-22-1.pw.toml"
-hash = "0e1ac3781f109d365bbdee11cf3d8013e938daccaf8e64428a9de7e2af15030c"
+file = "mods/mca-karma-4-22-2.pw.toml"
+hash = "a9e7545d1f136de5fe6423b2e57e7008ff5d56f1fe79668c5146a3e447f1e9c7"
 metafile = true
 
 [[files]]
