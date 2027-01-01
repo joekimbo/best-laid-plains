@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.187.0 (2027-01-01)
+
+- added cobblemon-conveniences-0.56.9.jar
+- removed cobblemon-conveniences-0.56.8.jar
+
+Tickets closed since the last release:
+- CCV-190: More stuck combees.
+
 ## 0.186.0 (2027-01-01)
 
 **Update the pack before joining: whenitrains changed or added blocks or items (older packs show wrong blocks or cannot join).**
