@@ -1,5 +1,13 @@
 # Best Laid Plains: changelog
 
+## 0.185.0 (2026-12-31)
+
+- added cobblemon-conveniences-0.56.8.jar
+- removed cobblemon-conveniences-0.56.7.jar
+
+Tickets closed since the last release:
+- CCV-189: In a doubles herd battle, my See No Evil was referred to as "Nucipersica's" i...
+
 ## 0.184.0 (2026-12-31)
 
 - added cobblemon-conveniences-0.56.7.jar

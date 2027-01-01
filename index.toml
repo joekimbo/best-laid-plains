@@ -6760,8 +6760,8 @@ hash = "3cbe0201f6b54321fdceab076119c97613586d75216a8db5289d2f18604cbe51"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-conveniences-0-56-7.pw.toml"
-hash = "b2cf617635d8a4126e8f178bd8b2775e28613cf47b637ed425101113a1522ff9"
+file = "mods/cobblemon-conveniences-0-56-8.pw.toml"
+hash = "0c0c3aa7a1f98e709f93bfc11cdf9db27fd18e39377ca805dc62e09e8fe58826"
 metafile = true
 
 [[files]]
