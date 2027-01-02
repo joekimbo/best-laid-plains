@@ -7170,8 +7170,8 @@ hash = "5a9dc544f4dc3e4d865cb6b55fce8e7248b5d829ae69f6a6434a964284bbcf12"
 metafile = true
 
 [[files]]
-file = "mods/create-renewables-2-11-3.pw.toml"
-hash = "9a3a0d1f6471836b454e48c32f97370722c286203f9fcef2833cf177859c9eee"
+file = "mods/create-renewables-2-11-4.pw.toml"
+hash = "3501ba52e7a32205d2fe3c94dc64c5213fe01c2573fb7a36a050ed3d94f735a3"
 metafile = true
 
 [[files]]
@@ -8015,8 +8015,8 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
-file = "mods/packtactics-0-19-1.pw.toml"
-hash = "3e11e8bad0f4359c8acd148fce8ae10ded2249e92b28d5ae0aaf9c9bb7756726"
+file = "mods/packtactics-0-19-2.pw.toml"
+hash = "9c34c5467877a51dc356efc62fd233f689ca0371b99788cf9571d392eac9e9c6"
 metafile = true
 
 [[files]]

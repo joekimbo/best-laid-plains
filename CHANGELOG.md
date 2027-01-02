@@ -1,5 +1,16 @@
 # Best Laid Plains: changelog
 
+## 0.191.0 (2027-01-02)
+
+- added create_renewables-2.11.4.jar
+- added packtactics-0.19.2.jar
+- removed create_renewables-2.11.3.jar
+- removed packtactics-0.19.1.jar
+
+Tickets closed since the last release:
+- CR-24: Windmills on ships: 0 su for good on a small ship, and height ignored
+- PT-25: Cats no longer scare creepers off; rule 0 leaves mobs idle; fence gates stay open
+
 ## 0.190.0 (2027-01-01)
 
 **Update the pack before joining: create_mechanical_auctioneer changed what clients need (older packs are refused at join).**
