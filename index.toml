@@ -6845,8 +6845,8 @@ hash = "2cb849c31c6c51e394b254850243112c6a1a93a3b3534de1ebb9add05a90dd2d"
 metafile = true
 
 [[files]]
-file = "mods/cobblemoncorrections-0-18-2-1-21-1.pw.toml"
-hash = "955603481486707c4984f41196add47d733873c69bf324455addebfd1045ed9d"
+file = "mods/cobblemoncorrections-0-19-0-1-21-1.pw.toml"
+hash = "ac6578aeded038852fa4604482969cf40f3ca7f9fb07876620080a0fc6cf5908"
 metafile = true
 
 [[files]]

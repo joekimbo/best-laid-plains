@@ -1,5 +1,10 @@
 # Best Laid Plains: changelog
 
+## 0.192.0 (2027-01-02)
+
+- added cobblemoncorrections-0.19.0+1.21.1.jar
+- removed cobblemoncorrections-0.18.2+1.21.1.jar
+
 ## 0.191.0 (2027-01-02)
 
 - added create_renewables-2.11.4.jar
